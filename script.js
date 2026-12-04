@@ -1,3 +1,42 @@
+// The navigation stays fully visible when JavaScript is unavailable.
+function setupMobileNavigation() {
+  const toggle = document.querySelector('.nav-toggle');
+  const links = document.querySelector('#nav-links');
+  const mobile = matchMedia('(max-width: 65rem)');
+  let open = false;
+
+  function render() {
+    toggle.hidden = !mobile.matches;
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+    links.hidden = mobile.matches && !open;
+  }
+
+  toggle.addEventListener('click', () => {
+    open = !open;
+    render();
+    scheduleReadingUpdate();
+  });
+  links.addEventListener('click', event => {
+    if (!event.target.closest('a') || !mobile.matches) return;
+    open = false;
+    render();
+    scheduleReadingUpdate();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || !open) return;
+    open = false;
+    render();
+    toggle.focus();
+    scheduleReadingUpdate();
+  });
+  mobile.addEventListener('change', () => {
+    open = false;
+    render();
+  });
+  render();
+}
+
 const controls = document.querySelector('.project-controls');
 const filters = [...controls.querySelectorAll('button[data-filter]')];
 const projectGrid = document.querySelector('#projects-grid');
@@ -241,4 +280,5 @@ function setupProjectMotion() {
 }
 
 setupProjectMotion();
+setupMobileNavigation();
 

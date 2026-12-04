@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Saad Sahraoui | Étudiant ingénieur en IA et Data Science</title>
   <meta name="description" content="Portfolio de Saad Sahraoui, étudiant ingénieur à l’ENSAM Rabat. Projets en business intelligence, vision par ordinateur, machine learning, développement web et programmation réseau en C.">
-  <meta name="theme-color" content="#0a1016">
+  <meta name="theme-color" content="#0b0e13">
   <link rel="canonical" href="https://saadshr.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
@@ -26,9 +26,10 @@
   <div class="nav-inner">
     <a class="nav-logo" href="#hero">
       <img class="monogram" src="assets/saad-monogram.svg" width="38" height="38" alt="">
-      <span>Saad Sahraoui</span>
+      <span class="nav-identity">Saad Sahraoui<span>AI &amp; Data Engineering</span></span>
     </a>
-    <ul class="nav-links">
+    <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links" hidden><span class="nav-toggle-icon" aria-hidden="true"></span><span>Menu</span></button>
+    <ul class="nav-links" id="nav-links">
       <li><a href="#hero">Accueil</a></li>
       <li><a href="#about">À propos</a></li>
       <li><a href="#experience">Expérience</a></li>
@@ -51,12 +52,12 @@
   <canvas class="hero-network" aria-hidden="true"></canvas>
   <div class="section-inner hero-inner">
     <div class="hero-content">
-      <p class="eyebrow">Portfolio <span></span> ENSAM Rabat</p>
+      <p class="eyebrow">AI &amp; Data Engineering <span></span> Portfolio</p>
       <h1 class="hero-title">Saad<br>Sahraoui<span class="accent">.</span></h1>
       <p class="hero-sub">Étudiant ingénieur en IA et data science</p>
-      <p class="hero-intro">Je développe des modèles de machine learning et des applications, avec un intérêt particulier pour la vision par ordinateur.</p>
+      <p class="hero-intro">De la donnée à l’application. Je développe des modèles de machine learning et des systèmes concrets, avec un intérêt particulier pour la vision par ordinateur.</p>
       <div class="hero-actions">
-        <a class="button primary" href="#projects">Découvrir mes projets <span aria-hidden="true">↓</span></a>
+        <a class="button primary" href="#projects">Explorer mes projets</a>
         <a class="button secondary" href="#contact">Me contacter</a>
       </div>
       <div class="hero-links">
@@ -80,12 +81,18 @@
     </div>
     <figure class="hero-photo-wrap">
       <span class="hero-geometry" aria-hidden="true"></span>
+      <div class="portrait-heading" aria-hidden="true"><span>Engineering portfolio</span><span>ENSAM / Rabat</span></div>
       <img src="profile.png" srcset="assets/profile.webp" width="832" height="1248" alt="Portrait de Saad Sahraoui" class="hero-photo" fetchpriority="high">
       <figcaption class="photo-caption">
-        <span class="photo-index" aria-hidden="true">02</span>
+        <span class="photo-index" aria-hidden="true">SS</span>
         <div><strong>Cycle ingénieur · 2e année</strong><span>ENSAM Rabat, Maroc</span></div>
       </figcaption>
     </figure>
+  </div>
+  <div class="section-inner engineering-strip" aria-label="Domaines d’ingénierie">
+    <div><span class="discipline-icon" aria-hidden="true">[ ML ]</span><p><strong>Machine learning</strong><span>Modéliser &amp; évaluer</span></p></div>
+    <div><span class="discipline-icon" aria-hidden="true">[ CV ]</span><p><strong>Vision par ordinateur</strong><span>Analyser &amp; interpréter</span></p></div>
+    <div><span class="discipline-icon" aria-hidden="true">[ DE ]</span><p><strong>Data engineering</strong><span>Structurer &amp; exploiter</span></p></div>
   </div>
   <div class="section-inner hero-footer">
     <span class="availability"><span aria-hidden="true"></span> Disponible pour un stage en IA ou data science</span>
@@ -209,8 +216,10 @@
 <section id="projects">
   <div class="section-inner">
     <div class="section-label">03 / Projets</div>
-    <h2 class="section-title">Projets techniques</h2>
-    <p class="section-intro">Du prototypage en milieu industriel à l’analyse de données, aux applications web et à la programmation réseau.</p>
+    <div class="section-heading">
+      <h2 class="section-title">L’ingénierie<br>en pratique<span class="accent">.</span></h2>
+      <p class="section-intro">Des projets documentés, du prototypage industriel à l’analyse de données, aux applications et aux réseaux.</p>
+    </div>
     <div class="project-controls" hidden>
       <div class="project-filters" role="group" aria-label="Filtrer les projets">
         <button type="button" data-filter="all" aria-pressed="true" aria-controls="projects-grid">Tous</button>
@@ -721,7 +730,7 @@
 
 <footer>
   <span>© 2026 Saad Sahraoui</span>
-  <a href="#hero">Retour en haut <span aria-hidden="true">↑</span></a>
+  <a href="#hero">Retour en haut</a>
 </footer>
 
 <script src="script.js" defer></script>
