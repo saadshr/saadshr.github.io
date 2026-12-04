@@ -19,7 +19,7 @@ Université Mohammed V de Rabat · Maroc
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
-![Projets](https://img.shields.io/badge/Projets-10-16A89A?style=flat-square)
+![Projets](https://img.shields.io/badge/Projets-11-16A89A?style=flat-square)
 ![Domaines](https://img.shields.io/badge/Domaines-4-6941C6?style=flat-square)
 
 [À propos](#à-propos) · [Projets](#panorama-des-projets) · [SocketHub-C](#sockethub-c--programmation-réseau) · [Compétences](#compétences-et-technologies) · [Démarrage](#lancer-le-portfolio-en-local) · [Contact](#me-contacter)
@@ -37,7 +37,7 @@ Ce portfolio présente mes projets académiques et mon expérience chez **Eurost
 ## Explorer le portfolio
 
 - **Profil et parcours :** présentation, formation et expérience en entreprise.
-- **Dix projets filtrables :** IA & ML, Données, Web et Réseaux & C.
+- **Onze projets filtrables :** IA & ML, Données, Web et Réseaux & C.
 - **Compétences :** outils utilisés en apprentissage automatique, analyse, data engineering et développement.
 - **Contact et CV :** liens professionnels et CV au format PDF.
 - **Commentaires privés :** formulaire en bas du portfolio, avec réception par e-mail via FormSubmit.
@@ -71,6 +71,7 @@ flowchart TD
     AI --> A1["Gripper Vision AI"]
     AI --> A2["Customer Segmentation"]
     AI --> A3["Fraud Detection et classification"]
+    AI --> A4["GLCM · Classification de textures"]
     DATA --> D1["Maintenance industrielle · MetroPT-3"]
     DATA --> D2["Analyse exploratoire et pipelines IoT"]
     WEB --> W1["SaadRent · API Laravel"]
@@ -82,7 +83,7 @@ flowchart TD
     classDef web fill:#FFF7ED,stroke:#EA580C,color:#9A3412;
     classDef network fill:#E5F6F3,stroke:#16A89A,color:#115E59;
     class P profile;
-    class AI,A1,A2,A3 ai;
+    class AI,A1,A2,A3,A4 ai;
     class DATA,D1,D2 data;
     class WEB,W1,W2 web;
     class NET,N1 network;
@@ -94,6 +95,7 @@ Les projets sont regroupés ici par domaine principal. Certains mobilisent plusi
 
 | Projet | Domaine | Technologies | Réalisation | Ressources |
 | --- | --- | --- | --- | --- |
+| **GLCM Texture Classification** | Vision et apprentissage supervisé | Python, NumPy, OpenCV, scikit-image, scikit-learn, Streamlit | Extraction de 72 caractéristiques GLCM sur 944 images DTD ; comparaison SVM / forêt aléatoire et interface d’exploration. | [Code](https://github.com/saadshr/glcm-texture-classification) · [Rapport PDF](https://github.com/saadshr/glcm-texture-classification/blob/main/rapport/rapport_glcm.pdf) · [Présentation PDF](https://github.com/saadshr/glcm-texture-classification/blob/main/docs/presentation_final/presentation_glcm_ensam_finale.pdf) |
 | **SocketHub-C** | Réseaux et systèmes | C11, WinSock2, GCC, PowerShell, curl | Chat TCP et FTP passif avec quatre exécutables natifs Windows. | [Code][sockethub] · [PDF][sockethub-pdf] |
 | **Smart Industrial Maintenance BI** | BI et IoT industriel | Power BI, Power Query (M), DAX, Python, LaTeX | Trois pages d’analyse sur 1 516 948 observations MetroPT-3. | [Code][metropt] · [Rapport][metropt-report] |
 | **Gripper Vision AI** | Vision industrielle | Python, OpenCV, scikit-learn, Streamlit | Prototype de recommandation de préhenseur à partir d’une photo. | [Code][gripper] |
@@ -131,6 +133,14 @@ Projet universitaire en **C11 sous Windows**, fondé sur **WinSock2**. Quatre ex
 [Voir le dépôt][sockethub] · [Présentation PDF][sockethub-pdf] · [Captures de démonstration][sockethub-screens]
 
 ## Autres réalisations à la une
+
+### GLCM Texture Classification
+
+Projet universitaire de classification de textures par **matrices de cooccurrence des niveaux de gris (GLCM)**. La chaîne Python prépare les images, calcule les matrices pour plusieurs distances et orientations, puis extrait **72 caractéristiques par image** sur un sous-ensemble DTD de **944 images uniques**. Un SVM et une forêt aléatoire sont comparés ; le SVM RBF sélectionné sur Validation obtient **53,50 % d’exactitude** et **52,91 % de F1 macro** sur les **314 images Test**, pour huit classes.
+
+L’application **GLCM Texture Analyzer**, développée avec Streamlit, permet d’explorer le prétraitement, les matrices, les caractéristiques et les résultats archivés. L’inférence nécessite les modèles locaux de confiance ; l’interface n’entraîne aucun modèle automatiquement. Le dessin de la carte réutilise les animations et les contrôles de pause du portfolio, avec respect de la préférence de réduction des mouvements.
+
+[Voir le code](https://github.com/saadshr/glcm-texture-classification) · [Rapport PDF](https://github.com/saadshr/glcm-texture-classification/blob/main/rapport/rapport_glcm.pdf) · [Présentation PDF](https://github.com/saadshr/glcm-texture-classification/blob/main/docs/presentation_final/presentation_glcm_ensam_finale.pdf)
 
 ### Smart Industrial Maintenance BI
 
