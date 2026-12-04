@@ -41,7 +41,7 @@ Ce portfolio présente mes projets académiques et mon expérience chez **Eurost
 - **Compétences :** outils utilisés en apprentissage automatique, analyse, data engineering et développement.
 - **Contact et CV :** liens professionnels et CV au format PDF.
 - **Commentaires privés :** formulaire en bas du portfolio, avec réception par e-mail via FormSubmit.
-- **Navigation accessible :** lien d’évitement, focus clavier visible, navigation active et compteur de projets.
+- **Navigation accessible :** menu mobile repliable, lien d’évitement, focus clavier visible, navigation active et compteur de projets. Le menu se ferme avec Échap ou après sélection d’une rubrique ; sans JavaScript, tous les liens restent visibles.
 - **Interface responsive :** grille adaptée au mobile, progression de lecture et animation réseau désactivable, respectant la préférence de réduction des mouvements.
 
 ## Recevoir les commentaires
@@ -221,6 +221,20 @@ Comparaison de la régression logistique, de Random Forest et de XGBoost sur des
 > Le portfolio lui-même utilise uniquement **HTML, CSS et JavaScript natifs**. Les autres technologies correspondent aux projets présentés.
 
 ## Fonctionnement du site
+
+### Identité visuelle et accessibilité
+
+Le thème d’ingénierie IA associe un fond graphite, des surfaces bleu ardoise et des accents menthe et bleu acier. Le portrait est encadré, les domaines d’ingénierie sont présentés dès l’accueil et les projets utilisent des cartes avec une hiérarchie commune : domaine, dessin, titre, description, technologies et ressources.
+
+Les variables de `:root` dans `style.css` centralisent les couleurs, les polices, les espacements principaux, les rayons et les ombres. La typographie utilise les polices système Segoe UI, Bahnschrift et Cascadia Code, avec des alternatives natives ; aucun téléchargement de police ni framework n’est nécessaire. Les grilles s’adaptent aux petits écrans, les liens et boutons ont un focus visible et les animations respectent `prefers-reduced-motion`.
+
+Pour vérifier une évolution du thème :
+
+- Contrôler l’absence de défilement horizontal à 320, 390, 768, 1024 et 1440 pixels, ainsi que les sections accueil, projets, compétences et contact.
+- Tester le menu mobile au clavier, sa fermeture avec Échap, le choix d’une rubrique et le passage à la navigation ordinateur. Vérifier également l’accès aux rubriques sans JavaScript.
+- Vérifier les cinq filtres et leur compteur, les dessins animés, la pause et la préférence de réduction des mouvements.
+- Vérifier la présence du CV, des liens de projets et des champs requis du formulaire ; ne pas envoyer de commentaire pour un simple contrôle visuel.
+- Exécuter `node --check script.js` et `git diff --check` avant de créer un commit.
 
 ```mermaid
 flowchart LR
