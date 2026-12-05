@@ -224,9 +224,9 @@ Comparaison de la régression logistique, de Random Forest et de XGBoost sur des
 
 ### Identité visuelle et accessibilité
 
-Le thème d’ingénierie IA associe un fond graphite, des surfaces bleu ardoise et des accents menthe et bleu acier. Le portrait est encadré, les domaines d’ingénierie sont présentés dès l’accueil et les projets utilisent des cartes avec une hiérarchie commune : domaine, dessin, titre, description, technologies et ressources.
+Le thème clair d’ingénierie IA associe un fond blanc froid, des cartes blanches, une typographie bleu profond et des accents cobalt et turquoise. Le portrait est encadré, les domaines d’ingénierie sont présentés dès l’accueil et les projets utilisent des cartes avec une hiérarchie commune : domaine, dessin, titre, description, technologies et ressources.
 
-Les variables de `:root` dans `style.css` centralisent les couleurs, les polices, les espacements principaux, les rayons et les ombres. La typographie utilise les polices système Segoe UI, Bahnschrift et Cascadia Code, avec des alternatives natives ; aucun téléchargement de police ni framework n’est nécessaire. Les grilles s’adaptent aux petits écrans, les liens et boutons ont un focus visible et les animations respectent `prefers-reduced-motion`.
+Les variables de `:root` dans `style.css` centralisent les couleurs, les polices, les espacements principaux, les rayons et les ombres. Les schémas SVG et le réseau animé sur canvas réutilisent cette palette pour rester lisibles sur fond clair. La typographie utilise les polices système Segoe UI, Bahnschrift et Cascadia Code, avec des alternatives natives ; aucun téléchargement de police ni framework n’est nécessaire. Les grilles s’adaptent aux petits écrans, les liens et boutons ont un focus visible et les animations respectent `prefers-reduced-motion`.
 
 Pour vérifier une évolution du thème :
 

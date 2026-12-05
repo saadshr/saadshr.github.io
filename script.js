@@ -118,6 +118,13 @@ function setupHeroNetwork() {
   const context = canvas.getContext('2d');
   if (!context) return;
 
+  // Canvas uses the same palette as the CSS engineering theme.
+  const theme = getComputedStyle(canvas);
+  const colors = Object.fromEntries(
+    ['line', 'anchor', 'node', 'glow', 'halo', 'fade'].map(name =>
+      [name, theme.getPropertyValue(`--network-${name}`).trim()])
+  );
+
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const nodes = [
     [.33, .22], [.43, .22], [.47, .31], [.55, .31], [.59, .21], [.69, .21],
@@ -145,14 +152,14 @@ function setupHeroNetwork() {
   function draw() {
     context.clearRect(0, 0, width, height);
     context.lineWidth = 1;
-    context.strokeStyle = '#7ddbc652';
+    context.strokeStyle = colors.line;
     for (const { path } of routes) context.stroke(path);
 
     for (const [index, point] of points.entries()) {
       const anchor = index % 4 === 0;
       context.beginPath();
       context.arc(point.x, point.y, anchor ? 2.6 : 1.5, 0, Math.PI * 2);
-      context.fillStyle = anchor ? '#86e9d2a6' : '#6faaa893';
+      context.fillStyle = anchor ? colors.anchor : colors.node;
       context.fill();
     }
 
@@ -166,9 +173,9 @@ function setupHeroNetwork() {
       const x = segment.from.x + (segment.to.x - segment.from.x) * progress;
       const y = segment.from.y + (segment.to.y - segment.from.y) * progress;
       const glow = context.createRadialGradient(x, y, 0, x, y, 10);
-      glow.addColorStop(0, '#a4ffe2');
-      glow.addColorStop(.27, '#79eacc9e');
-      glow.addColorStop(1, '#79eacc00');
+      glow.addColorStop(0, colors.glow);
+      glow.addColorStop(.27, colors.halo);
+      glow.addColorStop(1, colors.fade);
       context.fillStyle = glow;
       context.fillRect(x - 10, y - 10, 20, 20);
     }
