@@ -1,0 +1,81 @@
+"""Native-site preservation checks; run with python -m unittest discover -s tests."""
+from collections import Counter
+from hashlib import sha256
+from html.parser import HTMLParser
+import json
+from pathlib import Path
+import re
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+CONTRACT = json.loads((Path(__file__).parent / 'content-contract.json').read_text(encoding='utf-8'))
+
+
+class TextParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.words = []
+
+    def handle_data(self, value):
+        self.words.append(value)
+
+
+def text(value):
+    parser = TextParser()
+    parser.feed(value)
+    return ' '.join(' '.join(parser.words).split())
+
+
+class PreservationTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        cls.copy = text(cls.html)
+        cls.projects = re.findall(r'<article class="proj-card" data-category="[\s\S]*?</article>', cls.html)
+
+    def test_all_original_information_survives(self):
+        for fragment in CONTRACT['copy']:
+            with self.subTest(fragment=fragment[:80]):
+                self.assertIn(fragment, self.copy)
+
+    def test_eleven_projects_keep_their_content_and_resources(self):
+        self.assertEqual(len(self.projects), 11)
+        for baseline, current in zip(CONTRACT['projects'], self.projects):
+            with self.subTest(project=baseline['title']):
+                self.assertIn(baseline['title'], text(current))
+                self.assertIn(f'data-category="{baseline["category"]}"', current)
+                for fragment in baseline['copy']:
+                    self.assertIn(fragment, text(current))
+                for href in baseline['links']:
+                    self.assertIn(f'href="{href}"', current)
+                self.assertEqual(re.findall(r'<svg\b[\s\S]*?</svg>', current), baseline['illustrations'])
+
+    def test_filter_distribution_remains_unchanged(self):
+        actual = Counter(re.search(r'data-category="([^"]+)"', p).group(1) for p in self.projects)
+        self.assertEqual(actual, {'ai': 5, 'data': 3, 'web': 2, 'network': 1})
+
+    def test_downloads_and_original_assets_are_byte_identical(self):
+        for name, digest in CONTRACT['fileHashes'].items():
+            with self.subTest(path=name):
+                self.assertEqual(sha256((ROOT / name).read_bytes()).hexdigest(), digest)
+
+    def test_original_link_destinations_remain(self):
+        current = Counter(re.findall(r'href="([^"]+)"', self.html))
+        for href, count in CONTRACT['linkCounts'].items():
+            with self.subTest(href=href):
+                self.assertGreaterEqual(current[href], count)
+
+    def test_form_fields_and_provider_contract_are_unchanged(self):
+        form = re.search(r'<form\b[\s\S]*?</form>', self.html).group(0)
+        self.assertEqual(form, CONTRACT['form'])
+
+    def test_internal_destinations_and_unique_ids(self):
+        ids = re.findall(r'\bid="([^"]+)"', self.html)
+        self.assertEqual(len(ids), len(set(ids)))
+        for href in re.findall(r'href="#([^"]+)"', self.html):
+            with self.subTest(anchor=href):
+                self.assertIn(href, ids)
+
+
+if __name__ == '__main__':
+    unittest.main()
