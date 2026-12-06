@@ -32,6 +32,14 @@ async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [3
     check(new Set(structure.ids).size === structure.ids.length, `${width}: unique IDs`);
     check(structure.brokenAnchors.length === 0, `${width}: every internal destination exists`);
 
+    // Check the initial gallery too: technology chips must not cover the BI action.
+    await page.locator('.case-overview a[href="#case-bi"]').click();
+    check(await page.locator('#case-bi').getAttribute('open') !== null,
+      `${width}: initial BI action receives pointer input`);
+    await page.locator('#case-bi > summary').click();
+    check(await page.locator('#case-bi').getAttribute('open') === null,
+      `${width}: BI disclosure closes natively`);
+
     for (const [filter, count] of [['ai', 5], ['data', 3], ['web', 2], ['network', 1], ['all', 11]]) {
       await page.locator(`[data-filter="${filter}"]`).click();
       check(await page.locator('#projects-grid > article:visible').count() === count,
