@@ -88,7 +88,8 @@ function updateReadingPosition() {
 
   const line = Math.max(0, navigation.getBoundingClientRect().bottom) + 56;
   let current = destinations[0];
-  for (const destination of [...destinations].sort((a, b) => a.section.offsetTop - b.section.offsetTop)) {
+  for (const destination of [...destinations].sort((a, b) =>
+    a.section.getBoundingClientRect().top - b.section.getBoundingClientRect().top)) {
     if (destination.section.getBoundingClientRect().top <= line) current = destination;
   }
   if (scrollableHeight > 0 && window.scrollY >= scrollableHeight - 2) {

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 250" fill="none">
+  <g stroke="#0b191e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="18" y="25" width="170" height="170" rx="15" fill="#f1efe6"/><rect x="265" y="25" width="170" height="170" rx="15" fill="#d9fa72"/><rect x="512" y="25" width="170" height="170" rx="15" fill="#f1efe6"/>
+    <path d="M77 48h52v35H77zM71 90h64l-6-7H77zM198 110h57m-7-5 7 5-7 5m-43-10-7 5 7 5M445 110h57m-7-5 7 5-7 5m-43-10-7 5 7 5"/>
+    <path d="m344 44 3 7h7l3-7 8 4-2 8 5 5 8-2 4 8-7 4v7l7 3-4 9-8-3-5 5 2 8-8 4-3-7h-7l-3 7-8-4 2-8-5-5-8 3-4-9 7-3v-7l-7-4 4-8 8 2 5-5-2-8z"/><circle cx="350" cy="74" r="12"/>
+    <ellipse cx="597" cy="57" rx="24" ry="9"/><path d="M573 57v40c0 12 48 12 48 0V57M573 71c0 12 48 12 48 0M573 84c0 12 48 12 48 0"/>
+  </g>
+  <g fill="#0b191e" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700"><text x="103" y="135">Client</text><text x="350" y="135">API</text><text x="597" y="135">Base</text></g>
+  <g fill="#0b191e" text-anchor="middle" font-family="Arial,sans-serif" font-size="20"><text x="103" y="163">React</text><text x="350" y="163">SaadRent</text><text x="597" y="163">de données</text></g>
+</svg>

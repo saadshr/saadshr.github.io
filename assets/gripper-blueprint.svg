@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 500" fill="none">
+  <g stroke="#f1efe6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M188 25h68v47h-68zM188 25l-8 7v49l8-9M256 25l9 8v48l-9-9M188 72h68l-7 17h-54z"/>
+    <ellipse cx="222" cy="92" rx="25" ry="16"/><path d="M200 92v13c0 20 44 20 44 0V92M206 107q16 9 32 0"/>
+    <path d="M265 45h34v31h-12V58h-22M299 65h14v130h-14M292 195h28v12h-28"/>
+    <path d="M167 207h109v54H167zM176 199h91v8M174 218h95v36h-95zM185 224h73v25h-73z"/>
+    <circle cx="176" cy="216" r="3"/><circle cx="267" cy="216" r="3"/><circle cx="176" cy="252" r="3"/><circle cx="267" cy="252" r="3"/>
+    <path d="M174 261l-39 43v19l16 7 35-38v-31M267 261l39 43v19l-16 7-35-38v-31"/>
+    <path d="M135 323v66l16 16 10-6v-61l-10-8M306 323v66l-16 16-10-6v-61l10-8M146 341v47l6 7M295 341v47l-6 7"/>
+    <circle cx="152" cy="307" r="7"/><circle cx="289" cy="307" r="7"/>
+    <path d="M166 277l-12 13M275 277l12 13M190 268h62M210 261v40M232 261v40"/>
+  </g>
+  <g stroke="#f1efe6" stroke-width="1.2" stroke-dasharray="5 5"><path d="M222 108 74 409M222 108l154 301M222 111v278"/></g>
+  <path d="M98 454h250l43 35H53z" fill="#496a5d" stroke="#d8e8df" stroke-width="1.5"/>
+  <path d="m194 393 42-23 42 24-42 24z" fill="#d9fa72" stroke="#f1efe6" stroke-width="2"/>
+  <path d="M194 393v65l42 24v-64z" fill="#a5c951" stroke="#f1efe6" stroke-width="2"/>
+  <path d="m236 418 42-24v64l-42 24z" fill="#7c9e3d" stroke="#f1efe6" stroke-width="2"/>
+  <g stroke="#d9fa72" stroke-width="1.4"><path d="m312 72 33-26h48M291 307l43-48h58M278 445l56-28h59"/></g>
+  <g fill="#d9fa72"><circle cx="312" cy="72" r="5"/><circle cx="291" cy="307" r="5"/><circle cx="278" cy="445" r="5"/></g>
+  <g fill="#f1efe6" font-family="Arial,sans-serif" font-size="14"><text x="344" y="39">Caméra</text><text x="333" y="247">Préhenseur</text><text x="347" y="409">Pièce</text></g>
+</svg>
