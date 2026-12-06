@@ -1,0 +1,44 @@
+{
+  "presentation": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "caseStacks": 3
+    },
+    {
+      "width": 1280,
+      "overflow": false,
+      "caseStacks": 3
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "caseStacks": 3
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "caseStacks": 3
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "caseStacks": 3
+    },
+    {
+      "width": 320,
+      "overflow": false,
+      "caseStacks": 3
+    }
+  ],
+  "noJavaScript": {
+    "projects": 11,
+    "nav": true,
+    "form": true,
+    "overflow": false,
+    "nativeDisclosure": true
+  },
+  "skip": "skip-link",
+  "skipTarget": "hero",
+  "errors": []
+}
