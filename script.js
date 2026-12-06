@@ -186,3 +186,28 @@ for (const details of document.querySelectorAll('details')) {
   details.addEventListener('toggle', scheduleReadingUpdate);
 }
 revealDestination();
+
+// One bounded reveal per specimen; content remains visible without JS or motion.
+function setupEditorialReveals() {
+  if (!('IntersectionObserver' in window) || !Element.prototype.animate) return;
+  const preference = matchMedia('(prefers-reduced-motion: reduce)');
+  const running = new Set();
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      observer.unobserve(entry.target);
+      if (preference.matches) continue;
+      const animation = entry.target.animate([
+        { opacity: .65, transform: 'translateY(10px)' },
+        { opacity: 1, transform: 'translateY(0)' }
+      ], { duration: 440, easing: 'cubic-bezier(.2,.7,.3,1)' });
+      running.add(animation);
+      animation.finished.catch(() => {}).finally(() => running.delete(animation));
+    }
+  }, { threshold: .08 });
+  document.querySelectorAll('.case-study, .skill-card, .experience-card').forEach(element => observer.observe(element));
+  preference.addEventListener('change', () => {
+    if (preference.matches) running.forEach(animation => animation.cancel());
+  });
+}
+setupEditorialReveals();

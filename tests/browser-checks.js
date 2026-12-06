@@ -1,6 +1,6 @@
 // Run this function with an existing Playwright page already at the local site.
 // No package installation, external navigation or form submission is performed.
-async (page) => {
+async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [390, 844], [320, 700]]) => {
   const origin = new URL(page.url()).origin;
   await page.emulateMedia({ reducedMotion: 'no-preference' });
   const results = [];
@@ -17,7 +17,7 @@ async (page) => {
     if (!condition) throw new Error(message);
     results.push(message);
   };
-  for (const [width, height] of [[1440, 900], [768, 1024], [390, 844], [320, 700]]) {
+  for (const [width, height] of viewports) {
     await page.setViewportSize({ width, height });
     await page.goto(`${origin}/?check=${width}`, { waitUntil: 'networkidle' });
     const structure = await page.evaluate(() => ({
@@ -125,5 +125,5 @@ async (page) => {
   }
   check(errors.length === 0, 'no browser runtime or console errors');
   return { assertions: results.length, results, errors, failedRequests,
-    noFormSubmitted: true, viewports: ['1440x900', '768x1024', '390x844', '320x700'] };
+    noFormSubmitted: true, viewports: viewports.map(([width, height]) => `${width}x${height}`) };
 }
