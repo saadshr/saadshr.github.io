@@ -224,13 +224,13 @@ Comparaison de la régression logistique, de Random Forest et de XGBoost sur des
 
 ### Identité visuelle et accessibilité
 
-Le thème clair d’ingénierie IA associe un fond blanc froid, des cartes blanches, une typographie bleu profond et des accents cobalt et turquoise. Le portrait est encadré, les domaines d’ingénierie sont présentés dès l’accueil et les projets utilisent des cartes avec une hiérarchie commune : domaine, dessin, titre, description, technologies et ressources.
+L’identité **Nocturne / Field Notes** associe l’encre profonde, l’ivoire chaud, le vert sauge et un accent citron. Les titres Arial/Helvetica reprennent la grande échelle des maquettes retenues ; Space Grotesk habille le texte et les contrôles. Le portrait réel rectangulaire est composé avec des guides géométriques de vision et le logo ENSAM fourni figure dans la bande d’affiliation. Une galerie équilibrée en grille 2 × 2 présente Gripper Vision AI, Smart Industrial Maintenance BI, SaadRent — API backend et Smart Fraud Detection. SaadRent et Fraud Detection disposent de captures réelles de leurs interfaces React et Streamlit ; les dossiers complets s’ouvrent dans une fenêtre native accessible sans modifier la hauteur de la galerie. L’archive illustrée conserve les onze projets, leurs descriptions complètes, dessins, technologies et ressources dans des éléments natifs `details` / `summary`. Une colonne de parcours réunit Eurostyle, la formation et la certification à côté des quatre panneaux de compétences clairs, avec leurs grands logos et des détails natifs. La galerie possède un panneau latéral sur grand écran. Le formulaire ivoire et les coordonnées sont réunis dans une section contact sombre.
 
-Les variables de `:root` dans `style.css` centralisent les couleurs, les polices, les espacements principaux, les rayons et les ombres. Les schémas SVG et le réseau animé sur canvas réutilisent cette palette pour rester lisibles sur fond clair. La typographie utilise les polices système Segoe UI, Bahnschrift et Cascadia Code, avec des alternatives natives ; aucun téléchargement de police ni framework n’est nécessaire. Les grilles s’adaptent aux petits écrans, les liens et boutons ont un focus visible et les animations respectent `prefers-reduced-motion`.
+Les variables de `:root` dans `style.css` centralisent les couleurs, les polices et les dimensions principales. Les dix dessins SVG de l’archive conservent leurs animations, avec pause, suspension hors écran et respect de `prefers-reduced-motion`. Des apparitions ponctuelles et des interactions de survol accompagnent les contenus sans masquer leur accès initial. Space Grotesk est auto-hébergée dans `assets/fonts/`, avec sa licence SIL Open Font License ; Arial/Helvetica fournit les grands titres et Space Grotesk le corps du texte, avec des polices système de repli. Aucun service de police distant, framework ou compilation n’est nécessaire. Les dossiers et projets disposent de liens profonds : une destination filtrée est automatiquement rendue visible. Sans JavaScript, la navigation, les descriptions dépliables et le formulaire natif restent accessibles.
 
 Pour vérifier une évolution du thème :
 
-- Contrôler l’absence de défilement horizontal à 320, 390, 768, 1024 et 1440 pixels, ainsi que les sections accueil, projets, compétences et contact.
+- Contrôler l’absence de défilement horizontal à 320, 390, 768, 1024, 1280 et 1440 pixels, ainsi que les sections accueil, projets, compétences et contact.
 - Tester le menu mobile au clavier, sa fermeture avec Échap, le choix d’une rubrique et le passage à la navigation ordinateur. Vérifier également l’accès aux rubriques sans JavaScript.
 - Vérifier les cinq filtres et leur compteur, les dessins animés, la pause et la préférence de réduction des mouvements.
 - Vérifier la présence du CV, des liens de projets et des champs requis du formulaire ; ne pas envoyer de commentaire pour un simple contrôle visuel.
@@ -244,7 +244,7 @@ flowchart LR
     A["assets/ · images et logos"] --> B
     B --> F["Filtres et compteur de projets"]
     B --> N["Navigation et progression de lecture"]
-    B --> M["Animation réseau avec contrôle du mouvement"]
+    B --> M["Dessins SVG avec pause et réduction du mouvement"]
     classDef files fill:#E8F1FA,stroke:#2676C9,color:#17365D;
     classDef browser fill:#0A1016,stroke:#8CF0D0,color:#F1F6F6;
     classDef features fill:#E5F6F3,stroke:#16A89A,color:#115E59;
@@ -271,7 +271,7 @@ Ouvrir [le portfolio local](http://127.0.0.1:8000/). Si le dépôt est déjà cl
 
 1. Mettre à jour le profil, les projets ou les liens dans `index.html`.
 2. Placer les illustrations dans `assets/` et les référencer avec des chemins relatifs.
-3. Pour une nouvelle carte, utiliser une catégorie existante : `ai`, `data`, `web` ou `network`. Le filtre et le compteur sont gérés par `script.js`.
+3. Pour une nouvelle entrée de l’archive, utiliser une catégorie existante : `ai`, `data`, `web` ou `network`. Le filtre et le compteur sont gérés par `script.js`. Les quatre dossiers sélectionnés sont distincts du jeu d’entrées filtrables.
 4. Prévisualiser le résultat sur ordinateur et mobile ; vérifier les liens, le clavier et les filtres.
 
 ## Structure du dépôt
@@ -279,8 +279,8 @@ Ouvrir [le portfolio local](http://127.0.0.1:8000/). Si le dépôt est déjà cl
 ```text
 saadshr.github.io/
 ├── index.html                    # Profil, parcours, projets, compétences et contact
-├── style.css                     # Thème sombre, composants et responsive
-├── script.js                     # Filtres, navigation et animation réseau
+├── style.css                     # Identité encre/ivoire, composants et responsive
+├── script.js                     # Filtres, navigation, liens profonds et mouvement
 ├── profile.png                   # Portrait
 ├── saad_sahraoui_cv.pdf           # CV téléchargeable
 ├── assets/
@@ -290,8 +290,28 @@ saadshr.github.io/
 │   ├── profile.webp              # Portrait optimisé
 │   ├── metropt-overview.webp
 │   └── tech/                     # Logos SVG et licence Devicon
+├── tests/                        # Contrat de préservation et contrôles Playwright
+├── docs/                         # Revue et captures avant/après
 └── README.md
 ```
+
+## Vérification du redesign
+
+Depuis la racine du dépôt, sans installation de dépendances :
+
+```powershell
+python -B -m unittest discover -s tests -v
+node --check script.js
+git diff --check
+```
+
+Le contrat de référence dans `tests/content-contract.json` provient du commit `70342c304a340dd640807cdd749b583dcea06a5a`. Les sept tests vérifient le contenu, les onze projets, les ressources, les SVG, les catégories, les destinations et l’intégrité des fichiers d’origine, ainsi que le formulaire complet.
+
+`tests/browser-checks.js` contient une fonction à exécuter avec un outil Playwright existant, après avoir ouvert le serveur local. Elle reçoit la page active, utilise son origine et ne soumet aucun formulaire. Elle couvre les six tailles 1440×900, 1280×800, 1024×768, 768×1024, 390×844 et 320×700. Son second argument optionnel accepte un tableau de dimensions pour répartir les contrôles en lots lorsque l’outil connecté impose un délai maximal. Aucune installation de Playwright n’est requise pour les tests Python ; les tests navigateur nécessitent un environnement Playwright déjà disponible.
+
+La [galerie de quatre projets et ses vérifications responsive](docs/FOUR_PROJECT_GALLERY.md) décrit la dernière évolution locale. Les [ajustements de taille et de lisibilité des boutons](docs/UI_SIZING_FIX.md) décrivent la correction précédente. La [revue des cinq maquettes retenues](docs/reference-match/REVIEW.md) décrit la composition précédente et ses captures comparées. La [première direction Nocturne](docs/premium/DESIGN_SPEC.md) remplace l’ancienne palette du [premier dossier de revue](docs/ENGINEERING_DOSSIER_REVIEW.md), conservé comme historique. Le [rapport visuel](docs/premium/VISUAL_QA_REPORT.md) et le [rapport de régression](docs/premium/FUNCTIONAL_REGRESSION_REPORT.md) regroupent les preuves et les captures avant/après. Les tests ne valident ni la livraison d’un e-mail FormSubmit ni les applications des autres dépôts. Les dépendances visuelles externes existantes restent soumises à leur disponibilité.
+
+GitHub Pages est configuré sur `main` à la racine du dépôt. La branche de redesign est destinée à une revue en Pull Request ; pousser cette branche ne constitue pas une autorisation de fusionner ou de publier.
 
 ## Me contacter
 
@@ -305,6 +325,8 @@ saadshr.github.io/
 - **CV :** [Consulter le document PDF](saad_sahraoui_cv.pdf)
 
 ## Crédits visuels
+
+Space Grotesk provient du [répertoire officiel Google Fonts](https://github.com/google/fonts/tree/main/ofl/spacegrotesk) et est distribuée avec sa [licence SIL OFL](assets/fonts/SpaceGrotesk-OFL.txt). Le fichier a été vérifié contre le blob source `a1b2e6c26093066510a31147e7aec9abdc8d6c5e`. Le monogramme éditorial représente les initiales SS ; les icônes et les schémas Gripper/SaadRent sont des SVG locaux. Le logo ENSAM provient du fichier fourni par le propriétaire, copié sans modification. La variante Nocturne précédente reste conservée dans les ressources. Les schémas de projets sont des illustrations explicatives ; aucun visuel généré n’est présenté comme une preuve de résultat.
 
 Les logos SVG du dossier [`assets/tech/`](assets/tech/) proviennent de [Devicon](https://github.com/devicons/devicon/tree/v2.16.0), avec leur [licence MIT](assets/tech/LICENSE). D’autres icônes sont servies par Devicon et Skill Icons ; les badges par Shields.io. L’illustration SocketHub-C est reprise des ressources de présentation du [projet réseau][sockethub].
 

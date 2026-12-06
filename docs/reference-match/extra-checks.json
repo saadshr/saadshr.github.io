@@ -1,0 +1,48 @@
+{
+  "requiredWidths": [
+    1440,
+    1280,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "finalCaseCapturesOverflow": false,
+  "nativeReferenceSizes": [
+    "1586x992",
+    "1536x1024"
+  ],
+  "skipLinkTarget": "hero",
+  "skillDisclosureKeyboard": true,
+  "academicDisclosure": true,
+  "smallMobileFormFocus": {
+    "focused": true,
+    "outline": "solid",
+    "overflow": false,
+    "captureNote": "Isolated form element at 320px; sticky header and skip link hidden only for the element screenshot."
+  },
+  "tabletCareer": {
+    "overflow": false,
+    "experienceAndEducationAligned": true
+  },
+  "noJavaScript320": {
+    "projects": 11,
+    "navigationVisible": true,
+    "biDisclosureOperable": true,
+    "formPresent": true,
+    "overflow": false
+  },
+  "archiveNormalMotionCapture": {
+    "motionControlVisible": true,
+    "glcmDisclosureOpen": true
+  },
+  "apiDiagramAboveActions": {
+    "1440": true,
+    "1280": true,
+    "1024": true,
+    "768": true,
+    "390": true,
+    "320": true,
+    "1536": true
+  }
+}

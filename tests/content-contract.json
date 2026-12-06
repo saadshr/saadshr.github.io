@@ -1,0 +1,350 @@
+{
+  "sourceCommit": "70342c304a340dd640807cdd749b583dcea06a5a",
+  "copy": [
+    "Accueil",
+    "À propos",
+    "Expérience",
+    "Projets",
+    "Compétences",
+    "Certifications",
+    "Contact",
+    "AI & Data Engineering Portfolio",
+    "Saad Sahraoui .",
+    "Étudiant ingénieur en IA et data science",
+    "De la donnée à l’application. Je développe des modèles de machine learning et des systèmes concrets, avec un intérêt particulier pour la vision par ordinateur.",
+    "SS Cycle ingénieur · 2e année ENSAM Rabat, Maroc",
+    "Machine learning Modéliser & évaluer",
+    "Vision par ordinateur Analyser & interpréter",
+    "Data engineering Structurer & exploiter",
+    "Mon parcours en ingénierie",
+    "Étudiant en deuxième année du cycle ingénieur à l’ENSAM Rabat (2026–2027), je me spécialise en data science, intelligence artificielle et santé digitale. Je développe des modèles de machine learning, des pipelines de données et des applications web.",
+    "Outils et technologies",
+    "Python",
+    "TensorFlow",
+    "pandas",
+    "OpenCV",
+    "scikit-learn",
+    "NumPy",
+    "Cassandra",
+    "Redis",
+    "Git",
+    "Linux",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Expérience professionnelle",
+    "Mes stages en entreprise : des problématiques concrètes, de l’analyse au prototypage.",
+    "Été 2026 · 2 mois",
+    "Eurostyle Systems",
+    "Tanger, Maroc",
+    "Vision par ordinateur De la pièce au préhenseur",
+    "Stagiaire en vision par ordinateur",
+    "Sélection de préhenseurs pour pièces plastiques injectées",
+    "Comment proposer un type de préhenseur à partir d’une photo de pièce ? Chez Eurostyle Systems, j’ai développé un prototype qui associe vision par ordinateur et apprentissage automatique pour répondre à cette problématique.",
+    "Mes réalisations",
+    "Segmenter les photos avec OpenCV pour isoler la pièce plastique à analyser.",
+    "Extraire des mesures géométriques décrivant la forme de la pièce.",
+    "Utiliser une forêt aléatoire avec scikit-learn pour proposer un type de préhenseur à partir de ces caractéristiques.",
+    "Développer une interface Streamlit qui affiche la recommandation et la segmentation pour le contrôle visuel.",
+    "Le livrable",
+    "Un prototype reliant l’analyse d’une image à une proposition de préhenseur, avec une interface de visualisation dédiée.",
+    "Python",
+    "OpenCV",
+    "scikit-learn",
+    "Streamlit",
+    "L’ingénierie en pratique .",
+    "Des projets documentés, du prototypage industriel à l’analyse de données, aux applications et aux réseaux.",
+    "",
+    "Smart Industrial Maintenance BI",
+    "Capteurs & incidents MetroPT-3",
+    "Observations par rapport d’incident",
+    "Projet d’équipe à l’ENSAM Rabat sur le compresseur d’un métro. Trois pages Power BI couvrent la vue générale, le suivi des capteurs et l’analyse OLAP des incidents. Sur 1 516 948 observations issues de MetroPT-3, 29 954 (1,97 %) se situent dans les quatre périodes d’incident documentées.",
+    "SocketHub-C — Chat TCP & FTP",
+    "Projet universitaire en C11 et WinSock2 sous Windows : chat TCP et FTP passif, avec authentification FTP et transferts dans un dossier dédié. Gestion des messages fragmentés et des envois partiels ; validation avec PowerShell, curl et SHA-256. Quatre exécutables pour une démonstration locale, sans chiffrement.",
+    "GLCM Texture Classification",
+    "Pipeline Python de classification de textures : prétraitement et matrices de cooccurrence des niveaux de gris (GLCM), puis extraction de 72 caractéristiques sur 944 images DTD. Comparaison SVM / forêt aléatoire : le SVM retenu atteint 53,50 % d’exactitude sur 314 images de test pour huit classes. Une interface Streamlit permet d’explorer les textures, les matrices et les résultats.",
+    "Gripper Vision AI",
+    "Prototype développé chez Eurostyle Systems à Tanger. OpenCV segmente la pièce et extrait ses caractéristiques géométriques. Une forêt aléatoire propose un type de préhenseur, affiché avec la segmentation dans Streamlit.",
+    "Customer Segmentation",
+    "Comparaison de K-Means, de la classification hiérarchique de Ward et de DBSCAN sur les dépenses de 440 clients du jeu de données UCI Wholesale Customers. Le modèle retenu, K-Means à deux groupes, obtient une silhouette de 0,2903 sur l’ensemble des clients.",
+    "Smart Fraud Detection",
+    "Comparaison de la régression logistique, de Random Forest et de XGBoost sur des transactions très déséquilibrées. Une API FastAPI expose la prédiction et un tableau de bord Streamlit permet d’explorer les résultats.",
+    "Classification ML — Arbre de décision",
+    "Comparaison de Random Forest et d’un arbre de décision pour une tâche de classification, avec recherche d’hyperparamètres par GridSearchCV.",
+    "Analyse exploratoire — EDA",
+    "Pipeline d'analyse de données avec Pandas : nettoyage, visualisation avec Seaborn/Matplotlib, insights statistiques.",
+    "Système IoT — Redis & Cassandra",
+    "Architecture de traitement de journaux IoT en temps réel avec stockage distribué Redis (cache) + Cassandra (persistance).",
+    "SaadRent — API backend",
+    "API REST Laravel pour le catalogue de véhicules et les réservations. L’authentification JWT protège les opérations utilisateur et les routes d’administration de la flotte.",
+    "Portfolio interactif",
+    "Site personnel réalisé en HTML, CSS et JavaScript, avec une mise en page responsive, des animations et un CV téléchargeable.",
+    "Compétences techniques",
+    "IA & Machine Learning",
+    "Supervised / Unsupervised Learning",
+    "Random Forest, SVM, XGBoost",
+    "Vision par ordinateur avec OpenCV",
+    "NLP — traitement du langage",
+    "Data Science & Analytics",
+    "Pandas, NumPy, Matplotlib",
+    "EDA — Analyse exploratoire",
+    "Feature Engineering",
+    "Tableaux de bord Power BI et mesures DAX",
+    "Data Engineering",
+    "SQL / NoSQL (Redis, Cassandra)",
+    "IoT Data Pipelines",
+    "ETL avec Python et Power Query (M)",
+    "Big Data concepts",
+    "Développement & DevOps",
+    "Python, C11, JavaScript, HTML/CSS",
+    "Git / GitHub — versioning",
+    "Linux — shell scripting",
+    "API REST, sockets TCP et FTP avec WinSock2",
+    "Certifications",
+    "Supervised Learning with scikit-learn",
+    "14 novembre 2026 · 4 h",
+    "Travaillons ensemble .",
+    "Je recherche un stage technique en data science, machine learning ou développement backend.",
+    "+212 635 678 771",
+    "Votre avis",
+    "Un retour sur mon portfolio ?",
+    "Un projet vous a intéressé ? Une suggestion pour améliorer ce portfolio ? Je serai ravi de vous lire.",
+    "Votre commentaire m’est envoyé par e-mail. Il ne sera pas publié sur le site.",
+    "Votre nom (obligatoire)",
+    "Votre e-mail (obligatoire)",
+    "Votre commentaire (obligatoire)",
+    "Entre 10 et 5 000 caractères.",
+    "En envoyant ce formulaire, vous transmettez votre nom, votre e-mail et votre commentaire à FormSubmit pour leur envoi à Saad. Votre e-mail me permettra de vous répondre.",
+    "Un problème avec le formulaire ? Écrivez-moi directement ."
+  ],
+  "projects": [
+    {
+      "title": "Smart Industrial Maintenance BI",
+      "category": "data",
+      "copy": [
+        "Business Intelligence · IoT industriel 2026",
+        "Observations par rapport d’incident",
+        "Projet d’équipe à l’ENSAM Rabat sur le compresseur d’un métro. Trois pages Power BI couvrent la vue générale, le suivi des capteurs et l’analyse OLAP des incidents. Sur 1 516 948 observations issues de MetroPT-3, 29 954 (1,97 %) se situent dans les quatre périodes d’incident documentées.",
+        "Power BI Power Query (M) DAX Python pandas LaTeX"
+      ],
+      "links": [
+        "https://github.com/saadshr/smart-industrial-maintenance-bi",
+        "https://github.com/saadshr/smart-industrial-maintenance-bi/blob/main/BI_MetroPT_Report/output/BI_MetroPT_Report.pdf"
+      ],
+      "illustrations": []
+    },
+    {
+      "title": "SocketHub-C — Chat TCP & FTP",
+      "category": "network",
+      "copy": [
+        "Programmation réseau · C natif 2026",
+        "Projet universitaire en C11 et WinSock2 sous Windows : chat TCP et FTP passif, avec authentification FTP et transferts dans un dossier dédié. Gestion des messages fragmentés et des envois partiels ; validation avec PowerShell, curl et SHA-256. Quatre exécutables pour une démonstration locale, sans chiffrement.",
+        "C11 WinSock2 GCC PowerShell TCP / FTP"
+      ],
+      "links": [
+        "https://github.com/saadshr/socket-network-programming",
+        "https://github.com/saadshr/socket-network-programming/blob/main/presentation/output/SocketHub-C_Presentation.pdf"
+      ],
+      "illustrations": [
+        "<svg viewBox=\"0 0 220 104\" focusable=\"false\">\n            <path class=\"visual-guide\" d=\"M32 17h156v70H32z M110 10v84M25 52h170\"/>\n            <rect class=\"visual-surface\" x=\"37\" y=\"33\" width=\"43\" height=\"31\" rx=\"4\"/>\n            <path class=\"visual-line\" d=\"M43 40h31M48 49l-4 4 4 4m17-8 4 4-4 4M58 64v9m-11 0h22\"/>\n            <rect class=\"visual-surface\" x=\"144\" y=\"25\" width=\"36\" height=\"54\" rx=\"5\"/>\n            <path class=\"visual-line\" d=\"M151 37h16m-16 13h16m-16 13h16\"/>\n            <circle class=\"visual-dot\" cx=\"172\" cy=\"37\" r=\"2\"/>\n            <circle class=\"visual-dot\" cx=\"172\" cy=\"50\" r=\"2\"/>\n            <circle class=\"visual-dot\" cx=\"172\" cy=\"63\" r=\"2\"/>\n            <path class=\"visual-line\" d=\"M80 43h63m-6-5 6 5-6 5\"/>\n            <path class=\"visual-line visual-accent\" d=\"M143 63H81m6-5-6 5 6 5\"/>\n            <rect class=\"visual-shape\" x=\"103\" y=\"38\" width=\"12\" height=\"10\" rx=\"2\"/>\n            <rect class=\"visual-highlight\" x=\"113\" y=\"58\" width=\"12\" height=\"10\" rx=\"2\"/>\n          </svg>"
+      ]
+    },
+    {
+      "title": "GLCM Texture Classification",
+      "category": "ai",
+      "copy": [
+        "Vision par ordinateur · Textures 2026",
+        "Pipeline Python de classification de textures : prétraitement et matrices de cooccurrence des niveaux de gris (GLCM), puis extraction de 72 caractéristiques sur 944 images DTD. Comparaison SVM / forêt aléatoire : le SVM retenu atteint 53,50 % d’exactitude sur 314 images de test pour huit classes. Une interface Streamlit permet d’explorer les textures, les matrices et les résultats.",
+        "Python NumPy OpenCV scikit-image scikit-learn Streamlit"
+      ],
+      "links": [
+        "https://github.com/saadshr/glcm-texture-classification",
+        "https://github.com/saadshr/glcm-texture-classification/blob/main/rapport/rapport_glcm.pdf",
+        "https://github.com/saadshr/glcm-texture-classification/blob/main/docs/presentation_final/presentation_glcm_ensam_finale.pdf"
+      ],
+      "illustrations": [
+        "<svg viewBox=\"0 0 220 104\" focusable=\"false\">\n            <path class=\"visual-guide\" d=\"M28 16h164v72H28z\"/>\n            <rect class=\"visual-surface\" x=\"37\" y=\"28\" width=\"48\" height=\"48\" rx=\"4\"/>\n            <path class=\"visual-line\" d=\"M38 40h46M38 52h46M38 64h46M49 29v46m12-46v46m12-46v46\"/>\n            <path class=\"visual-shape\" d=\"M38 29h11v11H38zM61 29h12v11H61zM49 40h12v12H49zM73 40h11v12H73zM38 52h11v12H38zM61 52h12v12H61zM49 64h12v11H49zM73 64h11v11H73z\"/>\n            <path class=\"visual-line\" d=\"M91 52h20m-5-5 5 5-5 5\"/>\n            <rect class=\"visual-surface\" x=\"120\" y=\"28\" width=\"60\" height=\"48\" rx=\"4\"/>\n            <path class=\"visual-guide\" d=\"M132 28v48m12-48v48m12-48v48m12-48v48M120 40h60m-60 12h60m-60 12h60\"/>\n            <path class=\"visual-shape\" d=\"M121 29h11v11h-11zM133 41h11v11h-11zM145 53h11v11h-11zM157 65h11v10h-11z\"/>\n            <path class=\"visual-highlight\" d=\"M133 29h11v11h-11zM145 41h11v11h-11zM157 53h11v11h-11zM169 65h10v10h-10z\"/>\n            <path class=\"vision-scan\" d=\"M117 52h66\"/>\n            <circle class=\"visual-dot\" cx=\"190\" cy=\"52\" r=\"3\"/>\n          </svg>"
+      ]
+    },
+    {
+      "title": "Gripper Vision AI",
+      "category": "ai",
+      "copy": [
+        "Vision par ordinateur 2026",
+        "Prototype développé chez Eurostyle Systems à Tanger. OpenCV segmente la pièce et extrait ses caractéristiques géométriques. Une forêt aléatoire propose un type de préhenseur, affiché avec la segmentation dans Streamlit.",
+        "Python OpenCV scikit-learn Streamlit"
+      ],
+      "links": [
+        "https://github.com/saadshr/gripper-vision-ai"
+      ],
+      "illustrations": [
+        "<svg viewBox=\"0 0 220 104\" focusable=\"false\">\n            <path class=\"visual-guide\" d=\"M49 15h122v74H49z M110 6v92M36 52h148\"/>\n            <path class=\"visual-shape\" d=\"M86 31h43l20 16v24l-19 10H94L72 65V44z\"/>\n            <path class=\"visual-corners\" d=\"M60 35V22h14m72 0h14v13m0 34v13h-14m-72 0H60V69\"/>\n            <path class=\"vision-scan\" d=\"M54 52h112\"/>\n          </svg>"
+      ]
+    },
+    {
+      "title": "Customer Segmentation",
+      "category": "ai",
+      "copy": [
+        "Apprentissage non supervisé 2026",
+        "Comparaison de K-Means, de la classification hiérarchique de Ward et de DBSCAN sur les dépenses de 440 clients du jeu de données UCI Wholesale Customers. Le modèle retenu, K-Means à deux groupes, obtient une silhouette de 0,2903 sur l’ensemble des clients.",
+        "Python pandas scikit-learn Jupyter"
+      ],
+      "links": [
+        "https://github.com/saadshr/ml2-customer-segmentation",
+        "https://github.com/saadshr/ml2-customer-segmentation/blob/main/reports/latex/main.pdf"
+      ],
+      "illustrations": [
+        "<svg viewBox=\"0 0 220 104\" focusable=\"false\">\n            <path class=\"visual-guide\" d=\"M41 16v72h143M41 36h143M41 62h143M77 16v72m36-72v72m36-72v72\"/>\n            <g class=\"cluster-a\">\n              <ellipse cx=\"85\" cy=\"62\" rx=\"29\" ry=\"17\" transform=\"rotate(-23 85 62)\"/>\n              <circle cx=\"66\" cy=\"66\" r=\"3\"/><circle cx=\"77\" cy=\"59\" r=\"3\"/><circle cx=\"84\" cy=\"70\" r=\"3\"/><circle cx=\"98\" cy=\"55\" r=\"3\"/><circle cx=\"91\" cy=\"60\" r=\"4\"/>\n            </g>\n            <g class=\"cluster-b\">\n              <ellipse cx=\"146\" cy=\"35\" rx=\"28\" ry=\"16\" transform=\"rotate(-20 146 35)\"/>\n              <circle cx=\"129\" cy=\"37\" r=\"3\"/><circle cx=\"139\" cy=\"42\" r=\"3\"/><circle cx=\"159\" cy=\"38\" r=\"3\"/><circle cx=\"163\" cy=\"28\" r=\"3\"/><circle cx=\"147\" cy=\"33\" r=\"4\"/>\n            </g>\n          </svg>"
+      ]
+    },
+    {
+      "title": "Smart Fraud Detection",
+      "category": "ai",
+      "copy": [
+        "Machine Learning · Transactions 2026",
+        "Comparaison de la régression logistique, de Random Forest et de XGBoost sur des transactions très déséquilibrées. Une API FastAPI expose la prédiction et un tableau de bord Streamlit permet d’explorer les résultats.",
+        "Python scikit-learn XGBoost FastAPI Streamlit"
+      ],
+      "links": [
+        "https://github.com/saadshr/fraud_detection"
+      ],
+      "illustrations": [
+        "<svg viewBox=\"0 0 220 104\" focusable=\"false\">\n            <path class=\"visual-guide\" d=\"M35 18h150v68H35z M48 30v44M81 30v44M114 30v44M147 30v44\"/>\n            <path class=\"visual-line\" d=\"M48 52h63\"/>\n            <circle class=\"visual-dot\" cx=\"52\" cy=\"52\" r=\"4\"/>\n            <circle class=\"visual-dot\" cx=\"70\" cy=\"52\" r=\"4\"/>\n            <circle class=\"visual-dot\" cx=\"88\" cy=\"52\" r=\"4\"/>\n            <path class=\"visual-shape\" d=\"M123 36l16 16-16 16-16-16z\"/>\n            <path class=\"visual-line\" d=\"M139 52h9l13 17h11\"/>\n            <path class=\"visual-line visual-accent\" d=\"M139 52h9l13-17h11\"/>\n            <circle class=\"visual-dot\" cx=\"173\" cy=\"69\" r=\"4\"/>\n            <circle class=\"visual-dot visual-accent\" cx=\"173\" cy=\"35\" r=\"6\"/>\n          </svg>"
+      ]
+    },
+    {
+      "title": "Classification ML — Arbre de décision",
+      "category": "ai",
+      "copy": [
+        "Machine Learning 2024",
+        "Comparaison de Random Forest et d’un arbre de décision pour une tâche de classification, avec recherche d’hyperparamètres par GridSearchCV.",
+        "Python scikit-learn GridSearchCV Matplotlib"
+      ],
+      "links": [],
+      "illustrations": [
+        "<svg viewBox=\"0 0 220 104\" focusable=\"false\">\n            <path class=\"visual-guide\" d=\"M38 25h144M38 52h144M38 79h144\"/>\n            <path class=\"visual-line\" d=\"M110 26v13H71v13m39-13h39v13M71 55v13H50v12m21-12h21v12m57-25v13h-21v12m21-12h21v12\"/>\n            <rect class=\"visual-shape\" x=\"98\" y=\"17\" width=\"24\" height=\"15\" rx=\"4\"/>\n            <rect class=\"visual-surface\" x=\"61\" y=\"46\" width=\"20\" height=\"13\" rx=\"3\"/>\n            <rect class=\"visual-surface\" x=\"139\" y=\"46\" width=\"20\" height=\"13\" rx=\"3\"/>\n            <circle class=\"visual-dot\" cx=\"50\" cy=\"81\" r=\"4\"/><circle class=\"visual-dot visual-accent\" cx=\"92\" cy=\"81\" r=\"4\"/>\n            <circle class=\"visual-dot\" cx=\"128\" cy=\"81\" r=\"4\"/><circle class=\"visual-dot visual-accent\" cx=\"170\" cy=\"81\" r=\"4\"/>\n          </svg>"
+      ]
+    },
+    {
+      "title": "Analyse exploratoire — EDA",
+      "category": "data",
+      "copy": [
+        "Data Analysis 2024",
+        "Pipeline d'analyse de données avec Pandas : nettoyage, visualisation avec Seaborn/Matplotlib, insights statistiques.",
+        "Pandas Seaborn NumPy"
+      ],
+      "links": [],
+      "illustrations": [
+        "<svg viewBox=\"0 0 220 104\" focusable=\"false\">\n            <path class=\"visual-guide\" d=\"M45 22h130M45 40h130M45 59h130\"/>\n            <path class=\"visual-line\" d=\"M45 18v62h132\"/>\n            <path class=\"visual-shape\" d=\"M56 80V69h14v11z M74 80V55h14v25z M92 80V39h14v41z M110 80V33h14v47z M128 80V49h14v31z M146 80V65h14v15z\"/>\n            <path class=\"visual-line visual-accent\" d=\"M52 72c17-1 22-19 38-32 10-9 21-14 33-9 17 7 18 28 44 40\"/>\n          </svg>"
+      ]
+    },
+    {
+      "title": "Système IoT — Redis & Cassandra",
+      "category": "data",
+      "copy": [
+        "Data Engineering 2024",
+        "Architecture de traitement de journaux IoT en temps réel avec stockage distribué Redis (cache) + Cassandra (persistance).",
+        "Redis Cassandra Python IoT"
+      ],
+      "links": [],
+      "illustrations": [
+        "<svg viewBox=\"0 0 220 104\" focusable=\"false\">\n            <path class=\"visual-guide\" d=\"M35 19h150v66H35z\"/>\n            <path class=\"visual-line\" d=\"M63 52h38m-7-5 7 5-7 5m25-5h38m-7-5 7 5-7 5\"/>\n            <circle class=\"visual-surface\" cx=\"53\" cy=\"52\" r=\"10\"/>\n            <circle class=\"visual-dot\" cx=\"53\" cy=\"52\" r=\"3\"/>\n            <path class=\"visual-shape\" d=\"M101 52l9-12h12l-9 12 9 12h-12z\"/>\n            <path class=\"visual-surface\" d=\"M157 42c0-9 24-9 24 0v20c0 9-24 9-24 0z\"/>\n            <path class=\"visual-line visual-accent\" d=\"M157 43c0 8 24 8 24 0m-24 10c0 8 24 8 24 0\"/>\n          </svg>"
+      ]
+    },
+    {
+      "title": "SaadRent — API backend",
+      "category": "web",
+      "copy": [
+        "Backend · API REST 2026",
+        "API REST Laravel pour le catalogue de véhicules et les réservations. L’authentification JWT protège les opérations utilisateur et les routes d’administration de la flotte.",
+        "Laravel PHP MySQL JWT"
+      ],
+      "links": [
+        "https://github.com/saadshr/carrental-backend",
+        "https://github.com/saadshr/carrental-frontend"
+      ],
+      "illustrations": [
+        "<svg viewBox=\"0 0 220 104\" focusable=\"false\">\n            <path class=\"visual-guide\" d=\"M31 22h158v60H31z\"/>\n            <path class=\"visual-line\" d=\"M75 52h21m28 0h24m-57-4 5 4-5 4m52-8 5 4-5 4\"/>\n            <rect class=\"visual-surface\" x=\"38\" y=\"38\" width=\"37\" height=\"28\" rx=\"4\"/>\n            <path class=\"visual-line\" d=\"M38 46h37M46 54h11m-11 5h19\"/>\n            <rect class=\"visual-shape\" x=\"96\" y=\"38\" width=\"28\" height=\"28\" rx=\"5\"/>\n            <path class=\"visual-line\" d=\"M106 47l-5 5 5 5m8-10 5 5-5 5\"/>\n            <path class=\"visual-surface\" d=\"M148 42c0-9 34-9 34 0v20c0 9-34 9-34 0z\"/>\n            <path class=\"visual-line visual-accent\" d=\"M148 43c0 8 34 8 34 0m-34 10c0 8 34 8 34 0\"/>\n          </svg>"
+      ]
+    },
+    {
+      "title": "Portfolio interactif",
+      "category": "web",
+      "copy": [
+        "Web Dev 2025",
+        "Site personnel réalisé en HTML, CSS et JavaScript, avec une mise en page responsive, des animations et un CV téléchargeable.",
+        "HTML CSS JavaScript Git"
+      ],
+      "links": [
+        "https://github.com/saadshr/saadshr.github.io",
+        "https://saadshr.github.io/"
+      ],
+      "illustrations": [
+        "<svg viewBox=\"0 0 220 104\" focusable=\"false\">\n            <path class=\"visual-guide\" d=\"M34 18h152v68H34z\"/>\n            <rect class=\"visual-surface\" x=\"47\" y=\"26\" width=\"105\" height=\"52\" rx=\"5\"/>\n            <path class=\"visual-line\" d=\"M47 37h105m-94 9h30m-30 7h19\"/>\n            <rect class=\"visual-highlight\" x=\"97\" y=\"45\" width=\"42\" height=\"22\" rx=\"3\"/>\n            <rect class=\"visual-highlight\" x=\"58\" y=\"61\" width=\"25\" height=\"6\" rx=\"2\"/>\n            <rect class=\"visual-surface\" x=\"143\" y=\"44\" width=\"27\" height=\"43\" rx=\"5\"/>\n            <path class=\"visual-line\" d=\"M150 54h13m-13 7h10m-7 18h7\"/>\n            <rect class=\"visual-highlight\" x=\"150\" y=\"65\" width=\"13\" height=\"8\" rx=\"2\"/>\n          </svg>",
+        "<svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z\"/></svg>",
+        "<svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6\"/><polyline points=\"15 3 21 3 21 9\"/><line x1=\"10\" y1=\"14\" x2=\"21\" y2=\"3\"/></svg>"
+      ]
+    }
+  ],
+  "fileHashes": {
+    "assets/metropt-overview.webp": "a47d5fbcf11a2f6f93031a4a16a20dc4332d4253615ec2db998730fb7ec6222e",
+    "assets/portfolio-banner.svg": "327457a93ee763ea66d3cd7eb06d9dbe6dc958c3fc45c14fbf4424924e3a6925",
+    "assets/profile.webp": "9da89030626c26eece5510eb75b1afba861d1231f83c503b6e758d2ce2f3a8b2",
+    "assets/saad-monogram.svg": "bb770726ea5704a462648c519ab1dca56c45097435b4788959c4dc721e7b1f6f",
+    "assets/sockethub-network.png": "435f2829e1f379e3630758da0cdad2922dadc9de8e4b7659c69aff1a4fce43a1",
+    "assets/tech/LICENSE": "121194741d4a915b9f5890fdd6dd95121f9b1f816517c792358d72d7c838d664",
+    "assets/tech/cassandra-original.svg": "9b768d3057b8963787ebddf6ecd83ad876956884c8354455b6ac99343df382ae",
+    "assets/tech/css3-original.svg": "36b7d94b657d571d3f94042acbf6a4c86a5301a222f83f4b4583ad2acf6e297d",
+    "assets/tech/git-original.svg": "717a57ea97bf7e86de721dab3e68afac66332a10676d5c9abce4ae6a5a9c9983",
+    "assets/tech/html5-original.svg": "34826e5b3315daadf4fa15f723a3c1d5ba4a89277bfd94e22ac4d7d3d54338c5",
+    "assets/tech/javascript-original.svg": "0656ff65fc8eeacda5c78d7f9ffe91ec1eb919db64f56e0b7dcd460af4bbd36c",
+    "assets/tech/jupyter-original.svg": "9b246fe756a3b600f68a7af1f17702033a1cdb6417da3a9f695337f584b5d545",
+    "assets/tech/linux-plain.svg": "f262932ac85eed81a79b47184b52210c83d6edb09408f50245ef285435f86f8b",
+    "assets/tech/matplotlib-original.svg": "c93696650c82f3c87b0c7228b501187feab0c10326249ffa1ea8b4c196e57f1b",
+    "assets/tech/numpy-original.svg": "efd53b9bf8637500d43ece39fe7ac43c972066f7166e408c5fd13e7cb73d7a05",
+    "assets/tech/opencv-original.svg": "a7adfae29bdb714195ea9b31b4f6f3ff7cf21fb448ab244f6110987280bd7b7e",
+    "assets/tech/pandas-original.svg": "0051003a5e5f8739c3304386456843a51be4717dab49c4fea6732ecc6e891b3d",
+    "assets/tech/python-original.svg": "71493b4a732f0532b3a03a7a95da3ee11a65766367c8303b901ffbe7bf91a3a2",
+    "assets/tech/redis-original.svg": "4707378b190878f36f7e6e1c01fa3ee7e7884c76101809d191dddd943a2e6bdb",
+    "assets/tech/scikitlearn-original.svg": "d60362a1c43c5571876ebaab923f7783f6f7d3bd64bd78cca765a451dc5e92e2",
+    "assets/tech/streamlit-original.svg": "e6d3baa8583e9c812b228f4f507d8f386898d05a65ef787fe34b54435a6f4cea",
+    "assets/tech/tensorflow-original.svg": "44f2bb3db305bc30f50ec0578f7a4a840c82c3544d36e436ab7d8afee3937b71",
+    "profile.png": "5fc8e52d028cc5316066d79763bdf760d0a20447ad0ba7bec8559e86f90bab3d",
+    "saad_sahraoui_cv.pdf": "68092144f2ef99fbc1ece752a56b337b8689491c5f2d2c19911da15ffee39430",
+    "saad_sahraoui_cv.tex": "9eb3e0e25ca03eca6168f99073eb897b371e73aff38afac0a389e60bbf39387c"
+  },
+  "linkCounts": {
+    "https://saadshr.github.io/": 2,
+    "assets/saad-monogram.svg": 1,
+    "style.css": 1,
+    "#hero": 4,
+    "#about": 2,
+    "#experience": 1,
+    "#projects": 2,
+    "#skills": 1,
+    "#certifications": 1,
+    "#contact": 2,
+    "saad_sahraoui_cv.pdf": 1,
+    "https://github.com/saadshr": 2,
+    "https://www.linkedin.com/in/saad-sahraoui/": 2,
+    "mailto:saad20azmm@gmail.com": 3,
+    "https://wa.me/212635678771": 2,
+    "https://github.com/saadshr/gripper-vision-ai": 2,
+    "https://github.com/saadshr/smart-industrial-maintenance-bi": 1,
+    "https://github.com/saadshr/smart-industrial-maintenance-bi/blob/main/BI_MetroPT_Report/output/BI_MetroPT_Report.pdf": 1,
+    "https://github.com/saadshr/socket-network-programming": 1,
+    "https://github.com/saadshr/socket-network-programming/blob/main/presentation/output/SocketHub-C_Presentation.pdf": 1,
+    "https://github.com/saadshr/glcm-texture-classification": 1,
+    "https://github.com/saadshr/glcm-texture-classification/blob/main/rapport/rapport_glcm.pdf": 1,
+    "https://github.com/saadshr/glcm-texture-classification/blob/main/docs/presentation_final/presentation_glcm_ensam_finale.pdf": 1,
+    "https://github.com/saadshr/ml2-customer-segmentation": 1,
+    "https://github.com/saadshr/ml2-customer-segmentation/blob/main/reports/latex/main.pdf": 1,
+    "https://github.com/saadshr/fraud_detection": 1,
+    "https://github.com/saadshr/carrental-backend": 1,
+    "https://github.com/saadshr/carrental-frontend": 1,
+    "https://github.com/saadshr/saadshr.github.io": 1,
+    "https://www.datacamp.com/courses/supervised-learning-with-scikit-learn": 1,
+    "tel:+212635678771": 1
+  },
+  "form": "<form class=\"feedback-form\" action=\"https://formsubmit.co/saad20azmm@gmail.com\" method=\"POST\" aria-labelledby=\"commentaires-title\" aria-describedby=\"feedback-privacy\">\n      <input type=\"hidden\" name=\"_subject\" value=\"Nouveau commentaire sur mon portfolio\">\n      <input type=\"hidden\" name=\"_template\" value=\"table\">\n      <input class=\"feedback-trap\" type=\"text\" name=\"_honey\" tabindex=\"-1\" autocomplete=\"off\" aria-hidden=\"true\">\n      <div class=\"feedback-fields\">\n        <div class=\"feedback-field\">\n          <label for=\"feedback-name\">Votre nom <span>(obligatoire)</span></label>\n          <input id=\"feedback-name\" name=\"name\" type=\"text\" autocomplete=\"name\" maxlength=\"100\" placeholder=\"Votre nom\" required>\n        </div>\n        <div class=\"feedback-field\">\n          <label for=\"feedback-email\">Votre e-mail <span>(obligatoire)</span></label>\n          <input id=\"feedback-email\" name=\"email\" type=\"email\" autocomplete=\"email\" maxlength=\"254\" placeholder=\"vous@exemple.com\" required>\n        </div>\n      </div>\n      <div class=\"feedback-field\">\n        <label for=\"feedback-message\">Votre commentaire <span>(obligatoire)</span></label>\n        <textarea id=\"feedback-message\" name=\"message\" rows=\"6\" minlength=\"10\" maxlength=\"5000\" placeholder=\"Partagez votre avis, une idée ou une suggestion…\" aria-describedby=\"feedback-hint\" required></textarea>\n        <p class=\"feedback-hint\" id=\"feedback-hint\">Entre 10 et 5 000 caractères.</p>\n      </div>\n      <p class=\"feedback-privacy\" id=\"feedback-privacy\">En envoyant ce formulaire, vous transmettez votre nom, votre e-mail et votre commentaire à FormSubmit pour leur envoi à Saad. Votre e-mail me permettra de vous répondre.</p>\n      <button class=\"button primary\" type=\"submit\">Envoyer mon commentaire</button>\n      <p class=\"feedback-hint\">Un problème avec le formulaire ? <a href=\"mailto:saad20azmm@gmail.com\">Écrivez-moi directement</a>.</p>\n    </form>"
+}
