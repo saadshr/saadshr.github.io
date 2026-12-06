@@ -34,18 +34,37 @@ async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [3
     check(await page.locator('.case-overview a[href^="#case-"]').evaluateAll(links =>
       links.every(link => link.textContent.trim() && parseFloat(getComputedStyle(link).fontSize) >= 12)),
       `${width}: dossier actions have visible text labels`);
+    check(await page.locator('.case-study').count() === 4, `${width}: four featured cases`);
+    check(await page.locator('.case-overview').evaluateAll(cards => cards.every(card =>
+      card.scrollWidth <= card.clientWidth + 2 && card.scrollHeight <= card.clientHeight + 2)),
+      `${width}: project previews and actions fit inside each card`);
     if (width >= 1024) {
-      check(await page.locator('#hero').evaluate(element => element.getBoundingClientRect().bottom <= innerHeight),
+      check(await page.locator('#hero').evaluate(element =>
+        element.offsetHeight + document.querySelector('#nav').offsetHeight <= innerHeight + 2),
         `${width}: desktop introduction fits the viewport height`);
+      check(await page.locator('#projects').evaluate(element =>
+        element.getBoundingClientRect().height <= innerHeight - document.querySelector('#nav').offsetHeight + 2),
+        `${width}: four-case gallery fits one desktop screen`);
+      check(await page.locator('.case-study').evaluateAll(cards => {
+        const bounds = cards.map(card => card.getBoundingClientRect());
+        return Math.abs(bounds[0].top - bounds[1].top) < 2 &&
+          Math.abs(bounds[2].top - bounds[3].top) < 2 && bounds[2].top > bounds[0].bottom;
+      }), `${width}: featured cases form a two-by-two grid`);
     }
+    await page.locator('#projects').scrollIntoViewIfNeeded();
+    await page.waitForFunction(() => [...document.querySelectorAll('.case-preview img')]
+      .every(image => image.complete && image.naturalWidth > 0));
+    check(await page.locator('.case-preview img').count() === 4,
+      `${width}: all four project previews load`);
 
     // Check the initial gallery too: technology chips must not cover the BI action.
     await page.locator('.case-overview a[href="#case-bi"]').click();
     check(await page.locator('#case-bi').getAttribute('open') !== null,
       `${width}: initial BI action receives pointer input`);
-    await page.locator('#case-bi > summary').click();
+    await page.locator('.case-viewer-close').click();
+    await page.waitForFunction(() => !document.querySelector('#case-bi').open);
     check(await page.locator('#case-bi').getAttribute('open') === null,
-      `${width}: BI disclosure closes natively`);
+      `${width}: BI dossier closes and restores its source`);
 
     for (const [filter, count] of [['ai', 5], ['data', 3], ['web', 2], ['network', 1], ['all', 11]]) {
       await page.locator(`[data-filter="${filter}"]`).click();
@@ -55,7 +74,7 @@ async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [3
         `${width}: ${filter} pressed state`);
       check((await page.locator('.project-count').textContent()).startsWith(String(count)),
         `${width}: ${filter} live count`);
-      check(await page.locator('.case-study').count() === 3, `${width}: selected cases remain independent`);
+      check(await page.locator('.case-study').count() === 4, `${width}: selected cases remain independent`);
     }
     await page.locator('[data-filter="web"]').click();
     // A deep link must reveal a project hidden by the current filter.
@@ -63,11 +82,20 @@ async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [3
     await page.waitForFunction(() => !document.querySelector('#project-glcm').hidden &&
       document.querySelector('#project-glcm details').open);
     check(await page.locator('#project-glcm').isVisible(), `${width}: filtered deep link is revealed`);
-    for (const slug of ['gripper', 'bi', 'saadrent']) {
-      await page.locator(`.case-overview a[href="#case-${slug}"]`).click();
+    for (const slug of ['gripper', 'bi', 'saadrent', 'fraud']) {
+      const action = page.locator(`.case-overview a[href="#case-${slug}"]`);
+      await action.click();
       await page.waitForFunction(id => document.getElementById(id).open, `case-${slug}`);
       check(await page.locator(`#case-${slug}`).getAttribute('open') !== null,
         `${width}: ${slug} case destination opens`);
+      check(await page.locator('#case-viewer').evaluate(element =>
+        element.open && element.scrollWidth <= element.clientWidth),
+        `${width}: ${slug} dossier is modal and does not overflow`);
+      await page.keyboard.press('Escape');
+      await page.waitForFunction(id => !document.querySelector('#case-viewer').open &&
+        !document.getElementById(id).open, `case-${slug}`);
+      check(await action.evaluate(element => element === document.activeElement),
+        `${width}: ${slug} Escape restores action focus`);
     }
     // Expand every archive entry and inspect both content and artwork at this width.
     await page.evaluate(() => {
@@ -138,6 +166,14 @@ async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [3
     const response = await page.request.get(`${origin}/${asset}`);
     check(response.ok(), `${asset}: downloadable resource returns success`);
   }
+  await page.goto(`${origin}/?history-check=1`, { waitUntil: 'networkidle' });
+  await page.locator('.case-overview a[href="#case-saadrent"]').click();
+  await page.waitForFunction(() => document.querySelector('#case-viewer').open);
+  await page.goBack();
+  await page.waitForFunction(() => !document.querySelector('#case-viewer').open &&
+    !document.querySelector('#case-saadrent').open);
+  check(await page.locator('#case-saadrent').getAttribute('open') === null,
+    'browser Back closes the dossier when returning to an empty fragment');
   check(errors.length === 0, 'no browser runtime or console errors');
   return { assertions: results.length, results, errors, failedRequests,
     noFormSubmitted: true, viewports: viewports.map(([width, height]) => `${width}x${height}`) };
