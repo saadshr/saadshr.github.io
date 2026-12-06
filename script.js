@@ -155,6 +155,67 @@ function setupProjectMotion() {
 setupProjectMotion();
 setupMobileNavigation();
 
+// Keep the four project previews stable while their complete dossiers are read.
+function setupCaseViewer() {
+  const dialog = document.querySelector('#case-viewer');
+  if (!dialog || typeof dialog.showModal !== 'function') return null;
+  const body = dialog.querySelector('.case-viewer-body');
+  const title = dialog.querySelector('#case-viewer-title');
+  const closeButton = dialog.querySelector('.case-viewer-close');
+  const locations = new Map();
+  let active;
+  let opener;
+
+  for (const dossier of document.querySelectorAll('.case-dossier')) {
+    const marker = document.createComment('Dossier location');
+    dossier.before(marker);
+    locations.set(dossier, {
+      marker,
+      title: dossier.closest('.case-study').querySelector('h3').textContent
+    });
+  }
+
+  function restore() {
+    if (!active) return;
+    const { marker } = locations.get(active);
+    marker.after(active);
+    active.open = false;
+    active = null;
+    document.documentElement.classList.remove('case-viewer-open');
+    if (opener?.isConnected) opener.focus({ preventScroll: true });
+    scheduleReadingUpdate();
+  }
+
+  function open(dossier, trigger) {
+    if (!locations.has(dossier) || (dialog.open && active === dossier)) return;
+    if (active) restore();
+    opener = trigger instanceof HTMLElement && trigger !== document.body ? trigger :
+      document.querySelector(`.case-overview a[href="#${dossier.id}"]`);
+    active = dossier;
+    title.textContent = locations.get(dossier).title;
+    body.append(dossier);
+    dossier.open = true;
+    document.querySelector('#projects').scrollIntoView({ block: 'start' });
+    if (!dialog.open) dialog.showModal();
+    dialog.scrollTop = 0;
+    document.documentElement.classList.add('case-viewer-open');
+    closeButton.focus({ preventScroll: true });
+    // Initial fragment navigation can move focus after the deferred script runs.
+    requestAnimationFrame(() => {
+      if (dialog.open) {
+        dialog.scrollTop = 0;
+        closeButton.focus({ preventScroll: true });
+      }
+    });
+  }
+
+  closeButton.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('close', restore);
+  document.documentElement.dataset.caseViewer = 'ready';
+  return { open, close: () => { if (dialog.open) dialog.close(); } };
+}
+
+const caseViewer = setupCaseViewer();
 
 // Hash destinations remain useful inside native disclosures and filtered entries.
 function revealDestination() {
@@ -165,13 +226,21 @@ function revealDestination() {
     return;
   }
   const target = id && document.getElementById(id);
-  if (!target) return;
+  if (!target) {
+    caseViewer?.close();
+    return;
+  }
+  const dossier = target.closest('details');
+  if (caseViewer && dossier?.classList.contains('case-dossier')) {
+    caseViewer.open(dossier, document.activeElement);
+    return;
+  }
+  caseViewer?.close();
   const project = target.closest('#projects-grid > article');
   if (project) {
     if (project.hidden) showProjects('all');
     project.querySelector('details').open = true;
   }
-  const dossier = target.closest('details');
   if (dossier) dossier.open = true;
   requestAnimationFrame(() => {
     target.scrollIntoView({ block: 'start' });
@@ -181,6 +250,13 @@ function revealDestination() {
 window.addEventListener('hashchange', revealDestination);
 document.addEventListener('click', event => {
   const link = event.target.closest('a[href^="#"]');
+  const dossier = link && document.getElementById(link.hash.slice(1));
+  if (caseViewer && dossier?.classList.contains('case-dossier')) {
+    event.preventDefault();
+    if (link.hash !== location.hash) history.pushState(null, '', link.hash);
+    caseViewer.open(dossier, link);
+    return;
+  }
   if (link && link.hash === location.hash) revealDestination();
 });
 for (const details of document.querySelectorAll('details')) {
