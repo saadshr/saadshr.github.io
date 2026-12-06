@@ -31,6 +31,13 @@ async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [3
     check(structure.projects === 11, `${width}: eleven archive entries`);
     check(new Set(structure.ids).size === structure.ids.length, `${width}: unique IDs`);
     check(structure.brokenAnchors.length === 0, `${width}: every internal destination exists`);
+    check(await page.locator('.case-overview a[href^="#case-"]').evaluateAll(links =>
+      links.every(link => link.textContent.trim() && parseFloat(getComputedStyle(link).fontSize) >= 12)),
+      `${width}: dossier actions have visible text labels`);
+    if (width >= 1024) {
+      check(await page.locator('#hero').evaluate(element => element.getBoundingClientRect().bottom <= innerHeight),
+        `${width}: desktop introduction fits the viewport height`);
+    }
 
     // Check the initial gallery too: technology chips must not cover the BI action.
     await page.locator('.case-overview a[href="#case-bi"]').click();
