@@ -224,9 +224,9 @@ Comparaison de la régression logistique, de Random Forest et de XGBoost sur des
 
 ### Identité visuelle et accessibilité
 
-Le thème clair d’ingénierie IA associe un fond blanc froid, des cartes blanches, une typographie bleu profond et des accents cobalt et turquoise. Le portrait est encadré, les domaines d’ingénierie sont présentés dès l’accueil et les projets utilisent des cartes avec une hiérarchie commune : domaine, dessin, titre, description, technologies et ressources.
+Le thème clair **Engineering Dossier** associe un fond blanc, une typographie bleu profond et des accents cobalt et turquoise. L’accueil compact mène à trois dossiers : Gripper Vision AI, Smart Industrial Maintenance BI et SaadRent — API backend. L’archive conserve les onze projets, leurs descriptions complètes, dessins, technologies et ressources dans des éléments natifs `details` / `summary`. Les compétences sont reliées à des projets associés ; les coordonnées et le formulaire privé partagent une même section.
 
-Les variables de `:root` dans `style.css` centralisent les couleurs, les polices, les espacements principaux, les rayons et les ombres. Les schémas SVG et le réseau animé sur canvas réutilisent cette palette pour rester lisibles sur fond clair. La typographie utilise les polices système Segoe UI, Bahnschrift et Cascadia Code, avec des alternatives natives ; aucun téléchargement de police ni framework n’est nécessaire. Les grilles s’adaptent aux petits écrans, les liens et boutons ont un focus visible et les animations respectent `prefers-reduced-motion`.
+Les variables de `:root` dans `style.css` centralisent les couleurs, les polices et les dimensions principales. Les dix dessins SVG de l’archive conservent leurs animations, avec pause, suspension hors écran et respect de `prefers-reduced-motion`. Le réseau décoratif sur canvas laisse place à une composition éditoriale. La typographie utilise Segoe UI et les polices système, avec Cascadia Code pour certaines métadonnées ; aucun téléchargement de police ni framework n’est nécessaire. Les dossiers et projets disposent de liens profonds : une destination filtrée est automatiquement rendue visible. Sans JavaScript, la navigation, les descriptions dépliables et le formulaire natif restent accessibles.
 
 Pour vérifier une évolution du thème :
 
@@ -244,7 +244,7 @@ flowchart LR
     A["assets/ · images et logos"] --> B
     B --> F["Filtres et compteur de projets"]
     B --> N["Navigation et progression de lecture"]
-    B --> M["Animation réseau avec contrôle du mouvement"]
+    B --> M["Dessins SVG avec pause et réduction du mouvement"]
     classDef files fill:#E8F1FA,stroke:#2676C9,color:#17365D;
     classDef browser fill:#0A1016,stroke:#8CF0D0,color:#F1F6F6;
     classDef features fill:#E5F6F3,stroke:#16A89A,color:#115E59;
@@ -271,7 +271,7 @@ Ouvrir [le portfolio local](http://127.0.0.1:8000/). Si le dépôt est déjà cl
 
 1. Mettre à jour le profil, les projets ou les liens dans `index.html`.
 2. Placer les illustrations dans `assets/` et les référencer avec des chemins relatifs.
-3. Pour une nouvelle carte, utiliser une catégorie existante : `ai`, `data`, `web` ou `network`. Le filtre et le compteur sont gérés par `script.js`.
+3. Pour une nouvelle entrée de l’archive, utiliser une catégorie existante : `ai`, `data`, `web` ou `network`. Le filtre et le compteur sont gérés par `script.js`. Les trois dossiers sélectionnés sont distincts du jeu d’entrées filtrables.
 4. Prévisualiser le résultat sur ordinateur et mobile ; vérifier les liens, le clavier et les filtres.
 
 ## Structure du dépôt
@@ -279,8 +279,8 @@ Ouvrir [le portfolio local](http://127.0.0.1:8000/). Si le dépôt est déjà cl
 ```text
 saadshr.github.io/
 ├── index.html                    # Profil, parcours, projets, compétences et contact
-├── style.css                     # Thème sombre, composants et responsive
-├── script.js                     # Filtres, navigation et animation réseau
+├── style.css                     # Design system clair, composants et responsive
+├── script.js                     # Filtres, navigation, liens profonds et mouvement
 ├── profile.png                   # Portrait
 ├── saad_sahraoui_cv.pdf           # CV téléchargeable
 ├── assets/
@@ -290,8 +290,28 @@ saadshr.github.io/
 │   ├── profile.webp              # Portrait optimisé
 │   ├── metropt-overview.webp
 │   └── tech/                     # Logos SVG et licence Devicon
+├── tests/                        # Contrat de préservation et contrôles Playwright
+├── docs/                         # Revue et captures avant/après
 └── README.md
 ```
+
+## Vérification du redesign
+
+Depuis la racine du dépôt, sans installation de dépendances :
+
+```powershell
+python -B -m unittest discover -s tests -v
+node --check script.js
+git diff --check
+```
+
+Le contrat de référence dans `tests/content-contract.json` provient du commit `70342c304a340dd640807cdd749b583dcea06a5a`. Les sept tests vérifient le contenu, les onze projets, les ressources, les SVG, les catégories, les destinations et l’intégrité des fichiers d’origine, ainsi que le formulaire complet.
+
+`tests/browser-checks.js` contient une fonction à exécuter avec un outil Playwright existant, après avoir ouvert le serveur local. Elle reçoit la page active, utilise son origine et ne soumet aucun formulaire. Elle couvre les quatre tailles 1440×900, 768×1024, 390×844 et 320×700. Aucune installation de Playwright n’est requise pour les tests Python ; les tests navigateur nécessitent un environnement Playwright déjà disponible.
+
+Les [preuves de revue et captures avant/après](docs/ENGINEERING_DOSSIER_REVIEW.md) précisent les résultats, les écarts intentionnels par rapport aux concepts et les limites. Les tests ne valident ni la livraison d’un e-mail FormSubmit ni les applications des autres dépôts. Les dépendances visuelles externes existantes restent soumises à leur disponibilité.
+
+GitHub Pages est configuré sur `main` à la racine du dépôt. La branche de redesign est destinée à une revue en Pull Request ; pousser cette branche ne constitue pas une autorisation de fusionner ou de publier.
 
 ## Me contacter
 
