@@ -79,6 +79,10 @@ main > section { padding-block: 3rem; }
 .hero-sub { margin-top: 1.7rem; padding-left: 1rem; border-left: 5px solid var(--citron); font-size: clamp(1.1rem,1.7vw,1.5rem); line-height: 1.25; font-weight: 600; letter-spacing: -.035em; }
 .hero-intro { max-width: 56ch; color: var(--ivory); margin-top: 1.4rem; font-size: clamp(1rem,1.15vw,1.125rem); line-height: 1.35; }
 .hero-actions { display: flex; gap: 1.2rem; margin-top: 1.8rem; }
+.hero-cv-actions { display: flex; gap: .625rem; margin-top: .8rem; }
+.hero-cv-actions .button { min-height: 2.75rem; gap: .5rem; padding: .6rem .75rem; font-size: .875rem; white-space: nowrap; }
+.hero-cv-actions .button::after { display: none; }
+.hero-cv-actions svg { flex-shrink: 0; }
 .hero-actions .button { justify-content: space-between; padding: .8rem 1.2rem; min-height: 3.25rem; font-size: 1rem; }
 .hero-actions .button::after { border: 1px solid currentColor; border-radius: 50%; mask: none; background: url("assets/arrow-right.svg") center / 1.6rem no-repeat; width: 2rem; height: 2rem; transform: none; }
 #hero .secondary { border: 1.5px solid var(--ivory); color: var(--ivory); }
@@ -622,7 +626,7 @@ footer a { margin-left: auto; min-height: 2.75rem; display: flex; align-items: c
 /* Keep the introduction usable on laptop-height windows without CSS zoom. */
 @media (min-width: 40.01rem) and (max-height: 46rem) {
   #hero { padding-top: 1rem; }
-  .hero-title { font-size: clamp(4rem,7.5vw,6rem); }
+  .hero-title { font-size: clamp(4rem,7.5vw,5.25rem); }
   .hero-photo-wrap { width: min(100%,16rem); margin-top: 0; }
   .hero-sub { margin-top: 1.25rem; }
   .hero-intro { margin-top: 1rem; }
@@ -642,6 +646,8 @@ footer a { margin-left: auto; min-height: 2.75rem; display: flex; align-items: c
   .case-sidebar { display: none; }
 }
 @media (min-width: 44rem) and (max-height: 46rem) {
+  .hero-inner { padding-block: .5rem; }
+  .hero-content .profile-links { margin-top: .25rem; }
   .case-main { padding: .8rem 1.25rem; }
   .cases-heading { margin-bottom: .75rem; }
   .case-list { gap: .75rem; }

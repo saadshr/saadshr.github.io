@@ -40,7 +40,7 @@ Ce portfolio présente mes projets académiques et mon expérience chez **Eurost
 - **[Parcours & Expérience](index.html#parcours) :** section intégrée à la page principale sur la formation INDIA, les domaines d’apprentissage et le prototype de vision développé pendant le stage d’initiation chez Eurostyle Systems.
 - **Onze projets filtrables :** IA & ML, Données, Web et Réseaux & C.
 - **Compétences :** outils utilisés en apprentissage automatique, analyse, data engineering et développement.
-- **Contact et CV :** liens professionnels et CV au format PDF.
+- **Contact et CV :** liens professionnels et CV au format PDF. Dans l’accueil, « Voir mon CV » ouvre le PDF dans un nouvel onglet et « Télécharger » permet de l’enregistrer ; les deux boutons restent côte à côte sur mobile.
 - **Commentaires privés :** formulaire en bas du portfolio, avec réception par e-mail via FormSubmit.
 - **Navigation accessible :** menu mobile repliable, lien d’évitement, focus clavier visible, navigation active et compteur de projets. Le menu se ferme avec Échap ou après sélection d’une rubrique ; sans JavaScript, tous les liens restent visibles.
 - **Interface responsive :** grille adaptée au mobile, progression de lecture et animation réseau désactivable, respectant la préférence de réduction des mouvements.
