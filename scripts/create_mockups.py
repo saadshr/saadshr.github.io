@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 from collections import Counter
 from pathlib import Path
+from shutil import copyfile
 
 from PIL import Image, ImageColor, ImageDraw, ImageFilter, ImageFont, ImageOps
 
@@ -70,7 +71,7 @@ def render_mockup(source: Image.Image, title: str, *, scale: int = 2,
     return canvas.convert('RGB')
 
 
-def generate(input_dir: Path, output_dir: Path, **options) -> list[Path]:
+def generate(input_dir: Path, output_dir: Path, *, preframed: tuple[str, ...] = (), **options) -> list[Path]:
     if not input_dir.is_dir():
         raise ValueError(f'Screenshot directory does not exist: {input_dir}')
     if input_dir.resolve() == output_dir.resolve():
@@ -81,14 +82,21 @@ def generate(input_dir: Path, output_dir: Path, **options) -> list[Path]:
                   if count > 1]
     if duplicates:
         raise ValueError(f'Duplicate output names; rename these sources first: {duplicates}')
+    missing = set(preframed) - {path.name for path in sources}
+    if missing:
+        raise ValueError(f'Preframed screenshots not found: {sorted(missing)}')
     output_dir.mkdir(parents=True, exist_ok=True)
     outputs = []
     for path in sources:
         with Image.open(path) as image:
-            result = render_mockup(image, path.stem.replace('-', ' ').replace('_', ' '), **options)
+            result = (ImageOps.exif_transpose(image).convert('RGB') if path.name in preframed
+                      else render_mockup(image, path.stem.replace('-', ' ').replace('_', ' '), **options))
         destination = output_dir / f'{path.stem}.png'
-        result.save(destination, format='PNG', optimize=True,
-                    dpi=(96 * options.get('scale', 2),) * 2)
+        if path.name in preframed and path.suffix.lower() == '.png':
+            copyfile(path, destination)
+        else:
+            result.save(destination, format='PNG', optimize=True,
+                        dpi=(96 * options.get('scale', 2),) * 2)
         # Keep the full PNG available for zoom; serve a lighter HiDPI preview.
         preview = result.copy()
         preview.thumbnail((1280, 1280), Image.Resampling.LANCZOS)
@@ -106,11 +114,13 @@ def main() -> None:
     parser.add_argument('--scale', type=int, default=2)
     parser.add_argument('--padding', type=int, default=32)
     parser.add_argument('--toolbar', type=int, default=40)
+    parser.add_argument('--preframed', action='append', default=[], metavar='FILENAME',
+                        help='Keep an already framed screenshot without adding a second frame; repeat for multiple files')
     parser.add_argument('--start', default='#e8eee8', help='Gradient start color')
     parser.add_argument('--end', default='#b4cdbf', help='Gradient end color')
     args = parser.parse_args()
     try:
-        outputs = generate(args.input, args.output, scale=args.scale, padding=args.padding,
+        outputs = generate(args.input, args.output, preframed=tuple(args.preframed), scale=args.scale, padding=args.padding,
                            toolbar=args.toolbar, start=args.start, end=args.end)
     except (ValueError, OSError) as error:
         parser.exit(1, f'Error: {error}\n')

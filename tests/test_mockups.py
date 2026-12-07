@@ -46,6 +46,20 @@ class MockupTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'different'):
                 generate(root, root)
 
+    def test_preframed_png_is_copied_without_a_second_frame(self):
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            source_dir = root / 'screenshots'
+            source_dir.mkdir()
+            source = source_dir / 'framed.png'
+            Image.new('RGB', (1600, 1000), 'navy').save(source)
+            outputs = generate(source_dir, root / 'mockups', preframed=('framed.png',))
+            self.assertEqual(source.read_bytes(), outputs[0].read_bytes())
+            with Image.open(root / 'mockups/framed-preview.webp') as preview:
+                self.assertEqual(preview.size, (1280, 800))
+            with self.assertRaisesRegex(ValueError, 'not found'):
+                generate(source_dir, root / 'mockups', preframed=('missing.png',))
+
 
 if __name__ == '__main__':
     unittest.main()

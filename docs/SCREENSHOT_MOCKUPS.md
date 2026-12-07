@@ -20,15 +20,18 @@ capture d’application inventée.
 Depuis la racine du dépôt :
 
 ```powershell
-python scripts/create_mockups.py
+python scripts/create_mockups.py --preframed maintenance-bi.png
 ```
 
 Le script traite les PNG, JPEG, WebP, BMP et TIFF de `./screenshots/` et écrit
-les fichiers dans `./mockups/`. Les sources existantes sont des copies exactes
-des captures déjà présentes dans `assets/` : SaadRent, Sentinel/Streamlit et
-MetroPT-3/Power BI. Il ne modifie pas ces sources.
+les fichiers dans `./mockups/`. Les sources SaadRent et Sentinel/Streamlit proviennent des captures réelles des
+applications. La source `screenshots/maintenance-bi.png` est une copie exacte de
+`smart-industrial-maintenance-bi/mockups/01-executive-overview.png` : elle possède
+déjà un cadre. `--preframed maintenance-bi.png` conserve donc le PNG fourni sans
+ajouter un deuxième cadre ni modifier ses pixels (4032 × 2408). Cette option
+peut être répétée pour plusieurs sources ; un nom absent est refusé.
 
-Chaque sortie comporte un cadre de fenêtre arrondi, une barre neutre, une ombre
+Chaque nouvelle capture non encadrée reçoit un cadre de fenêtre arrondi, une barre neutre, une ombre
 discrète et un dégradé sauge. La marge est toujours de 32 pixels logiques et la
 barre de 40 pixels ; le contenu garde ses dimensions naturelles. À l’échelle
 par défaut 2, la taille du PNG est donc :
@@ -47,8 +50,8 @@ galerie. L’agrandissement 2× n’invente pas de détails absents des captures
 Options :
 
 ```powershell
-python scripts/create_mockups.py --input screenshots --output mockups --scale 2 --padding 32
-python scripts/create_mockups.py --start "#e8eee8" --end "#b4cdbf"
+python scripts/create_mockups.py --preframed maintenance-bi.png --input screenshots --output mockups --scale 2 --padding 32
+python scripts/create_mockups.py --preframed maintenance-bi.png --start "#e8eee8" --end "#b4cdbf"
 ```
 
 Pillow 12.1.1 est déjà installé dans l’environnement utilisé. La version testée
