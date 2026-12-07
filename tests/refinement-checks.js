@@ -95,6 +95,18 @@ async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [3
       `${width}: application screenshots have readable dimensions rather than compressed banners`);
     check(await page.locator('.case-study--gripper .case-preview img').evaluate(image => image.clientHeight >= 140),
       `${width}: the technical diagram has a sufficiently tall plate`);
+    if (width >= 768) {
+      const lowerCards = await page.locator('.case-study--saadrent, .case-study--fraud').evaluateAll(cards =>
+        cards.map(card => ['.preview-open', '.case-preview figcaption', '.case-identity', '.case-overview > .button']
+          .map(selector => {
+            const { top, height } = card.querySelector(selector).getBoundingClientRect();
+            return { top, height };
+          })));
+      check(lowerCards[0].every((rect, i) => Math.abs(rect.top - lowerCards[1][i].top) < 2),
+        `${width}: lower previews, captions, headings and actions are aligned`);
+      check(Math.abs(lowerCards[0][0].height - lowerCards[1][0].height) < 2,
+        `${width}: SaadRent and Fraud Detection previews have equal heights`);
+    }
 
     if (width <= 1200) await page.locator('.nav-toggle').click();
     await page.locator('#nav-links a[href="#parcours"]').click();
@@ -142,7 +154,7 @@ async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [3
   await zoom.waitForLoadState('domcontentloaded');
   await zoom.waitForFunction(() => document.images[0]?.naturalWidth > 0);
   check(zoom.url().endsWith('/mockups/saadrent.png') && await zoom.locator('img').evaluate(image =>
-    image.naturalWidth === 3968 && image.naturalHeight === 2368), 'click opens the full-resolution 2x PNG');
+    image.naturalWidth === 3298 && image.naturalHeight === 4070), 'click opens the full-resolution 2x PNG');
   await zoom.close();
   await page.goto(`${origin}/parcours.html`);
   await page.waitForURL('**/index.html#parcours');

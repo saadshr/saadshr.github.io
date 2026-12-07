@@ -10,7 +10,11 @@ redirige vers cette section pour conserver les liens locaux déjà ouverts.
 La hauteur de la galerie dépend maintenant de son contenu. Elle n’est plus
 forcée à tenir dans une fenêtre : les images ne sont plus comprimées dans des
 bandeaux. La grille conserve deux colonnes sur ordinateur et une sur mobile.
-Les captures sont affichées intégralement, à leur rapport de dimensions naturel.
+Les aperçus BI et Gripper conservent leur cadrage. Les deux fenêtres de la
+seconde rangée utilisent un rapport 5:4 commun : les captures sont affichées
+sans déformation, à pleine largeur, depuis le haut. Le bas de la capture
+complète de SaadRent reste disponible dans l’agrandissement, sans supprimer
+les côtés de l’interface. Les légendes, titres et boutons sont ainsi alignés.
 Un clic ouvre le PNG haute résolution. Le schéma Gripper est conservé comme
 schéma technique, avec un cadre plus grand ; il n’est pas présenté comme une
 capture d’application inventée.
@@ -25,7 +29,10 @@ python scripts/create_mockups.py --preframed maintenance-bi.png
 
 Le script traite les PNG, JPEG, WebP, BMP et TIFF de `./screenshots/` et écrit
 les fichiers dans `./mockups/`. Les sources SaadRent et Sentinel/Streamlit proviennent des captures réelles des
-applications. La source `screenshots/maintenance-bi.png` est une copie exacte de
+applications. `screenshots/saadrent.jpg` reprend la capture complète
+`carrental-frontend/docs/assets/home-full-desktop-1600.jpg` (1585 × 1931),
+au lieu de l’ancien aperçu 1920 × 1080 ; son PNG encadré mesure 3298 × 4070.
+La source `screenshots/maintenance-bi.png` est une copie exacte de
 `smart-industrial-maintenance-bi/mockups/01-executive-overview.png` : elle possède
 déjà un cadre. `--preframed maintenance-bi.png` conserve donc le PNG fourni sans
 ajouter un deuxième cadre ni modifier ses pixels (4032 × 2408). Cette option
