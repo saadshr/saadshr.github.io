@@ -19,6 +19,12 @@ Un clic ouvre le PNG haute résolution. Le schéma Gripper est conservé comme
 schéma technique, avec un cadre plus grand ; il n’est pas présenté comme une
 capture d’application inventée.
 
+Dans l’archive des onze projets, l’ancienne miniature BI est remplacée par un
+dashboard SVG illustratif : indicateurs, courbe de capteurs et quatre barres
+d’incidents. Son mouvement léger suit le contrôle global de pause, s’arrête
+hors écran et disparaît avec `prefers-reduced-motion`. Les chiffres complets
+restent dans la fiche dépliable ; ce dessin n’est pas un tableau de bord en direct.
+
 ## Générateur Pillow
 
 Depuis la racine du dépôt :

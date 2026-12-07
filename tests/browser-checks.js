@@ -103,8 +103,8 @@ async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [3
       document.querySelector('[data-filter="all"]').click();
       document.querySelectorAll('.archive-details').forEach(details => { details.open = true; });
     });
-    check(await page.locator('#projects-grid .project-visual svg').count() === 10,
-      `${width}: all ten archive SVG illustrations retained`);
+    check(await page.locator('#projects-grid .project-visual svg').count() === 11,
+      `${width}: ten original archive illustrations and the new BI dashboard are present`);
     check(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
       `${width}: expanded archive and cases do not overflow`);
 

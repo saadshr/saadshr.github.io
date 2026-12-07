@@ -248,6 +248,15 @@ html[data-case-viewer="ready"] .case-list .case-dossier { display: none; }
 .proj-card > .project-visual > span { display: none; }
 .proj-card > .project-visual svg { width: 100%; height: 100%; margin: 0; }
 .proj-card > .project-visual svg { transform: scale(1.22); }
+.proj-card > .bi-visual svg { transform: none; }
+.bi-divider { stroke: #c8d3cb; }
+.bi-window-dot { fill: #829a8c; }
+.bi-label { fill: #243b32; font: 7px var(--sans); }
+.bi-metrics rect { fill: #e4ece4; }
+.bi-value { fill: #243b32; font: 600 10px var(--sans); }
+.bi-grid { fill: none; stroke: #d6dfd7; stroke-width: 1; }
+.bi-trend { fill: none; stroke: #2475a0; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.bi-bars rect { fill: #b84643; transform-box: fill-box; transform-origin: center bottom; }
 .resource-short { white-space: nowrap; }
 .archive-report-thumb { display: grid; align-items: center; }
 .archive-report-thumb img { width: 100%; }
@@ -566,6 +575,11 @@ footer a { margin-left: auto; min-height: 2.75rem; display: flex; align-items: c
   }
   /* Animate SVG details while keeping labels, guides and cards still. */
   .project-visual .visual-dot { animation: signal-pulse 4s ease-in-out infinite; }
+  .bi-visual .bi-trend { stroke-dasharray: 100; animation: bi-trace 6s ease-in-out infinite; }
+  .bi-visual .bi-bars rect { animation: bi-bar-rise 5s ease-in-out infinite; }
+  .bi-visual .bi-bars rect:nth-child(2n) { animation-delay: -.8s; }
+  @keyframes bi-trace { 0%, 100% { stroke-dashoffset: 0; } 45% { stroke-dashoffset: 100; } 80% { stroke-dashoffset: 0; } }
+  @keyframes bi-bar-rise { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(.85); } }
   .project-visual .visual-dot:nth-of-type(2n) { animation-delay: -1.3s; }
   .project-visual .visual-dot:nth-of-type(3n) { animation-delay: -2.6s; }
   .project-visual svg *,

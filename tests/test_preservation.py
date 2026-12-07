@@ -52,7 +52,13 @@ class PreservationTests(unittest.TestCase):
                 # Compare only the original project drawing, never incidental UI icons.
                 visual = re.search(r'<div class="project-visual[^\"]*"[\s\S]*?</div>', current)
                 drawings = re.findall(r'<svg\b[\s\S]*?</svg>', visual.group(0)) if visual else []
-                self.assertEqual(drawings, baseline['illustrations'][:1])
+                if 'id="project-bi"' in current:
+                    # The BI thumbnail was explicitly replaced by an animated dashboard.
+                    self.assertEqual(len(drawings), 1)
+                    self.assertIn('class="bi-trend"', drawings[0])
+                    self.assertIn('class="bi-bars"', drawings[0])
+                else:
+                    self.assertEqual(drawings, baseline['illustrations'][:1])
 
     def test_filter_distribution_remains_unchanged(self):
         actual = Counter(re.search(r'data-category="([^"]+)"', p).group(1) for p in self.projects)
