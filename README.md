@@ -37,6 +37,7 @@ Ce portfolio présente mes projets académiques et mon expérience chez **Eurost
 ## Explorer le portfolio
 
 - **Profil et parcours :** présentation, formation et expérience en entreprise.
+- **[Parcours & Expérience](index.html#parcours) :** section intégrée à la page principale sur la formation INDIA, les domaines d’apprentissage et le prototype de vision développé pendant le stage d’initiation chez Eurostyle Systems.
 - **Onze projets filtrables :** IA & ML, Données, Web et Réseaux & C.
 - **Compétences :** outils utilisés en apprentissage automatique, analyse, data engineering et développement.
 - **Contact et CV :** liens professionnels et CV au format PDF.
@@ -224,6 +225,8 @@ Comparaison de la régression logistique, de Random Forest et de XGBoost sur des
 
 ### Identité visuelle et accessibilité
 
+La [correction des captures et l’intégration du parcours](docs/SCREENSHOT_MOCKUPS.md) conserve le thème existant. Les aperçus sont plus grands et les mockups PNG 2× s’ouvrent au clic. Le [rapport du raffinement précédent](docs/PORTFOLIO_REFINEMENT.md) conserve les décisions et vérifications de cette étape. Les logos ENSAM, UM5 et Eurostyle sont des fichiers réels, sans déformation. Les ressources des onze projets partagent des icônes adaptées à leur destination ; les liens absents restent absents. Le profil [Kaggle](https://www.kaggle.com/saadsahraoui) rejoint GitHub, LinkedIn et l’e-mail. Les apparitions au défilement et les micro-interactions respectent la réduction des mouvements.
+
 L’identité **Nocturne / Field Notes** associe l’encre profonde, l’ivoire chaud, le vert sauge et un accent citron. Les titres Arial/Helvetica reprennent la grande échelle des maquettes retenues ; Space Grotesk habille le texte et les contrôles. Le portrait réel rectangulaire est composé avec des guides géométriques de vision et le logo ENSAM fourni figure dans la bande d’affiliation. Une galerie équilibrée en grille 2 × 2 présente Gripper Vision AI, Smart Industrial Maintenance BI, SaadRent — API backend et Smart Fraud Detection. SaadRent et Fraud Detection disposent de captures réelles de leurs interfaces React et Streamlit ; les dossiers complets s’ouvrent dans une fenêtre native accessible sans modifier la hauteur de la galerie. L’archive illustrée conserve les onze projets, leurs descriptions complètes, dessins, technologies et ressources dans des éléments natifs `details` / `summary`. Une colonne de parcours réunit Eurostyle, la formation et la certification à côté des quatre panneaux de compétences clairs, avec leurs grands logos et des détails natifs. La galerie possède un panneau latéral sur grand écran. Le formulaire ivoire et les coordonnées sont réunis dans une section contact sombre.
 
 Les variables de `:root` dans `style.css` centralisent les couleurs, les polices et les dimensions principales. Les dix dessins SVG de l’archive conservent leurs animations, avec pause, suspension hors écran et respect de `prefers-reduced-motion`. Des apparitions ponctuelles et des interactions de survol accompagnent les contenus sans masquer leur accès initial. Space Grotesk est auto-hébergée dans `assets/fonts/`, avec sa licence SIL Open Font License ; Arial/Helvetica fournit les grands titres et Space Grotesk le corps du texte, avec des polices système de repli. Aucun service de police distant, framework ou compilation n’est nécessaire. Les dossiers et projets disposent de liens profonds : une destination filtrée est automatiquement rendue visible. Sans JavaScript, la navigation, les descriptions dépliables et le formulaire natif restent accessibles.
@@ -297,7 +300,7 @@ saadshr.github.io/
 
 ## Vérification du redesign
 
-Depuis la racine du dépôt, sans installation de dépendances :
+Depuis la racine du dépôt (les tests du générateur nécessitent Pillow, dont la version est indiquée dans `scripts/requirements-mockups.txt`) :
 
 ```powershell
 python -B -m unittest discover -s tests -v
@@ -309,9 +312,9 @@ Le contrat de référence dans `tests/content-contract.json` provient du commit 
 
 `tests/browser-checks.js` contient une fonction à exécuter avec un outil Playwright existant, après avoir ouvert le serveur local. Elle reçoit la page active, utilise son origine et ne soumet aucun formulaire. Elle couvre les six tailles 1440×900, 1280×800, 1024×768, 768×1024, 390×844 et 320×700. Son second argument optionnel accepte un tableau de dimensions pour répartir les contrôles en lots lorsque l’outil connecté impose un délai maximal. Aucune installation de Playwright n’est requise pour les tests Python ; les tests navigateur nécessitent un environnement Playwright déjà disponible.
 
-La [galerie de quatre projets et ses vérifications responsive](docs/FOUR_PROJECT_GALLERY.md) décrit la dernière évolution locale. Les [ajustements de taille et de lisibilité des boutons](docs/UI_SIZING_FIX.md) décrivent la correction précédente. La [revue des cinq maquettes retenues](docs/reference-match/REVIEW.md) décrit la composition précédente et ses captures comparées. La [première direction Nocturne](docs/premium/DESIGN_SPEC.md) remplace l’ancienne palette du [premier dossier de revue](docs/ENGINEERING_DOSSIER_REVIEW.md), conservé comme historique. Le [rapport visuel](docs/premium/VISUAL_QA_REPORT.md) et le [rapport de régression](docs/premium/FUNCTIONAL_REGRESSION_REPORT.md) regroupent les preuves et les captures avant/après. Les tests ne valident ni la livraison d’un e-mail FormSubmit ni les applications des autres dépôts. Les dépendances visuelles externes existantes restent soumises à leur disponibilité.
+La [correction des captures et le parcours intégré](docs/SCREENSHOT_MOCKUPS.md) décrit la version actuelle. Le [rapport de la première galerie de quatre projets](docs/FOUR_PROJECT_GALLERY.md) reste disponible comme historique. Les [ajustements de taille et de lisibilité des boutons](docs/UI_SIZING_FIX.md) décrivent la correction précédente. La [revue des cinq maquettes retenues](docs/reference-match/REVIEW.md) décrit la composition précédente et ses captures comparées. La [première direction Nocturne](docs/premium/DESIGN_SPEC.md) remplace l’ancienne palette du [premier dossier de revue](docs/ENGINEERING_DOSSIER_REVIEW.md), conservé comme historique. Le [rapport visuel](docs/premium/VISUAL_QA_REPORT.md) et le [rapport de régression](docs/premium/FUNCTIONAL_REGRESSION_REPORT.md) regroupent les preuves et les captures avant/après. Les tests ne valident ni la livraison d’un e-mail FormSubmit ni les applications des autres dépôts. Les dépendances visuelles externes existantes restent soumises à leur disponibilité.
 
-GitHub Pages est configuré sur `main` à la racine du dépôt. La branche de redesign est destinée à une revue en Pull Request ; pousser cette branche ne constitue pas une autorisation de fusionner ou de publier.
+GitHub Pages publie la racine de `main`. Un push sur cette branche déclenche le déploiement du site ; il doit être explicitement autorisé par le propriétaire. Les sources du site et les mockups générés sont versionnés, sans étape de compilation supplémentaire.
 
 ## Me contacter
 
