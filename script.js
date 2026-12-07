@@ -38,12 +38,13 @@ function setupMobileNavigation() {
 }
 
 const controls = document.querySelector('.project-controls');
-const filters = [...controls.querySelectorAll('button[data-filter]')];
+const filters = [...(controls?.querySelectorAll('button[data-filter]') ?? [])];
 const projectGrid = document.querySelector('#projects-grid');
-const projects = [...projectGrid.querySelectorAll('[data-category]')];
-const projectCount = controls.querySelector('.project-count');
+const projects = [...(projectGrid?.querySelectorAll('[data-category]') ?? [])];
+const projectCount = controls?.querySelector('.project-count');
 
 function showProjects(category) {
+  if (!projectGrid || !projectCount) return;
   let count = 0;
   for (const project of projects) {
     project.hidden = category !== 'all' && project.dataset.category !== category;
@@ -65,16 +66,16 @@ for (const button of filters) {
   });
 }
 showProjects('all');
-controls.hidden = false;
+if (controls) controls.hidden = false;
 
 const navigation = document.querySelector('#nav');
 const progress = navigation.querySelector('.reading-progress');
-const destinations = [...navigation.querySelectorAll('.nav-links a')].map(link => ({
+const destinations = [...navigation.querySelectorAll('.nav-links a[href^="#"]')].map(link => ({
   link,
   section: document.querySelector(link.hash)
-}));
+})).filter(destination => destination.section);
 
-destinations.push({ link: navigation.querySelector('a[href="#projects"]'), section: document.querySelector('#project-archive') });
+if (projectGrid) destinations.push({ link: navigation.querySelector('a[href="#projects"]'), section: document.querySelector('#project-archive') });
 
 let scheduled = false;
 let activeLink;
@@ -85,6 +86,7 @@ function updateReadingPosition() {
   const scrollableHeight = scrollHeight - clientHeight;
   const position = scrollableHeight > 0 ? window.scrollY / scrollableHeight : 0;
   progress.style.transform = `scaleX(${Math.max(0, Math.min(position, 1))})`;
+  if (!destinations.length) return;
 
   const line = Math.max(0, navigation.getBoundingClientRect().bottom) + 56;
   let current = destinations[0];
@@ -116,6 +118,7 @@ updateReadingPosition();
 
 
 function setupProjectMotion() {
+  if (!controls || !projectGrid) return;
   const visuals = [...document.querySelectorAll('.project-visual')];
   const toggle = controls.querySelector('.project-motion-toggle');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -274,15 +277,16 @@ function setupEditorialReveals() {
       if (!entry.isIntersecting) continue;
       observer.unobserve(entry.target);
       if (preference.matches) continue;
+      const distance = entry.target.matches('h2, .section-heading, .cases-heading, .skills-heading') ? 6 : 10;
       const animation = entry.target.animate([
-        { opacity: .65, transform: 'translateY(10px)' },
+        { opacity: .65, transform: `translateY(${distance}px)` },
         { opacity: 1, transform: 'translateY(0)' }
       ], { duration: 440, easing: 'cubic-bezier(.2,.7,.3,1)' });
       running.add(animation);
       animation.finished.catch(() => {}).finally(() => running.delete(animation));
     }
   }, { threshold: .08 });
-  document.querySelectorAll('.case-study, .skill-card, .experience-card').forEach(element => observer.observe(element));
+  document.querySelectorAll('.case-study, .skill-card, .experience-card, .section-heading, .cases-heading, .skills-heading, .contact-title, .career-intro-content, .study-content, .career-case-header, .domain-module, .process-step, .career-deliverable').forEach(element => observer.observe(element));
   preference.addEventListener('change', () => {
     if (preference.matches) running.forEach(animation => animation.cancel());
   });

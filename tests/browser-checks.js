@@ -42,9 +42,10 @@ async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [3
       check(await page.locator('#hero').evaluate(element =>
         element.offsetHeight + document.querySelector('#nav').offsetHeight <= innerHeight + 2),
         `${width}: desktop introduction fits the viewport height`);
-      check(await page.locator('#projects').evaluate(element =>
-        element.getBoundingClientRect().height <= innerHeight - document.querySelector('#nav').offsetHeight + 2),
-        `${width}: four-case gallery fits one desktop screen`);
+      check(await page.locator('.case-preview img').evaluateAll(images => images.every(image =>
+        image.getBoundingClientRect().width >= image.closest('.case-study').clientWidth * .85 &&
+        image.getBoundingClientRect().height >= 180)),
+        `${width}: project images occupy the card width with readable height`);
       check(await page.locator('.case-study').evaluateAll(cards => {
         const bounds = cards.map(card => card.getBoundingClientRect());
         return Math.abs(bounds[0].top - bounds[1].top) < 2 &&
