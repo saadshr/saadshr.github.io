@@ -1,0 +1,16 @@
+{
+  "source": "datacamp-certificate.png",
+  "source_sha256": "a22a6f5d6f4c20dfab5c457f89bf94baaf99810b170ddd85b682267599af8a83",
+  "output": "datacamp-certificate.png",
+  "output_size": [
+    1040,
+    680
+  ],
+  "source_size": [
+    887,
+    511
+  ],
+  "scale": 1,
+  "style": "light",
+  "interior_pixels_preserved": true
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "name": "machineguard-overview-4k",
+    "url": "http://127.0.0.1:8501/",
+    "ready": [
+      "h1:has-text(\"Machine health, in context\")",
+      "[data-testid=stMetricValue]:has-text(\"3.39%\")",
+      ".st-key-mg_panel_default_class_distribution .js-plotly-plot",
+      ".st-key-mg_panel_default_operating_envelope .js-plotly-plot",
+      ".st-key-mg_panel_default_product_types .js-plotly-plot"
+    ],
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "dpr": 2,
+    "fonts": "loaded",
+    "overflow": false,
+    "physical": {
+      "width": 3840,
+      "height": 2160
+    },
+    "sha256": "585713370664f7aa0d8802fc29cf5db42bf9bce185f78181979c8432ba8233fe",
+    "browser": "158.0.8127.108",
+    "captured": "2026-12-08T08:32:39.880Z"
+  }
+]

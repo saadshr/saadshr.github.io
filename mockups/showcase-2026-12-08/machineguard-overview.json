@@ -1,0 +1,16 @@
+{
+  "source": "machineguard-overview-4k.png",
+  "source_sha256": "585713370664f7aa0d8802fc29cf5db42bf9bce185f78181979c8432ba8233fe",
+  "output": "machineguard-overview.png",
+  "output_size": [
+    4480,
+    2520
+  ],
+  "source_size": [
+    3840,
+    2160
+  ],
+  "scale": 1,
+  "style": "gradient",
+  "interior_pixels_preserved": true
+}

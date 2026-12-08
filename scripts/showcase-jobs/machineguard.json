@@ -1,0 +1,19 @@
+[
+  {
+    "name": "machineguard-overview-4k",
+    "url": "http://127.0.0.1:8501/",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "dpr": 2,
+    "ready": [
+      "h1:has-text(\"Machine health, in context\")",
+      "[data-testid=stMetricValue]:has-text(\"3.39%\")",
+      ".st-key-mg_panel_default_class_distribution .js-plotly-plot",
+      ".st-key-mg_panel_default_operating_envelope .js-plotly-plot",
+      ".st-key-mg_panel_default_product_types .js-plotly-plot"
+    ],
+    "stable": "[data-testid=stMainBlockContainer]"
+  }
+]

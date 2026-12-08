@@ -78,6 +78,21 @@ class PreservationTests(unittest.TestCase):
         self.assertIn('AI4I 2020', text(project))
         self.assertEqual(re.findall(r'href="([^"]+)"', project), ['https://github.com/saadshr/machineguard-ai'])
 
+    def test_showcase_capture_provenance_and_certificate_resource(self):
+        source_dir = ROOT / 'screenshots/showcase-2026-12-08'
+        capture = json.loads((source_dir / 'capture-manifest.json').read_text(encoding='utf-8'))[0]
+        self.assertEqual(capture['physical'], {'width': 3840, 'height': 2160})
+        self.assertEqual(capture['dpr'], 2)
+        self.assertEqual(capture['sha256'], sha256((source_dir / 'machineguard-overview-4k.png').read_bytes()).hexdigest())
+        for name in ['machineguard-overview', 'datacamp-certificate']:
+            metadata = json.loads((ROOT / f'mockups/showcase-2026-12-08/{name}.json').read_text(encoding='utf-8'))
+            self.assertLessEqual(metadata['scale'], 1)
+            self.assertTrue(metadata['interior_pixels_preserved'])
+            self.assertEqual(metadata['source_sha256'], sha256((source_dir / metadata['source']).read_bytes()).hexdigest())
+        self.assertIn('id="case-machineguard"', self.html)
+        self.assertIn('assets/certifications/datacamp-supervised-learning.pdf', self.html)
+        self.assertTrue((ROOT / 'assets/certifications/datacamp-supervised-learning.pdf').read_bytes().startswith(b'%PDF'))
+
     def test_downloads_and_original_assets_are_byte_identical(self):
         for name, digest in CONTRACT['fileHashes'].items():
             with self.subTest(path=name):

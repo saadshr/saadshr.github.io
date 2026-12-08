@@ -11,7 +11,7 @@ async page => {
     await page.setViewportSize({ width, height });
     await page.goto(origin);
     await page.evaluate(() => document.fonts.ready);
-    for (const id of ['gripper', 'bi', 'saadrent', 'fraud']) {
+    for (const id of ['gripper', 'bi', 'saadrent', 'fraud', 'machineguard']) {
       const trigger = page.locator(`.case-overview a[href="#case-${id}"]`);
       await trigger.click();
       const dialog = page.locator('#case-viewer');

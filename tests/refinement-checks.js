@@ -87,7 +87,7 @@ async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [3
       `${width}: ENSAM and UM5 retain their proportions and alternatives`);
 
     check(await page.locator('.case-study:not(.case-study--gripper) .preview-open').evaluateAll(links =>
-      links.length === 3 && links.every(link => link.getAttribute('href').startsWith('mockups/') &&
+      links.length === 4 && links.every(link => link.getAttribute('href').startsWith('mockups/') &&
         link.getAttribute('href').endsWith('.png') && link.getAttribute('aria-label'))),
       `${width}: all real screenshots link to a named full-resolution PNG`);
     check(await page.locator('.case-study:not(.case-study--gripper) .case-preview img').evaluateAll(images => images.every(image =>
@@ -145,7 +145,7 @@ async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [3
     if (width <= 1200) await page.locator('.nav-toggle').click();
     await page.locator('#nav-links a[href="#projects"]').click();
     await page.waitForFunction(() => location.hash === '#projects');
-    check(await page.locator('.case-study').count() === 4, `${width}: return to projects within the same document works`);
+    check(await page.locator('.case-study').count() === 5, `${width}: return to projects within the same document works`);
   }
   const [zoom] = await Promise.all([
     page.waitForEvent('popup'),
