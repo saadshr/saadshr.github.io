@@ -44,6 +44,11 @@ déjà un cadre. `--preframed maintenance-bi.png` conserve donc le PNG fourni sa
 ajouter un deuxième cadre ni modifier ses pixels (4032 × 2408). Cette option
 peut être répétée pour plusieurs sources ; un nom absent est refusé.
 
+La capture BI a été renouvelée avec la version française « Vue d’ensemble »
+du 8 décembre 2026. La galerie et le dossier utilisent le même aperçu WebP et
+ouvrent le même PNG complet, ce qui évite de montrer l’ancienne interface
+dans la fenêtre du dossier. Les anciens fichiers sources restent conservés.
+
 Chaque nouvelle capture non encadrée reçoit un cadre de fenêtre arrondi, une barre neutre, une ombre
 discrète et un dégradé sauge. La marge est toujours de 32 pixels logiques et la
 barre de 40 pixels ; le contenu garde ses dimensions naturelles. À l’échelle
