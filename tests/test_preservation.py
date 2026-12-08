@@ -9,6 +9,9 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTRACT = json.loads((Path(__file__).parent / 'content-contract.json').read_text(encoding='utf-8'))
+# The owner retired these three archive entries in favor of MachineGuard AI.
+RETIRED = CONTRACT['projects'][6:9]
+RETIRED_COPY = {fragment for project in RETIRED for fragment in [project['title'], *project['copy']]}
 
 
 class TextParser(HTMLParser):
@@ -35,12 +38,15 @@ class PreservationTests(unittest.TestCase):
 
     def test_all_original_information_survives(self):
         for fragment in CONTRACT['copy']:
+            if fragment in RETIRED_COPY:
+                continue
             with self.subTest(fragment=fragment[:80]):
                 self.assertIn(fragment, self.copy)
 
-    def test_eleven_projects_keep_their_content_and_resources(self):
-        self.assertEqual(len(self.projects), 11)
-        for baseline, current in zip(CONTRACT['projects'], self.projects):
+    def test_retained_projects_keep_their_content_and_resources(self):
+        self.assertEqual(len(self.projects), 9)
+        for baseline in CONTRACT['projects'][:6] + CONTRACT['projects'][9:]:
+            current = next(project for project in self.projects if baseline['title'] in text(project))
             with self.subTest(project=baseline['title']):
                 self.assertIn(baseline['title'], text(current))
                 self.assertIn(f'data-category="{baseline["category"]}"', current)
@@ -62,7 +68,15 @@ class PreservationTests(unittest.TestCase):
 
     def test_filter_distribution_remains_unchanged(self):
         actual = Counter(re.search(r'data-category="([^"]+)"', p).group(1) for p in self.projects)
-        self.assertEqual(actual, {'ai': 5, 'data': 3, 'web': 2, 'network': 1})
+        self.assertEqual(actual, {'ai': 5, 'data': 1, 'web': 2, 'network': 1})
+
+    def test_machineguard_replaces_retired_projects_with_only_its_real_resource(self):
+        for retired_id in ['tree', 'eda', 'iot']:
+            self.assertNotIn(f'id="project-{retired_id}"', self.html)
+        project = next(project for project in self.projects if 'id="project-machineguard"' in project)
+        self.assertIn('En cours', text(project))
+        self.assertIn('AI4I 2020', text(project))
+        self.assertEqual(re.findall(r'href="([^"]+)"', project), ['https://github.com/saadshr/machineguard-ai'])
 
     def test_downloads_and_original_assets_are_byte_identical(self):
         for name, digest in CONTRACT['fileHashes'].items():

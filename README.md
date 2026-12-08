@@ -19,7 +19,7 @@ Université Mohammed V de Rabat · Maroc
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
-![Projets](https://img.shields.io/badge/Projets-11-16A89A?style=flat-square)
+![Projets](https://img.shields.io/badge/Projets-9-16A89A?style=flat-square)
 ![Domaines](https://img.shields.io/badge/Domaines-4-6941C6?style=flat-square)
 
 [À propos](#à-propos) · [Projets](#panorama-des-projets) · [SocketHub-C](#sockethub-c--programmation-réseau) · [Compétences](#compétences-et-technologies) · [Démarrage](#lancer-le-portfolio-en-local) · [Contact](#me-contacter)
@@ -38,7 +38,7 @@ Ce portfolio présente mes projets académiques et mon expérience chez **Eurost
 
 - **Profil et parcours :** présentation, formation et expérience en entreprise.
 - **[Parcours & Expérience](index.html#parcours) :** section intégrée à la page principale sur la formation INDIA, les domaines d’apprentissage et le prototype de vision développé pendant le stage d’initiation chez Eurostyle Systems.
-- **Onze projets filtrables :** IA & ML, Données, Web et Réseaux & C.
+- **Neuf projets filtrables :** IA & ML, Données, Web et Réseaux & C.
 - **Compétences :** outils utilisés en apprentissage automatique, analyse, data engineering et développement.
 - **Contact et CV :** liens professionnels et CV au format PDF. Dans l’accueil, « Voir mon CV » ouvre le PDF dans un nouvel onglet et « Télécharger » permet de l’enregistrer ; les deux boutons restent côte à côte sur mobile.
 - **Commentaires privés :** formulaire en bas du portfolio, avec réception par e-mail via FormSubmit.
@@ -71,10 +71,10 @@ flowchart TD
     P --> NET["Programmation réseau en C"]
     AI --> A1["Gripper Vision AI"]
     AI --> A2["Customer Segmentation"]
-    AI --> A3["Fraud Detection et classification"]
+    AI --> A3["Fraud Detection"]
+    AI --> A5["MachineGuard AI · En cours"]
     AI --> A4["GLCM · Classification de textures"]
     DATA --> D1["Maintenance industrielle · MetroPT-3"]
-    DATA --> D2["Analyse exploratoire et pipelines IoT"]
     WEB --> W1["SaadRent · API Laravel"]
     WEB --> W2["Portfolio · HTML / CSS / JavaScript"]
     NET --> N1["SocketHub-C · Chat TCP et FTP"]
@@ -84,8 +84,8 @@ flowchart TD
     classDef web fill:#FFF7ED,stroke:#EA580C,color:#9A3412;
     classDef network fill:#E5F6F3,stroke:#16A89A,color:#115E59;
     class P profile;
-    class AI,A1,A2,A3,A4 ai;
-    class DATA,D1,D2 data;
+    class AI,A1,A2,A3,A4,A5 ai;
+    class DATA,D1 data;
     class WEB,W1,W2 web;
     class NET,N1 network;
 ```
@@ -102,9 +102,7 @@ Les projets sont regroupés ici par domaine principal. Certains mobilisent plusi
 | **Gripper Vision AI** | Vision industrielle | Python, OpenCV, scikit-learn, Streamlit | Prototype de recommandation de préhenseur à partir d’une photo. | [Code][gripper] |
 | **Customer Segmentation** | Apprentissage non supervisé | Python, pandas, scikit-learn, Jupyter | Comparaison de K-Means, Ward et DBSCAN sur 440 clients. | [Code][segmentation] · [Rapport PDF][segmentation-report] |
 | **Smart Fraud Detection** | Machine learning | Python, scikit-learn, XGBoost, FastAPI, Streamlit | Comparaison de modèles sur des transactions déséquilibrées. | [Code][fraud] |
-| **Classification ML** | Apprentissage supervisé | Python, scikit-learn, GridSearchCV, Matplotlib | Comparaison et optimisation d’arbres de classification. | [Carte du portfolio][projects] |
-| **Analyse exploratoire — EDA** | Analyse de données | pandas, NumPy, Seaborn, Matplotlib | Nettoyage, visualisation et exploration statistique. | [Carte du portfolio][projects] |
-| **Système IoT** | Data engineering | Python, Redis, Cassandra | Architecture de traitement de journaux avec cache et persistance. | [Carte du portfolio][projects] |
+| **MachineGuard AI — En cours** | Détection de pannes industrielles | Python, pandas, scikit-learn, TensorFlow/Keras, Streamlit | Comparaison ML/DL et application de prédiction sur AI4I 2020 ; sans estimation de durée de vie restante. | [Code](https://github.com/saadshr/machineguard-ai) |
 | **SaadRent** | Backend et API REST | Laravel, PHP, MySQL, JWT | Catalogue de véhicules, réservations et authentification. | [Backend][rental-backend] · [Frontend][rental-frontend] |
 | **Portfolio interactif** | Développement web | HTML5, CSS3, JavaScript, Git | Site responsive, filtres de projets et CV téléchargeable. | [Code][portfolio-repo] · [Site][portfolio] |
 
@@ -225,9 +223,9 @@ Comparaison de la régression logistique, de Random Forest et de XGBoost sur des
 
 ### Identité visuelle et accessibilité
 
-La [correction des captures et l’intégration du parcours](docs/SCREENSHOT_MOCKUPS.md) conserve le thème existant. Les aperçus sont plus grands et les mockups PNG 2× s’ouvrent au clic. Le [rapport du raffinement précédent](docs/PORTFOLIO_REFINEMENT.md) conserve les décisions et vérifications de cette étape. Les logos ENSAM, UM5 et Eurostyle sont des fichiers réels, sans déformation. Les ressources des onze projets partagent des icônes adaptées à leur destination ; les liens absents restent absents. Le profil [Kaggle](https://www.kaggle.com/saadsahraoui) rejoint GitHub, LinkedIn et l’e-mail. Les apparitions au défilement et les micro-interactions respectent la réduction des mouvements.
+La [correction des captures et l’intégration du parcours](docs/SCREENSHOT_MOCKUPS.md) conserve le thème existant. Les aperçus sont plus grands et les mockups PNG 2× s’ouvrent au clic. Le [rapport du raffinement précédent](docs/PORTFOLIO_REFINEMENT.md) conserve les décisions et vérifications de cette étape. Les logos ENSAM, UM5 et Eurostyle sont des fichiers réels, sans déformation. Les ressources des neuf projets partagent des icônes adaptées à leur destination ; les liens absents restent absents. Le profil [Kaggle](https://www.kaggle.com/saadsahraoui) rejoint GitHub, LinkedIn et l’e-mail. Les apparitions au défilement et les micro-interactions respectent la réduction des mouvements.
 
-L’identité **Nocturne / Field Notes** associe l’encre profonde, l’ivoire chaud, le vert sauge et un accent citron. Les titres Arial/Helvetica reprennent la grande échelle des maquettes retenues ; Space Grotesk habille le texte et les contrôles. Le portrait réel rectangulaire est composé avec des guides géométriques de vision et le logo ENSAM fourni figure dans la bande d’affiliation. Une galerie équilibrée en grille 2 × 2 présente Gripper Vision AI, Smart Industrial Maintenance BI, SaadRent — API backend et Smart Fraud Detection. SaadRent et Fraud Detection disposent de captures réelles de leurs interfaces React et Streamlit ; les dossiers complets s’ouvrent dans une fenêtre native accessible sans modifier la hauteur de la galerie. L’archive illustrée conserve les onze projets, leurs descriptions complètes, dessins, technologies et ressources dans des éléments natifs `details` / `summary`. Une colonne de parcours réunit Eurostyle, la formation et la certification à côté des quatre panneaux de compétences clairs, avec leurs grands logos et des détails natifs. La galerie possède un panneau latéral sur grand écran. Le formulaire ivoire et les coordonnées sont réunis dans une section contact sombre.
+L’identité **Nocturne / Field Notes** associe l’encre profonde, l’ivoire chaud, le vert sauge et un accent citron. Les titres Arial/Helvetica reprennent la grande échelle des maquettes retenues ; Space Grotesk habille le texte et les contrôles. Le portrait réel rectangulaire est composé avec des guides géométriques de vision et le logo ENSAM fourni figure dans la bande d’affiliation. Une galerie équilibrée en grille 2 × 2 présente Gripper Vision AI, Smart Industrial Maintenance BI, SaadRent — API backend et Smart Fraud Detection. SaadRent et Fraud Detection disposent de captures réelles de leurs interfaces React et Streamlit ; les dossiers complets s’ouvrent dans une fenêtre native accessible sans modifier la hauteur de la galerie. L’archive illustrée conserve les neuf projets, leurs descriptions complètes, dessins, technologies et ressources dans des éléments natifs `details` / `summary`. Une colonne de parcours réunit Eurostyle, la formation et la certification à côté des quatre panneaux de compétences clairs, avec leurs grands logos et des détails natifs. La galerie possède un panneau latéral sur grand écran. Le formulaire ivoire et les coordonnées sont réunis dans une section contact sombre.
 
 Les variables de `:root` dans `style.css` centralisent les couleurs, les polices et les dimensions principales. Les dix dessins SVG de l’archive conservent leurs animations, avec pause, suspension hors écran et respect de `prefers-reduced-motion`. Des apparitions ponctuelles et des interactions de survol accompagnent les contenus sans masquer leur accès initial. Space Grotesk est auto-hébergée dans `assets/fonts/`, avec sa licence SIL Open Font License ; Arial/Helvetica fournit les grands titres et Space Grotesk le corps du texte, avec des polices système de repli. Aucun service de police distant, framework ou compilation n’est nécessaire. Les dossiers et projets disposent de liens profonds : une destination filtrée est automatiquement rendue visible. Sans JavaScript, la navigation, les descriptions dépliables et le formulaire natif restent accessibles.
 
@@ -308,7 +306,7 @@ node --check script.js
 git diff --check
 ```
 
-Le contrat de référence dans `tests/content-contract.json` provient du commit `70342c304a340dd640807cdd749b583dcea06a5a`. Les sept tests vérifient le contenu, les onze projets, les ressources, les SVG, les catégories, les destinations et l’intégrité des fichiers d’origine, ainsi que le formulaire complet.
+Le contrat de référence dans `tests/content-contract.json` provient du commit `70342c304a340dd640807cdd749b583dcea06a5a`. Les tests préservent les contenus d’origine, sauf les trois projets retirés à la demande du propriétaire, et vérifient les neuf projets actuels, les ressources, les SVG, les catégories, les destinations et l’intégrité des fichiers d’origine, ainsi que le formulaire complet.
 
 `tests/browser-checks.js` contient une fonction à exécuter avec un outil Playwright existant, après avoir ouvert le serveur local. Elle reçoit la page active, utilise son origine et ne soumet aucun formulaire. Elle couvre les six tailles 1440×900, 1280×800, 1024×768, 768×1024, 390×844 et 320×700. Son second argument optionnel accepte un tableau de dimensions pour répartir les contrôles en lots lorsque l’outil connecté impose un délai maximal. Aucune installation de Playwright n’est requise pour les tests Python ; les tests navigateur nécessitent un environnement Playwright déjà disponible.
 

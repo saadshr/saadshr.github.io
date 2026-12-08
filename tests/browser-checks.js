@@ -28,7 +28,12 @@ async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [3
         .filter(link => !document.getElementById(link.hash.slice(1))).map(link => link.hash)
     }));
     check(!structure.overflow, `${width}: no document overflow`);
-    check(structure.projects === 11, `${width}: eleven archive entries`);
+    check(structure.projects === 9, `${width}: nine archive entries`);
+    check(await page.locator('#project-tree, #project-eda, #project-iot').count() === 0,
+      `${width}: retired projects are absent`);
+    check(await page.locator('#project-machineguard .proj-actions a').count() === 1 &&
+      await page.locator('#project-machineguard .proj-actions a').getAttribute('href') === 'https://github.com/saadshr/machineguard-ai',
+      `${width}: MachineGuard has only its verified GitHub resource`);
     check(new Set(structure.ids).size === structure.ids.length, `${width}: unique IDs`);
     check(structure.brokenAnchors.length === 0, `${width}: every internal destination exists`);
     check(await page.locator('.case-overview a[href^="#case-"]').evaluateAll(links =>
@@ -67,7 +72,7 @@ async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [3
     check(await page.locator('#case-bi').getAttribute('open') === null,
       `${width}: BI dossier closes and restores its source`);
 
-    for (const [filter, count] of [['ai', 5], ['data', 3], ['web', 2], ['network', 1], ['all', 11]]) {
+    for (const [filter, count] of [['ai', 5], ['data', 1], ['web', 2], ['network', 1], ['all', 9]]) {
       await page.locator(`[data-filter="${filter}"]`).click();
       check(await page.locator('#projects-grid > article:visible').count() === count,
         `${width}: ${filter} filter shows ${count}`);
@@ -103,8 +108,8 @@ async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [3
       document.querySelector('[data-filter="all"]').click();
       document.querySelectorAll('.archive-details').forEach(details => { details.open = true; });
     });
-    check(await page.locator('#projects-grid .project-visual svg').count() === 11,
-      `${width}: ten original archive illustrations and the new BI dashboard are present`);
+    check(await page.locator('#projects-grid .project-visual svg').count() === 9,
+      `${width}: all nine archive illustrations are present`);
     check(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
       `${width}: expanded archive and cases do not overflow`);
 

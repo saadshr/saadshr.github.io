@@ -65,7 +65,7 @@ async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [3
         safe: link.relList.contains('noopener') && link.relList.contains('noreferrer')
       }))
     })));
-    check(resources.length === 11, `${width}: all eleven projects inspected individually`);
+    check(resources.length === 9, `${width}: all nine projects inspected individually`);
     for (const project of resources) {
       for (const link of project.links) {
         check(Boolean(link.label) && link.icon.includes('data:image/svg+xml') && link.safe && link.target === '_blank',
@@ -78,7 +78,7 @@ async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [3
       }
     }
     check(resources.filter(project => !project.links.length).map(project => project.id).join(',') ===
-      'project-tree,project-eda,project-iot', `${width}: absent resources have no invented actions`);
+      '', `${width}: current projects have real resource destinations`);
     check(await page.locator('.hero-content a[href="https://www.kaggle.com/saadsahraoui"]').count() === 1 &&
       await page.locator('.contact-links a[href="https://www.kaggle.com/saadsahraoui"]').count() === 1,
       `${width}: Kaggle appears beside professional profiles`);

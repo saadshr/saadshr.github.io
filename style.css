@@ -268,6 +268,7 @@ html[data-case-viewer="ready"] .case-list .case-dossier { display: none; }
 .archive-details[open] > summary::after { transform: rotate(225deg); }
 .archive-details h3 { font-size: clamp(1rem,1.38vw,1.4rem); line-height: 1.12; letter-spacing: -.04em; }
 .archive-domain { display: inline-block; padding: .05rem .6rem; border-radius: 1rem; background: #d7e2cb; color: #263d30; font-size: .75rem; margin-top: .45rem; }
+.archive-status { display: inline-block; margin: .45rem 0 0 .4rem; color: var(--muted); font: .7rem var(--mono); }
 .archive-body { display: grid; gap: 1rem; padding-top: 1.5rem; }
 .archive-body p { color: var(--muted); max-width: 80ch; }
 .proj-card > .proj-actions { grid-column: 1 / -1; align-self: end; gap: .25rem .75rem; }
