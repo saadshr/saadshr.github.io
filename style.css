@@ -195,9 +195,10 @@ html[data-case-viewer="ready"] .case-list .case-dossier { display: none; }
 .case-content h5 { font-size: 1rem; margin-block: 1rem; letter-spacing: 0; }
 .case-narrative { display: grid; gap: 1rem; }
 .case-narrative p,.case-content > .case-summary { color: var(--muted); }
-.case-report img { width: 100%; max-height: 65svh; object-fit: contain; border: 1px solid var(--line); background: #fff; }
+.case-report > a,.case-report picture { display: block; }
+.case-report img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: .4rem; }
 .case-report figcaption,.experience-illustration figcaption { font-size: .8rem; color: var(--muted); margin-top: .5rem; }
-.case-evidence svg { width: 100%; height: 17rem; }
+.case-evidence svg,.case-evidence .project-visual svg { width: 100%; height: auto; }
 .case-evidence .experience-illustration { background: var(--midnight); padding: 1rem; border-radius: .5rem; }
 .case-evidence .experience-illustration figcaption { color: var(--sage); }
 .experience-illustration span { display: block; }
@@ -705,6 +706,5 @@ footer a { margin-left: auto; min-height: 2.75rem; display: flex; align-items: c
   .case-viewer-close span { display: none; }
   .case-viewer-body { padding: 1rem; }
   .case-content h4 { font-size: 1.3rem; }
-  .case-evidence svg { height: 14rem; }
   .case-dossier { padding: .75rem; }
 }

@@ -25,6 +25,14 @@ d’incidents. Son mouvement léger suit le contrôle global de pause, s’arrê
 hors écran et disparaît avec `prefers-reduced-motion`. Les chiffres complets
 restent dans la fiche dépliable ; ce dessin n’est pas un tableau de bord en direct.
 
+Dans les quatre dossiers, les captures et les schémas SVG ont une hauteur
+automatique calculée selon leurs proportions natives. La limite `65svh` des
+captures et les hauteurs fixes des schémas ont été supprimées : le cadre suit
+le contenu, au lieu de créer des bandes vides autour d’une image réduite.
+Les captures complètes restent accessibles dans le défilement du dossier.
+`tests/case-media-checks.js` vérifie les proportions réelles, l’absence de
+débordement et le retour du focus à six tailles, de 320 à 1440 pixels.
+
 ## Générateur Pillow
 
 Depuis la racine du dépôt :
