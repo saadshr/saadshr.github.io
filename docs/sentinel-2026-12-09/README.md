@@ -18,6 +18,7 @@ inchangés. MachineGuard et le reste du portfolio sont conservés.
 - Les aperçus Fraud Detection et SaadRent partagent un cadre 5:4 de même taille,
   aligné sur desktop. Le cadrage concerne uniquement la carte ; le clic conserve
   l’accès au mockup complet 16:9, également affiché dans le dossier.
+  L’aperçu Sentinel est ancré à gauche pour conserver sa navigation latérale.
 
 Le workflow installé high-resolution-showcase et les helpers existants ont été
 réutilisés. Aucun module, navigateur ou service d’images n’a été installé. Les

@@ -37,6 +37,7 @@ const run='showcase-sentinel-2026-12-09';
       const link=card.locator('.preview-open');
       assert.equal(await link.getAttribute('href'),`mockups/${run}/sentinel-overview.png`);
       const image=card.locator('.case-preview img');
+      assert.equal(await image.evaluate(img=>getComputedStyle(img).objectPosition),'0% 0%');
       const proportions=await image.evaluate(img=>({
         actual:img.getBoundingClientRect().width/img.getBoundingClientRect().height,
         natural:img.naturalWidth/img.naturalHeight,
