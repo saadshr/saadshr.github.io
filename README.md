@@ -314,6 +314,8 @@ La [correction des captures et le parcours intégré](docs/SCREENSHOT_MOCKUPS.md
 
 GitHub Pages publie la racine de `main`. Un push sur cette branche déclenche le déploiement du site ; il doit être explicitement autorisé par le propriétaire. Les sources du site et les mockups générés sont versionnés, sans étape de compilation supplémentaire.
 
+La [mise à jour Sentinel en 4K](docs/sentinel-2026-12-09/README.md) documente les deux nouveaux visuels Fraud Detection, leurs sources natives et leurs contrôles de préservation.
+
 ## Me contacter
 
 **Saad Sahraoui** · Étudiant ingénieur en IA et data science<br>
