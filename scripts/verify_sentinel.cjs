@@ -55,6 +55,15 @@ const run='showcase-sentinel-2026-12-09';
       assert.ok(Math.abs(proportions.actual-proportions.natural)<.01);
       const peer=await page.locator('.case-study--saadrent .preview-open').boundingBox();
       const frame=await link.boundingBox();
+      const enlarged=await image.boundingBox();
+      assert.ok(Math.abs(enlarged.width/frame.width-1.1)<.001);
+      // Original 3840x2160 capture occupies (320,211) in the 4480x2520 mockup.
+      const source={left:enlarged.x+enlarged.width*320/4480,
+        right:enlarged.x+enlarged.width*4160/4480,
+        top:enlarged.y+enlarged.height*211/2520,
+        bottom:enlarged.y+enlarged.height*2371/2520};
+      assert.ok(source.left>=frame.x && source.right<=frame.x+frame.width &&
+        source.top>=frame.y && source.bottom<=frame.y+frame.height,'Complete Sentinel capture stays visible');
       assert.ok(Math.abs(frame.width-peer.width)<1 && Math.abs(frame.height-peer.height)<1);
       if(width>=768) assert.ok(Math.abs(frame.y-peer.y)<1);
       assert.ok(proportions.preview.endsWith('sentinel-overview-preview.webp'));

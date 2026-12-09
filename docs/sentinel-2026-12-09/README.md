@@ -19,6 +19,8 @@ inchangés. MachineGuard et le reste du portfolio sont conservés.
   de même taille, aligné sur desktop. Sentinel est affiché intégralement, sans
   déformation ni marges ajoutées. L’aperçu SaadRent est recadré en haut de page
   pour remplir le cadre. Le clic et le dossier conservent son image complète.
+  Un agrandissement de 10 % de l’aperçu Sentinel réduit le cadre extérieur du
+  mockup ; la capture 3840 × 2160 reste intégralement dans la zone visible.
 
 Le workflow installé high-resolution-showcase et les helpers existants ont été
 réutilisés. Aucun module, navigateur ou service d’images n’a été installé. Les
