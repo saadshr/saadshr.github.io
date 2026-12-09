@@ -17,7 +17,8 @@ async page => {
     if (await featuredDialog.evaluate(element => element.scrollWidth > element.clientWidth + 1)) throw Error('Débordement du dossier GLCM');
     await page.keyboard.press('Escape');
     await page.locator('.case-study--glcm > #case-glcm').waitFor({state: 'attached'});
-    await page.locator('#project-glcm .glcm-preview').evaluate(image => image.decode());
+    await page.locator('#project-glcm .project-visual svg').scrollIntoViewIfNeeded();
+    if (!await page.locator('#project-glcm .project-visual svg').isVisible()) throw Error('Illustration GLCM absente');
     await page.locator('#project-glcm summary').click();
     const dialog = page.locator('#case-viewer');
     await dialog.waitFor({state: 'visible'});
