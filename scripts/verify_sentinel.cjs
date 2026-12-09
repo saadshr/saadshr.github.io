@@ -37,18 +37,22 @@ const run='showcase-sentinel-2026-12-09';
       const link=card.locator('.preview-open');
       assert.equal(await link.getAttribute('href'),`mockups/${run}/sentinel-overview.png`);
       const image=card.locator('.case-preview img');
-      for(const selector of ['.case-study--fraud .case-preview img','.case-study--saadrent .case-preview img']){
+      for(const [selector,fit,position] of [
+        ['.case-study--fraud .case-preview img','contain','50% 50%'],
+        ['.case-study--saadrent .case-preview img','cover','50% 0%'],
+      ]){
         const preview=page.locator(selector);
         await preview.evaluate(img=>img.decode());
-        assert.equal(await preview.evaluate(img=>getComputedStyle(img).objectFit),'contain');
-        assert.equal(await preview.evaluate(img=>getComputedStyle(img).objectPosition),'50% 50%');
+        assert.equal(await preview.evaluate(img=>getComputedStyle(img).objectFit),fit);
+        assert.equal(await preview.evaluate(img=>getComputedStyle(img).objectPosition),position);
       }
       const proportions=await image.evaluate(img=>({
         actual:img.getBoundingClientRect().width/img.getBoundingClientRect().height,
         natural:img.naturalWidth/img.naturalHeight,
         preview:img.currentSrc,
       }));
-      assert.ok(Math.abs(proportions.actual-5/4)<.01);
+      assert.ok(Math.abs(proportions.actual-16/9)<.01);
+      assert.ok(Math.abs(proportions.actual-proportions.natural)<.01);
       const peer=await page.locator('.case-study--saadrent .preview-open').boundingBox();
       const frame=await link.boundingBox();
       assert.ok(Math.abs(frame.width-peer.width)<1 && Math.abs(frame.height-peer.height)<1);
