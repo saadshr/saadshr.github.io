@@ -1,0 +1,16 @@
+# Visuels GLCM — Scientific Research Lab
+
+Deux images complémentaires intégrées uniquement au projet GLCM :
+
+- `assets/glcm-research-overview.webp` : vue générale du laboratoire.
+- `assets/glcm-research-matrices.webp` : image synthétique et GLCM normalisée.
+
+Sources : captures réelles Playwright à 1920 × 1080, DPR 2, soit 3840 × 2160 pixels natifs. Les masters PNG encadrés mesurent 4480 × 2520, sans agrandir ni retoucher les pixels intérieurs de l’interface. Les WebP sont réduits à 1920 × 1080, qualité 92, pour le web.
+
+Les sources, leurs SHA-256 et les preuves de conservation des pixels sont conservées dans le [dépôt GLCM](https://github.com/saadshr/glcm-texture-classification/tree/main/docs/mockups/10_research_lab). La génération utilise le workflow personnel `high-resolution-showcase` déjà installé. Les huit captures complètes du viewport et leur manifeste sont dans `docs/screenshots/10_research_lab/` du même dépôt.
+
+La carte possédait une illustration SVG et une rubrique dépliable, pas deux anciennes captures. Le SVG reste dans le HTML, masqué uniquement pour GLCM. Les nouveaux visuels sont affichés dans la carte et le lecteur modal existant, avec restauration de la rubrique à la fermeture et repli natif sans JavaScript. Aucun autre projet ni fichier image existant n’est remplacé.
+
+Vérifications : 18 tests `python -m unittest discover -s tests`, syntaxe JavaScript, contrôle Playwright aux largeurs 1440 et 390 pixels : deux images chargées, proportions 16:9, aucun débordement du modal, fermeture par Échap et autre dossier MachineGuard toujours fonctionnel. Le scénario réutilisable est `tests/glcm-showcase-checks.js`, à exécuter dans un contexte Playwright neuf sur le portfolio servi localement.
+
+Les résultats affichés proviennent des rapports historiques ; aucune expérience scientifique n’a été relancée pour ces visuels.

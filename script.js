@@ -169,12 +169,12 @@ function setupCaseViewer() {
   let active;
   let opener;
 
-  for (const dossier of document.querySelectorAll('.case-dossier')) {
+  for (const dossier of document.querySelectorAll('.case-dossier, #project-glcm > .archive-details')) {
     const marker = document.createComment('Dossier location');
     dossier.before(marker);
     locations.set(dossier, {
       marker,
-      title: dossier.closest('.case-study').querySelector('h3').textContent
+      title: dossier.closest('.case-study, .proj-card').querySelector('h3').textContent
     });
   }
 
@@ -214,6 +214,11 @@ function setupCaseViewer() {
 
   closeButton.addEventListener('click', () => dialog.close());
   dialog.addEventListener('close', restore);
+  const glcm = document.querySelector('#project-glcm > .archive-details');
+  glcm?.querySelector('summary').addEventListener('click', event => {
+    event.preventDefault();
+    open(glcm, event.currentTarget);
+  });
   document.documentElement.dataset.caseViewer = 'ready';
   return { open, close: () => { if (dialog.open) dialog.close(); } };
 }

@@ -288,6 +288,15 @@ html[data-case-viewer="ready"] .case-list .case-dossier { display: none; }
 .project-visual { padding: 1rem; border-radius: .5rem; background: var(--raised); }
 .project-visual > span { font: .75rem var(--mono); color: var(--muted); }
 .project-visual svg { display: block; width: 100%; height: 10rem; margin-top: .5rem; }
+#project-glcm .project-visual { padding: 0; overflow: hidden; background: #f8f5ef; }
+#project-glcm .project-visual > :is(span,svg) { display: none; }
+#project-glcm .glcm-preview { display: block; width: 100%; height: auto; }
+.glcm-gallery { display: grid; gap: 1rem; margin-block: 1.25rem; }
+.glcm-gallery figure { margin: 0; }
+.glcm-gallery img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: .35rem; }
+.glcm-gallery figcaption { font-size: .85rem; line-height: 1.5; color: var(--muted); margin-top: .5rem; }
+.glcm-gallery a:focus-visible { outline: 3px solid #b96c26; outline-offset: 4px; }
+.case-viewer-body > .archive-details > summary { display: none; }
 
 /* Ivory capability panels share a page with the actual career timeline. */
 .expertise-layout { display: grid; grid-template-columns: minmax(0,2.1fr) minmax(0,1fr); gap: 2.5rem; padding-block: 2.5rem; }
