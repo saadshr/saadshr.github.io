@@ -184,8 +184,7 @@ html[data-case-viewer="ready"] .case-overview { height: 100%; }
 .case-study--saadrent .case-preview picture,
 .case-study--fraud .case-preview picture { display: block; width: 100%; height: 100%; }
 .case-study--saadrent .case-preview img,
-.case-study--fraud .case-preview img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
-.case-study--fraud .case-preview img { object-position: left top; }
+.case-study--fraud .case-preview img { width: 100%; height: 100%; object-fit: contain; object-position: center; }
 .case-preview figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; padding-top: .65rem; color: #3e544b; font-size: .75rem; line-height: 1.4; }
 .preview-open { display: block; border-radius: .65rem; cursor: zoom-in; }
 .preview-hint { font-size: .6875rem; }

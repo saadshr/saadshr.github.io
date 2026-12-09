@@ -16,9 +16,10 @@ inchangés. MachineGuard et le reste du portfolio sont conservés.
 - Cadres 4480 × 2520 ; contenu à l’échelle 1 ; pixels intérieurs conservés.
 - WebP 1920 × 1080 : 86 360 et 85 840 octets.
 - Les aperçus Fraud Detection et SaadRent partagent un cadre 5:4 de même taille,
-  aligné sur desktop. Le cadrage concerne uniquement la carte ; le clic conserve
-  l’accès au mockup complet 16:9, également affiché dans le dossier.
-  L’aperçu Sentinel est ancré à gauche pour conserver sa navigation latérale.
+  aligné sur desktop. Les deux images sont affichées intégralement avec
+  `object-fit: contain`, sans recadrage ni déformation. Des marges compensent
+  leurs proportions différentes. Le clic conserve l’accès au mockup complet,
+  également affiché dans le dossier.
 
 Le workflow installé high-resolution-showcase et les helpers existants ont été
 réutilisés. Aucun module, navigateur ou service d’images n’a été installé. Les

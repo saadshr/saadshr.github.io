@@ -37,7 +37,12 @@ const run='showcase-sentinel-2026-12-09';
       const link=card.locator('.preview-open');
       assert.equal(await link.getAttribute('href'),`mockups/${run}/sentinel-overview.png`);
       const image=card.locator('.case-preview img');
-      assert.equal(await image.evaluate(img=>getComputedStyle(img).objectPosition),'0% 0%');
+      for(const selector of ['.case-study--fraud .case-preview img','.case-study--saadrent .case-preview img']){
+        const preview=page.locator(selector);
+        await preview.evaluate(img=>img.decode());
+        assert.equal(await preview.evaluate(img=>getComputedStyle(img).objectFit),'contain');
+        assert.equal(await preview.evaluate(img=>getComputedStyle(img).objectPosition),'50% 50%');
+      }
       const proportions=await image.evaluate(img=>({
         actual:img.getBoundingClientRect().width/img.getBoundingClientRect().height,
         natural:img.naturalWidth/img.naturalHeight,
