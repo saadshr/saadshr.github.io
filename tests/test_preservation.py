@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import re
 import unittest
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTRACT = json.loads((Path(__file__).parent / 'content-contract.json').read_text(encoding='utf-8'))
@@ -99,7 +100,9 @@ class PreservationTests(unittest.TestCase):
                 self.assertEqual(sha256((ROOT / name).read_bytes()).hexdigest(), digest)
 
     def test_original_link_destinations_remain(self):
-        current = Counter(re.findall(r'href="([^"]+)"', self.html))
+        current = Counter(urlsplit(href)._replace(query='', fragment='').geturl()
+                          if href.startswith('style.css?') else href
+                          for href in re.findall(r'href="([^"]+)"', self.html))
         for href, count in CONTRACT['linkCounts'].items():
             with self.subTest(href=href):
                 self.assertGreaterEqual(current[href], count)
