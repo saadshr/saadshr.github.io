@@ -162,12 +162,10 @@ main > section { padding-block: 3rem; }
 .case-study--bi { background: var(--sage); color: var(--ink); border-color: #7e9b8b; }
 .case-study--saadrent { background: #e7e5da; color: var(--ink); border-color: #a9afa3; }
 .case-study--fraud { background: #e2e9df; color: var(--ink); border-color: #a3b5a8; }
-.case-study--machineguard { grid-column: 1 / -1; background: #dce7df; color: var(--ink); }
-.case-study--machineguard .case-overview { display: grid; grid-template-columns: minmax(0,1.4fr) minmax(0,1fr); gap: 1rem 1.5rem; align-items: center; }
-.case-study--machineguard .case-preview { grid-row: 1 / span 2; }
-.case-study--machineguard .case-identity { grid-column: 2; }
-.case-study--machineguard .case-identity h3 { font-size: clamp(1.5rem,2.5vw,2.3rem); }
-.case-study--machineguard .case-overview > .button { grid-column: 2; margin-top: 0; align-self: start; justify-self: start; }
+.case-study--machineguard { background: #dce7df; color: var(--ink); }
+.case-study--glcm { background: #eee8f5; color: var(--ink); border-color: #ad9bbb; }
+.case-study--machineguard .case-preview img,
+.case-study--glcm .case-preview img { aspect-ratio: 16 / 9; width: 100%; object-fit: contain; }
 .case-feature-summary { margin-top: 1rem; color: var(--muted); font-size: 1rem; line-height: 1.5; }
 .case-feature-status { margin-top: .75rem; color: var(--muted); font: .75rem var(--mono); }
 .case-overview { display: flex; flex-direction: column; gap: 1rem; align-items: stretch; }
@@ -373,9 +371,6 @@ html[data-case-viewer="ready"] .case-list .case-dossier { display: none; }
   .certificate-showcase { justify-self: start; }
 }
 @media (max-width: 43.99rem) {
-  .case-study--machineguard .case-overview { grid-template-columns: minmax(0,1fr); }
-  .case-study--machineguard .case-preview { grid-row: auto; }
-  .case-study--machineguard .case-identity,.case-study--machineguard .case-overview > .button { grid-column: 1; }
   .case-feature-summary { font-size: .9rem; }
 }
 

@@ -14,3 +14,7 @@ La carte possédait une illustration SVG et une rubrique dépliable, pas deux an
 Vérifications : 18 tests `python -m unittest discover -s tests`, syntaxe JavaScript, contrôle Playwright aux largeurs 1440 et 390 pixels : deux images chargées, proportions 16:9, aucun débordement du modal, fermeture par Échap et autre dossier MachineGuard toujours fonctionnel. Le scénario réutilisable est `tests/glcm-showcase-checks.js`, à exécuter dans un contexte Playwright neuf sur le portfolio servi localement.
 
 Les résultats affichés proviennent des rapports historiques ; aucune expérience scientifique n’a été relancée pour ces visuels.
+
+## Projet principal
+
+GLCM est également le sixième projet de la section Études de cas, immédiatement après MachineGuard AI. Sur ordinateur, ces deux cartes forment la troisième ligne de la grille à deux colonnes, avec le même format que les quatre premières. Sur mobile, elles s’empilent. Le dossier principal réutilise le visuel des matrices, le lecteur modal et les liens GitHub, rapport et présentation existants, sans copie supplémentaire des images. La rubrique des neuf projets reste disponible.

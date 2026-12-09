@@ -39,7 +39,7 @@ async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [3
     check(await page.locator('.case-overview a[href^="#case-"]').evaluateAll(links =>
       links.every(link => link.textContent.trim() && parseFloat(getComputedStyle(link).fontSize) >= 12)),
       `${width}: dossier actions have visible text labels`);
-    check(await page.locator('.case-study').count() === 5, `${width}: five featured cases`);
+    check(await page.locator('.case-study').count() === 6, `${width}: six featured cases`);
     check(await page.locator('.case-overview').evaluateAll(cards => cards.every(card =>
       card.scrollWidth <= card.clientWidth + 2 && card.scrollHeight <= card.clientHeight + 2)),
       `${width}: project previews and actions fit inside each card`);
@@ -55,13 +55,13 @@ async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [3
         const bounds = cards.map(card => card.getBoundingClientRect());
         return Math.abs(bounds[0].top - bounds[1].top) < 2 &&
           Math.abs(bounds[2].top - bounds[3].top) < 2 && bounds[2].top > bounds[0].bottom;
-      }), `${width}: featured cases form a two-by-two grid`);
+      }), `${width}: first four featured cases retain their two-by-two grid`);
     }
     await page.locator('#projects').scrollIntoViewIfNeeded();
     await page.waitForFunction(() => [...document.querySelectorAll('.case-preview img')]
       .every(image => image.complete && image.naturalWidth > 0));
-    check(await page.locator('.case-preview img').count() === 5,
-      `${width}: all five project previews load`);
+    check(await page.locator('.case-preview img').count() === 6,
+      `${width}: all six project previews load`);
 
     // Check the initial gallery too: technology chips must not cover the BI action.
     await page.locator('.case-overview a[href="#case-bi"]').click();
@@ -80,7 +80,7 @@ async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [3
         `${width}: ${filter} pressed state`);
       check((await page.locator('.project-count').textContent()).startsWith(String(count)),
         `${width}: ${filter} live count`);
-      check(await page.locator('.case-study').count() === 5, `${width}: selected cases remain independent`);
+      check(await page.locator('.case-study').count() === 6, `${width}: selected cases remain independent`);
     }
     await page.locator('[data-filter="web"]').click();
     // A deep link must reveal a project hidden by the current filter.

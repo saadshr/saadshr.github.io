@@ -117,7 +117,7 @@ async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [3
       `${width}: parcours remains in the main document with correct active navigation`);
     if (width <= 1200) check(await page.locator('.nav-toggle').getAttribute('aria-expanded') === 'false',
       `${width}: parcours navigation closes the mobile menu`);
-    check(await page.locator('.domain-module').count() === 7 && await page.locator('.gripper-types li').count() === 5 &&
+    check(await page.locator('.domain-module').count() === 7 && await page.locator('.gripper-types li').count() === 6 &&
       await page.locator('.process-step').count() === 7, `${width}: academic and engineering case content complete`);
     check((await page.locator('.prototype-boundary').textContent()).includes('pas d’un système industriel déployé'),
       `${width}: prototype boundary is explicit`);
@@ -145,7 +145,7 @@ async (page, viewports = [[1440, 900], [1280, 800], [1024, 768], [768, 1024], [3
     if (width <= 1200) await page.locator('.nav-toggle').click();
     await page.locator('#nav-links a[href="#projects"]').click();
     await page.waitForFunction(() => location.hash === '#projects');
-    check(await page.locator('.case-study').count() === 5, `${width}: return to projects within the same document works`);
+    check(await page.locator('.case-study').count() === 6, `${width}: return to projects within the same document works`);
   }
   const [zoom] = await Promise.all([
     page.waitForEvent('popup'),

@@ -6,6 +6,17 @@ async page => {
     await page.setViewportSize({width, height: 900});
     await page.goto(origin);
     await page.waitForFunction(() => document.documentElement.dataset.caseViewer === 'ready');
+    const alignment = await page.locator('.case-study--machineguard, .case-study--glcm').evaluateAll(cards =>
+      cards.map(card => { const r = card.getBoundingClientRect(); return {top: r.top, left: r.left, width: r.width}; }));
+    if (width === 1440 && (Math.abs(alignment[0].top - alignment[1].top) > 2 || alignment[0].left >= alignment[1].left))
+      throw Error('GLCM doit être à côté de MachineGuard');
+    await page.locator('.case-overview a[href="#case-glcm"]').click();
+    const featuredDialog = page.locator('#case-viewer');
+    await featuredDialog.waitFor({state: 'visible'});
+    await featuredDialog.locator('#case-glcm img').evaluateAll(images => Promise.all(images.map(image => image.decode())));
+    if (await featuredDialog.evaluate(element => element.scrollWidth > element.clientWidth + 1)) throw Error('Débordement du dossier GLCM');
+    await page.keyboard.press('Escape');
+    await page.locator('.case-study--glcm > #case-glcm').waitFor({state: 'attached'});
     await page.locator('#project-glcm .glcm-preview').evaluate(image => image.decode());
     await page.locator('#project-glcm summary').click();
     const dialog = page.locator('#case-viewer');
@@ -23,7 +34,7 @@ async page => {
     await page.locator('.case-overview a[href="#case-machineguard"]').click();
     await dialog.waitFor({state: 'visible'});
     await page.keyboard.press('Escape');
-    results.push({width, glcmImages: media.length, modal: 'ok', otherDossier: 'ok'});
+    results.push({width, glcmImages: media.length, featuredCase: 'ok', modal: 'ok', otherDossier: 'ok'});
   }
   return results;
 };

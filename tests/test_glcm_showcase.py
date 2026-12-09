@@ -1,6 +1,7 @@
 """GLCM media remain local, optimized and isolated from the other projects."""
 from pathlib import Path
 import unittest
+import re
 
 from PIL import Image
 
@@ -25,8 +26,18 @@ class GlcmShowcaseTests(unittest.TestCase):
         self.assertIn("glcm-research-matrices.webp", card)
         self.assertIn("glcm-research-overview.webp", card)
         self.assertIn("53,50 %", card)
-        outside = html.replace(card, "")
+        featured = html.split('<article class="case-study case-study--glcm"', 1)[1].split("</article>", 1)[0]
+        self.assertIn('id="case-glcm"', featured)
+        self.assertIn("glcm-research-matrices.webp", featured)
+        self.assertIn("glcm-research-overview.webp", featured)
+        outside = html.replace(card, "").replace(featured, "")
         self.assertNotIn("glcm-research-", outside)
+
+    def test_glcm_is_the_sixth_featured_case_after_machineguard(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        cases = re.findall(r'<article class="case-study case-study--([a-z]+)"', html)
+        self.assertEqual(cases, ["gripper", "bi", "saadrent", "fraud", "machineguard", "glcm"])
+        self.assertIn('href="#case-glcm"', html)
 
 
 if __name__ == "__main__":
