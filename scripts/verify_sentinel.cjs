@@ -56,7 +56,7 @@ const run='showcase-sentinel-2026-12-09';
       const peer=await page.locator('.case-study--saadrent .preview-open').boundingBox();
       const frame=await link.boundingBox();
       const enlarged=await image.boundingBox();
-      assert.ok(Math.abs(enlarged.width/frame.width-1.1)<.001);
+      assert.ok(Math.abs(enlarged.width/frame.width-1.13)<.001);
       // Original 3840x2160 capture occupies (320,211) in the 4480x2520 mockup.
       const source={left:enlarged.x+enlarged.width*320/4480,
         right:enlarged.x+enlarged.width*4160/4480,
