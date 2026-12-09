@@ -15,7 +15,9 @@ inchangés. MachineGuard et le reste du portfolio sont conservés.
 - Sources réelles 3840 × 2160 ; viewport 1920 × 1080 ; DPR mesuré 2.
 - Cadres 4480 × 2520 ; contenu à l’échelle 1 ; pixels intérieurs conservés.
 - WebP 1920 × 1080 : 86 360 et 85 840 octets.
-- Ratio de l’aperçu Fraud Detection : 16:9 pour éviter de recadrer l’interface.
+- Les aperçus Fraud Detection et SaadRent partagent un cadre 5:4 de même taille,
+  aligné sur desktop. Le cadrage concerne uniquement la carte ; le clic conserve
+  l’accès au mockup complet 16:9, également affiché dans le dossier.
 
 Le workflow installé high-resolution-showcase et les helpers existants ont été
 réutilisés. Aucun module, navigateur ou service d’images n’a été installé. Les
@@ -31,7 +33,8 @@ emplacements. Le cadre ne reconstruit, n’accentue et n’agrandit pas l’inte
 - 388 assertions fonctionnelles : navigation, filtres, dossiers, liens, focus,
   ressources et validation du formulaire sans envoi.
 - Contrôles ciblés à 1440, 390 et 320 px : chargement des nouvelles images,
-  proportions intrinsèques, WebP, ouverture du PNG complet et retour du focus.
+  cadres Sentinel/SaadRent de même taille, alignement desktop, WebP, ouverture
+  du PNG complet et retour du focus.
 - L’assertion de largeur compare désormais chaque image à `.case-preview`,
   plutôt qu’à toute la carte, pour respecter la carte MachineGuard existante à
   deux colonnes. La hauteur minimale lisible reste contrôlée.

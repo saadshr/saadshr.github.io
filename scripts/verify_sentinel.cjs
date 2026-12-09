@@ -42,7 +42,11 @@ const run='showcase-sentinel-2026-12-09';
         natural:img.naturalWidth/img.naturalHeight,
         preview:img.currentSrc,
       }));
-      assert.ok(Math.abs(proportions.actual-proportions.natural)<.01);
+      assert.ok(Math.abs(proportions.actual-5/4)<.01);
+      const peer=await page.locator('.case-study--saadrent .preview-open').boundingBox();
+      const frame=await link.boundingBox();
+      assert.ok(Math.abs(frame.width-peer.width)<1 && Math.abs(frame.height-peer.height)<1);
+      if(width>=768) assert.ok(Math.abs(frame.y-peer.y)<1);
       assert.ok(proportions.preview.endsWith('sentinel-overview-preview.webp'));
       await page.screenshot({path:path.join(evidenceDir,`${width}-fraud-card.png`)});
       const trigger=card.locator('a[href="#case-fraud"]');
@@ -60,7 +64,7 @@ const run='showcase-sentinel-2026-12-09';
       await page.keyboard.press('Escape');
       assert.ok(await trigger.evaluate(el=>el===document.activeElement));
       assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
-      console.log(`PASS Sentinel replacements, intrinsic ratios, popup, focus: ${width}`);
+      console.log(`PASS Sentinel and SaadRent equal preview frames, popup, focus: ${width}`);
     }
     report.sentinelViewports=[1440,390,320]; report.passed=true; report.noFormSubmitted=true;
   }catch(error){report.passed=false;report.failure=error.stack;throw error;}
