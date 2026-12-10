@@ -16,7 +16,7 @@
   <meta property="og:image:alt" content="Portrait de Saad Sahraoui">
   <link rel="icon" href="assets/saad-monogram.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/SpaceGrotesk-Variable.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="style.css?v=sentinel-minimal-frame-20261209">
+  <link rel="stylesheet" href="style.css?v=hero-portrait-frame-20261210">
   <link rel="stylesheet" href="parcours.css">
 </head>
 <body>
@@ -78,7 +78,12 @@
 
     </div>
     <figure class="hero-photo-wrap">
-      <svg class="portrait-orbit" viewBox="0 0 500 580" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1"><ellipse cx="250" cy="290" rx="230" ry="260"/><ellipse cx="250" cy="290" rx="170" ry="280" transform="rotate(26 250 290)"/><path stroke-dasharray="5 7" d="M0 290h500M250 0v580"/></g><g fill="none" stroke="#d5ee85" stroke-width="2"><path d="M59 77V49h28M413 49h28v28M441 503v28h-28M87 531H59v-28"/></g></svg>
+      <svg class="portrait-orbit" viewBox="0 0 500 720" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <rect class="portrait-guide" x="10" y="10" width="480" height="700" rx="30"/>
+        <rect class="portrait-trace" x="10" y="10" width="480" height="700" rx="30" pathLength="100"/>
+        <path class="portrait-corners" d="M2 70V32Q2 2 32 2h38M430 2h38q30 0 30 30v38M498 650v38q0 30-30 30h-38M70 718H32Q2 718 2 688v-38"/>
+        <path class="portrait-ticks" d="M95 2h42M363 718h42M2 310v100M498 310v100"/>
+      </svg>
 
 
       <img src="profile.png" srcset="assets/profile.webp" width="832" height="1248" alt="Portrait de Saad Sahraoui" class="hero-photo" fetchpriority="high">

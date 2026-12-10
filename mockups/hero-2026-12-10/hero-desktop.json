@@ -1,0 +1,16 @@
+{
+  "source": "hero-desktop-4k.png",
+  "source_sha256": "d4d54c37b99522ae31600b3804b567dd9d0b4632744116b5ec3cef2beca579f4",
+  "output": "hero-desktop.png",
+  "output_size": [
+    4480,
+    2520
+  ],
+  "source_size": [
+    3840,
+    2160
+  ],
+  "scale": 1,
+  "style": "dark",
+  "interior_pixels_preserved": true
+}
