@@ -88,7 +88,7 @@ main > section { padding-block: 3rem; }
 #hero .secondary { border: 1.5px solid var(--ivory); color: var(--ivory); }
 #hero .secondary::after { background-image: url("assets/arrow-right-light.svg"); }
 #hero .secondary:hover { background-color: #203239; }
-.hero-photo-wrap { position: relative; isolation: isolate; padding: clamp(.65rem,1.2vw,1rem); margin: 0; justify-self: start; width: min(100%,34rem,calc((100svh - 15rem) * .77)); border: 1px solid #68867b; border-radius: 1.75rem; background: linear-gradient(145deg,#31464a,#16292e 55%,#233d38); box-shadow: 0 24px 56px #0005, inset 0 1px 0 #d6e7df33; }
+.hero-photo-wrap { position: relative; isolation: isolate; padding: clamp(.65rem,1.2vw,1rem); margin: 0; justify-self: start; width: min(100%,36rem,calc((100svh - 15rem) * .83)); border: 1px solid #68867b; border-radius: 1.75rem; background: linear-gradient(145deg,#31464a,#16292e 55%,#233d38); box-shadow: 0 24px 56px #0005, inset 0 1px 0 #d6e7df33; }
 .photo-caption.visually-hidden { left: 0; top: 0; }
 .portrait-orbit { position: absolute; z-index: -1; width: calc(100% + 2rem); height: calc(100% + 2rem); left: -1rem; top: -1rem; overflow: visible; pointer-events: none; fill: none; }
 .portrait-guide { stroke: #a7c3b366; stroke-width: 1; }
@@ -441,7 +441,7 @@ footer a { margin-left: auto; min-height: 2.75rem; display: flex; align-items: c
   .nav-links { grid-column: 1 / -1; grid-row: 2; flex-wrap: wrap; justify-content: start; padding-bottom: .75rem; gap: .3rem 1.5rem; }
   .nav-links a { font-size: 1rem; }
   .hero-title { font-size: clamp(4rem,9.7vw,7.25rem); }
-  .hero-photo-wrap { width: min(100%,30rem,calc((100svh - 14rem) * .77)); }
+  .hero-photo-wrap { width: min(100%,32rem,calc((100svh - 14rem) * .83)); }
   .hero-inner { gap: 1.5rem; }
   .hero-actions { gap: .75rem; }
   .hero-actions .button { padding: .7rem 1rem; min-height: 3.2rem; }
@@ -685,7 +685,7 @@ footer a { margin-left: auto; min-height: 2.75rem; display: flex; align-items: c
 @media (min-width: 40.01rem) and (max-height: 46rem) {
   #hero { padding-top: 1rem; }
   .hero-title { font-size: clamp(4rem,7.5vw,5.25rem); }
-  .hero-photo-wrap { width: min(100%,28rem,calc((100svh - 12rem) * .77)); margin-top: 0; }
+  .hero-photo-wrap { width: min(100%,30rem,calc((100svh - 12rem) * .83)); margin-top: 0; }
   .hero-sub { margin-top: 1.25rem; }
   .hero-intro { margin-top: 1rem; }
   .hero-actions { margin-top: 1.25rem; }
