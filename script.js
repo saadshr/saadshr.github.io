@@ -168,6 +168,7 @@ function setupCaseViewer() {
   const locations = new Map();
   let active;
   let opener;
+  let openerScroll;
 
   for (const dossier of document.querySelectorAll('.case-dossier, #project-glcm > .archive-details')) {
     const marker = document.createComment('Dossier location');
@@ -185,6 +186,7 @@ function setupCaseViewer() {
     active.open = false;
     active = null;
     document.documentElement.classList.remove('case-viewer-open');
+    if (openerScroll) window.scrollTo({ ...openerScroll, behavior: 'instant' });
     if (opener?.isConnected) opener.focus({ preventScroll: true });
     scheduleReadingUpdate();
   }
@@ -194,6 +196,7 @@ function setupCaseViewer() {
     if (active) restore();
     opener = trigger instanceof HTMLElement && trigger !== document.body ? trigger :
       document.querySelector(`.case-overview a[href="#${dossier.id}"]`);
+    openerScroll = opener?.closest('.hero-domains') ? { left: window.scrollX, top: window.scrollY } : null;
     active = dossier;
     title.textContent = locations.get(dossier).title;
     body.append(dossier);
