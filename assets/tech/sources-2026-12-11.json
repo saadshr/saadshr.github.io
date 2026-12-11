@@ -1,0 +1,69 @@
+{
+  "c-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/c/c-original.svg",
+    "sha256": "8cce48da91084256f15653e02bfd7046ccb34489d030cb1aa34dee766daad6b7",
+    "license": "Devicon MIT; brand marks retain their owners"
+  },
+  "powerbi.svg": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg",
+    "sha256": "857fea2ddb623ab2c470fe7ab49e28c753662c777dc1b14e9d06ffcdd5bbe9ac",
+    "license": "Upstream brand asset; see original publisher"
+  },
+  "laravel-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/laravel/laravel-original.svg",
+    "sha256": "b293960cd642537d2b19a1442168a396f25bdd31eb10f4f92447623cfc5730df",
+    "license": "Devicon MIT; brand marks retain their owners"
+  },
+  "php-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/php/php-original.svg",
+    "sha256": "e111a2310eea247e8091065ed748e21886582a3e44d8dc2c2bbf3b413b1d88be",
+    "license": "Devicon MIT; brand marks retain their owners"
+  },
+  "mysql-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/mysql/mysql-original.svg",
+    "sha256": "f73fa5d6b9da33fbf540ff96f5360c24b6d29d883ecfe6fcaecf89a8d3456067",
+    "license": "Devicon MIT; brand marks retain their owners"
+  },
+  "fastapi-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/fastapi/fastapi-original.svg",
+    "sha256": "7ef41f6a363b00ff595e6d0b933c025c92cbfae29dc1df24b2f6eb8b476ee486",
+    "license": "Devicon MIT; brand marks retain their owners"
+  },
+  "keras-original.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/keras/keras-original.svg",
+    "sha256": "86807e2c3e6285040b1766a33c929329c284ac36aa5b64e99fc620dadbd707bd",
+    "license": "Devicon MIT; brand marks retain their owners"
+  },
+  "powershell-original.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/powershell/powershell-original.svg",
+    "sha256": "f72bc9843ff04005045b659f1ce960d03ddf7707fe02cb5d3dee373914a6d750",
+    "license": "Devicon MIT; brand owners retain trademark rights"
+  },
+  "latex-original.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/latex/latex-original.svg",
+    "sha256": "95a355c5cfcde05317304ce9e770bf532fd45c203e9dc11e4b5a83c4e228ab6a"
+  },
+  "datacamp-course.svg": {
+    "source": "https://img.shields.io/badge/DataCamp-05192D?style=flat-square&logo=datacamp&logoColor=03EF62",
+    "sha256": "40af3360cc64b86f707cac7d7b61c4164a35fd9364b70150255fa9cd52a11a0c"
+  },
+  "scikit-image.png": {
+    "source": "https://scikit-image.org/_static/img/logo.png",
+    "sha256": "1f6605d084759c7e475f0916e30671ef38e9749fd6e83f04f2bf40f2b6653dce",
+    "dimensions": [
+      389,
+      389
+    ],
+    "license": "Official project logo; brand ownership retained"
+  },
+  "xgboost.png": {
+    "source": "https://xgboost.ai/images/logo/xgboost-logo-trimmed.png",
+    "referenced_by": "https://github.com/dmlc/xgboost/blob/master/README.md",
+    "sha256": "6637e38dea1db7a54d6c16fd5b149c2c443d7a4c54a45829ce4b25cef6edbb15",
+    "dimensions": [
+      408,
+      138
+    ],
+    "license": "Official project logo; brand ownership retained"
+  }
+}

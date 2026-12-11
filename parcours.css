@@ -61,6 +61,8 @@
 .career-deliverable h3 { font-size: clamp(1.75rem,2.5vw,2.4rem); }
 .prototype-boundary { padding-top: 1rem; margin-top: 1rem; border-top: 1px solid #5b7668; font-size: .875rem; }
 .career-tech { display: flex; flex-wrap: wrap; gap: .4rem .75rem; padding: 0; list-style: none; margin-block: 1.5rem 1rem; font: .8125rem var(--mono); }
+.career-tech li { display: inline-flex; align-items: center; gap: .35rem; }
+.career-tech img { flex: none; width: 18px; height: 18px; object-fit: contain; }
 .career-deliverable .proj-btn { background: var(--midnight); color: var(--ivory); border-color: var(--midnight); border-radius: .4rem; }
 .career-deliverable .proj-btn:hover { color: var(--citron); }
 .career-deliverable :focus-visible { outline-color: var(--ink); }

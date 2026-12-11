@@ -230,6 +230,7 @@ html[data-case-viewer="ready"] .case-overview { height: 100%; }
 .case-study--saadrent .case-preview img { object-fit: cover; object-position: center top; }
 .case-study--fraud .case-preview img { transform: scale(1.13); }
 .case-preview figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; padding-top: .65rem; color: #3e544b; font-size: .75rem; line-height: 1.4; }
+.case-study--bi .case-preview figcaption { color: #304a3c; }
 .preview-open { display: block; border-radius: .65rem; cursor: zoom-in; }
 .preview-hint { font-size: .6875rem; }
 .case-identity { min-width: 0; }
@@ -256,12 +257,15 @@ html[data-case-viewer="ready"] .case-list .case-dossier { display: none; }
 .experience-illustration span { display: block; }
 .experience-tasks { padding-left: 1.2rem; display: grid; gap: .5rem; color: var(--muted); }
 .experience-tech { display: flex; flex-wrap: wrap; gap: .5rem .8rem; padding: 0; list-style: none; font-size: .9rem; }
+.experience-tech li { display: inline-flex; align-items: center; gap: .35rem; }
+.experience-tech img { flex: none; width: 18px; height: 18px; object-fit: contain; }
 .archive-jump { margin-top: .6rem; align-self: start; font-size: .8rem; min-height: 2.75rem; }
 .proj-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; }
 .proj-tag,.proj-year { color: var(--muted); font: .75rem/1.5 var(--mono); }
 .proj-tech,.proj-actions { display: flex; flex-wrap: wrap; gap: .5rem .65rem; }
 .proj-tech span { display: inline-flex; align-items: center; gap: .35rem; color: var(--muted); font-size: .85rem; }
 .proj-tech img { width: 18px; height: 18px; object-fit: contain; }
+.proj-tech img.tech-wordmark { width: 3.25rem; height: 1.125rem; }
 .proj-btn { color: var(--accent); border-color: var(--line); font-size: .85rem; }
 .case-study :focus-visible { outline-color: var(--citron); }
 .case-study:not(.case-study--gripper) :focus-visible { outline-color: var(--accent); }
@@ -365,7 +369,7 @@ html[data-case-viewer="ready"] .case-list .case-dossier { display: none; }
 .career-timeline section { padding: 0; margin-bottom: 2rem; }
 .career-timeline .section-label { font-family: var(--sans); font-size: .8rem; color: var(--ink); letter-spacing: .08em; }
 .career-timeline .section-label::before { display: none; }
-.timeline-year { font: 800 clamp(3rem,5vw,5rem)/1 var(--display); letter-spacing: -.07em; color: #809e8b; margin-block: 2rem; }
+.timeline-year { font: 800 clamp(3rem,5vw,5rem)/1 var(--display); letter-spacing: -.07em; color: #667f70; margin-block: 2rem; }
 .experience-card,#about,#certifications { position: relative; border-left: 1px solid var(--ink); padding-left: 1.7rem !important; }
 .experience-card::before,#about::before,#certifications::before { content: ""; position: absolute; top: .4rem; left: -.6rem; width: 1.2rem; height: 1.2rem; border-radius: 50%; background: var(--citron); border: 1.5px solid var(--ink); }
 .experience-context { display: flex; flex-wrap: wrap; gap: .35rem .5rem; }
