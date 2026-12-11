@@ -1,0 +1,107 @@
+[
+  {
+    "url": "https://github.com/saadshr",
+    "status": 200,
+    "final_url": "https://github.com/saadshr"
+  },
+  {
+    "url": "https://github.com/saadshr/carrental-backend",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/carrental-backend"
+  },
+  {
+    "url": "https://github.com/saadshr/carrental-frontend",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/carrental-frontend"
+  },
+  {
+    "url": "https://github.com/saadshr/fraud_detection",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/fraud_detection"
+  },
+  {
+    "url": "https://github.com/saadshr/glcm-texture-classification",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/glcm-texture-classification"
+  },
+  {
+    "url": "https://github.com/saadshr/glcm-texture-classification/blob/main/docs/presentation_final/presentation_glcm_ensam_finale.pdf",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/glcm-texture-classification/blob/main/docs/presentation_final/presentation_glcm_ensam_finale.pdf"
+  },
+  {
+    "url": "https://github.com/saadshr/glcm-texture-classification/blob/main/rapport/rapport_glcm.pdf",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/glcm-texture-classification/blob/main/rapport/rapport_glcm.pdf"
+  },
+  {
+    "url": "https://github.com/saadshr/gripper-vision-ai",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/gripper-vision-ai"
+  },
+  {
+    "url": "https://github.com/saadshr/machineguard-ai",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/machineguard-ai"
+  },
+  {
+    "url": "https://github.com/saadshr/ml2-customer-segmentation",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/ml2-customer-segmentation"
+  },
+  {
+    "url": "https://github.com/saadshr/ml2-customer-segmentation/blob/main/reports/latex/main.pdf",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/ml2-customer-segmentation/blob/main/reports/latex/main.pdf"
+  },
+  {
+    "url": "https://github.com/saadshr/saadshr.github.io",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/saadshr.github.io"
+  },
+  {
+    "url": "https://github.com/saadshr/smart-industrial-maintenance-bi",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/smart-industrial-maintenance-bi"
+  },
+  {
+    "url": "https://github.com/saadshr/smart-industrial-maintenance-bi/blob/main/BI_MetroPT_Report/output/BI_MetroPT_Report.pdf",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/smart-industrial-maintenance-bi/blob/main/BI_MetroPT_Report/output/BI_MetroPT_Report.pdf"
+  },
+  {
+    "url": "https://github.com/saadshr/socket-network-programming",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/socket-network-programming"
+  },
+  {
+    "url": "https://github.com/saadshr/socket-network-programming/blob/main/presentation/output/SocketHub-C_Presentation.pdf",
+    "status": 200,
+    "final_url": "https://github.com/saadshr/socket-network-programming/blob/main/presentation/output/SocketHub-C_Presentation.pdf"
+  },
+  {
+    "url": "https://saadshr.github.io/",
+    "status": 200,
+    "final_url": "https://saadshr.github.io/"
+  },
+  {
+    "url": "https://wa.me/212635678771",
+    "status": 200,
+    "final_url": "https://api.whatsapp.com/send/?phone=212635678771&text&type=phone_number&app_absent=0"
+  },
+  {
+    "url": "https://www.datacamp.com/courses/supervised-learning-with-scikit-learn",
+    "status": 200,
+    "final_url": "https://www.datacamp.com/courses/supervised-learning-with-scikit-learn"
+  },
+  {
+    "url": "https://www.kaggle.com/saadsahraoui",
+    "status": 200,
+    "final_url": "https://www.kaggle.com/saadsahraoui"
+  },
+  {
+    "url": "https://www.linkedin.com/in/saad-sahraoui/",
+    "status": 999,
+    "final_url": "https://www.linkedin.com/in/saad-sahraoui/"
+  }
+]

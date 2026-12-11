@@ -1,0 +1,1101 @@
+{
+  "checks": [
+    {
+      "pass": true,
+      "label": "All image elements decode, including hidden/lazy project media"
+    },
+    {
+      "pass": true,
+      "label": "All displayed image sources are local"
+    },
+    {
+      "pass": true,
+      "label": "One main heading and unique IDs"
+    },
+    {
+      "pass": true,
+      "label": "Every internal link resolves"
+    },
+    {
+      "pass": true,
+      "label": "Six featured cases and nine archive entries"
+    },
+    {
+      "pass": true,
+      "label": "Visible form fields have accessible labels"
+    },
+    {
+      "pass": true,
+      "label": "1440px: page and navigation do not overflow"
+    },
+    {
+      "pass": true,
+      "label": "1280px: page and navigation do not overflow"
+    },
+    {
+      "pass": true,
+      "label": "1024px: page and navigation do not overflow"
+    },
+    {
+      "pass": true,
+      "label": "768px: page and navigation do not overflow"
+    },
+    {
+      "pass": true,
+      "label": "390px: page and navigation do not overflow"
+    },
+    {
+      "pass": true,
+      "label": "320px: page and navigation do not overflow"
+    },
+    {
+      "pass": true,
+      "label": "Project filter all"
+    },
+    {
+      "pass": true,
+      "label": "Project filter ai"
+    },
+    {
+      "pass": true,
+      "label": "Project filter data"
+    },
+    {
+      "pass": true,
+      "label": "Project filter web"
+    },
+    {
+      "pass": true,
+      "label": "Project filter network"
+    },
+    {
+      "pass": true,
+      "label": "Featured dossier 1 opens"
+    },
+    {
+      "pass": true,
+      "label": "Featured dossier 2 opens"
+    },
+    {
+      "pass": true,
+      "label": "Featured dossier 3 opens"
+    },
+    {
+      "pass": true,
+      "label": "Featured dossier 4 opens"
+    },
+    {
+      "pass": true,
+      "label": "Featured dossier 5 opens"
+    },
+    {
+      "pass": true,
+      "label": "Featured dossier 6 opens"
+    },
+    {
+      "pass": true,
+      "label": "Archive disclosure 1 opens"
+    },
+    {
+      "pass": true,
+      "label": "Archive disclosure 2 opens"
+    },
+    {
+      "pass": true,
+      "label": "Archive disclosure 3 opens"
+    },
+    {
+      "pass": true,
+      "label": "Archive disclosure 4 opens"
+    },
+    {
+      "pass": true,
+      "label": "Archive disclosure 5 opens"
+    },
+    {
+      "pass": true,
+      "label": "Archive disclosure 6 opens"
+    },
+    {
+      "pass": true,
+      "label": "Archive disclosure 7 opens"
+    },
+    {
+      "pass": true,
+      "label": "Archive disclosure 8 opens"
+    },
+    {
+      "pass": true,
+      "label": "Archive disclosure 9 opens"
+    },
+    {
+      "pass": true,
+      "label": "Mobile menu opens with Enter"
+    },
+    {
+      "pass": true,
+      "label": "Mobile menu closes and restores focus with Escape"
+    },
+    {
+      "pass": true,
+      "label": "Empty contact form is invalid"
+    },
+    {
+      "pass": true,
+      "label": "Invalid email rejected"
+    },
+    {
+      "pass": true,
+      "label": "Valid field values meet native constraints"
+    },
+    {
+      "pass": true,
+      "label": "Hero domains: keyboard navigation and visible focus restoration"
+    },
+    {
+      "pass": true,
+      "label": "CV URL returns a PDF"
+    },
+    {
+      "pass": true,
+      "label": "CV button downloads the expected PDF"
+    },
+    {
+      "pass": true,
+      "label": "No automated WCAG A/AA violations in the scanned state"
+    },
+    {
+      "pass": true,
+      "label": "No JavaScript runtime errors"
+    }
+  ],
+  "failures": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "screenshots": [
+    "hero-1440.png",
+    "hero-390.png",
+    "skills-1440.png"
+  ],
+  "noFormSubmitted": true,
+  "productionBefore": [
+    {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg",
+      "decoded": true
+    },
+    {
+      "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/latex/latex-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg",
+      "decoded": true
+    },
+    {
+      "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/latex/latex-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg",
+      "decoded": true
+    },
+    {
+      "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/latex/latex-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/c/c-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "https://img.shields.io/badge/DataCamp-05192D?style=flat-square&logo=datacamp&logoColor=03EF62",
+      "decoded": true
+    }
+  ],
+  "resources": [
+    {
+      "source": "assets/saad-monogram-editorial.svg",
+      "current": "http://127.0.0.1:61218/assets/saad-monogram-editorial.svg",
+      "decoded": true
+    },
+    {
+      "source": "profile.png",
+      "current": "http://127.0.0.1:61218/assets/profile.webp",
+      "decoded": true
+    },
+    {
+      "source": "assets/ensam-rabat.png",
+      "current": "http://127.0.0.1:61218/assets/ensam-rabat.png",
+      "decoded": true
+    },
+    {
+      "source": "assets/brands/um5.png",
+      "current": "http://127.0.0.1:61218/assets/brands/um5.png",
+      "decoded": true
+    },
+    {
+      "source": "assets/profile.webp",
+      "current": "http://127.0.0.1:61218/assets/profile.webp",
+      "decoded": true
+    },
+    {
+      "source": "assets/ensam-rabat.png",
+      "current": "http://127.0.0.1:61218/assets/ensam-rabat.png",
+      "decoded": true
+    },
+    {
+      "source": "assets/gripper-blueprint.svg",
+      "current": "http://127.0.0.1:61218/assets/gripper-blueprint.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/python-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/python-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/opencv-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/opencv-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/scikitlearn-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/scikitlearn-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/streamlit-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/streamlit-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/python-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/python-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/opencv-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/opencv-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/scikitlearn-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/scikitlearn-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/streamlit-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/streamlit-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "mockups/maintenance-bi.png",
+      "current": "http://127.0.0.1:61218/mockups/maintenance-bi-preview.webp",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/powerbi.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/powerbi.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/python-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/python-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/pandas-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/pandas-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/latex-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/latex-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "mockups/maintenance-bi.png",
+      "current": "http://127.0.0.1:61218/mockups/maintenance-bi-preview.webp",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/powerbi.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/powerbi.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/python-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/python-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/pandas-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/pandas-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/latex-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/latex-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "mockups/saadrent.png",
+      "current": "http://127.0.0.1:61218/mockups/saadrent-preview.webp",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/laravel-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/laravel-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/php-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/php-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/mysql-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/mysql-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/saadrent-app.jpg",
+      "current": "http://127.0.0.1:61218/assets/saadrent-app.jpg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/laravel-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/laravel-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/php-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/php-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/mysql-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/mysql-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "mockups/showcase-sentinel-2026-12-09/sentinel-overview.png",
+      "current": "http://127.0.0.1:61218/mockups/showcase-sentinel-2026-12-09/sentinel-overview-preview.webp",
+      "decoded": true
+    },
+    {
+      "source": "mockups/showcase-sentinel-2026-12-09/sentinel-performance.png",
+      "current": "http://127.0.0.1:61218/mockups/showcase-sentinel-2026-12-09/sentinel-performance-preview.webp",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/python-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/python-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/scikitlearn-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/scikitlearn-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/xgboost.png",
+      "current": "http://127.0.0.1:61218/assets/tech/xgboost.png",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/fastapi-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/fastapi-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/streamlit-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/streamlit-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "mockups/showcase-2026-12-08/machineguard-overview.png",
+      "current": "http://127.0.0.1:61218/mockups/showcase-2026-12-08/machineguard-overview-preview.webp",
+      "decoded": true
+    },
+    {
+      "source": "mockups/showcase-2026-12-08/machineguard-overview.png",
+      "current": "http://127.0.0.1:61218/mockups/showcase-2026-12-08/machineguard-overview-preview.webp",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/python-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/python-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/pandas-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/pandas-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/scikitlearn-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/scikitlearn-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/tensorflow-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/tensorflow-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/keras-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/keras-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/streamlit-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/streamlit-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/glcm-research-overview.webp",
+      "current": "http://127.0.0.1:61218/assets/glcm-research-overview.webp",
+      "decoded": true
+    },
+    {
+      "source": "assets/glcm-research-matrices.webp",
+      "current": "http://127.0.0.1:61218/assets/glcm-research-matrices.webp",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/python-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/python-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/opencv-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/opencv-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/numpy-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/numpy-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/scikit-image.png",
+      "current": "http://127.0.0.1:61218/assets/tech/scikit-image.png",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/scikitlearn-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/scikitlearn-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/streamlit-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/streamlit-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/powerbi.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/powerbi.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/python-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/python-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/pandas-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/pandas-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/latex-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/latex-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/c-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/c-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/powershell-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/powershell-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/glcm-research-overview.webp",
+      "current": "http://127.0.0.1:61218/assets/glcm-research-overview.webp",
+      "decoded": true
+    },
+    {
+      "source": "assets/glcm-research-matrices.webp",
+      "current": "http://127.0.0.1:61218/assets/glcm-research-matrices.webp",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/python-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/python-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/numpy-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/numpy-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/opencv-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/opencv-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/scikit-image.png",
+      "current": "http://127.0.0.1:61218/assets/tech/scikit-image.png",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/scikitlearn-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/scikitlearn-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/streamlit-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/streamlit-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/python-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/python-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/opencv-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/opencv-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/scikitlearn-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/scikitlearn-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/streamlit-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/streamlit-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/python-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/python-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/pandas-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/pandas-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/scikitlearn-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/scikitlearn-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/jupyter-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/jupyter-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/python-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/python-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/scikitlearn-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/scikitlearn-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/xgboost.png",
+      "current": "http://127.0.0.1:61218/assets/tech/xgboost.png",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/fastapi-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/fastapi-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/streamlit-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/streamlit-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/python-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/python-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/pandas-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/pandas-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/scikitlearn-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/scikitlearn-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/tensorflow-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/tensorflow-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/keras-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/keras-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/streamlit-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/streamlit-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/laravel-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/laravel-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/php-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/php-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/mysql-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/mysql-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/html5-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/html5-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/css3-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/css3-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/javascript-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/javascript-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/git-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/git-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/python-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/python-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/tensorflow-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/tensorflow-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/scikitlearn-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/scikitlearn-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/pandas-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/pandas-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/numpy-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/numpy-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/opencv-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/opencv-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/redis-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/redis-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/cassandra-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/cassandra-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/git-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/git-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/linux-plain.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/linux-plain.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/javascript-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/javascript-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/brands/eurostyle.png",
+      "current": "http://127.0.0.1:61218/assets/brands/eurostyle.png",
+      "decoded": true
+    },
+    {
+      "source": "assets/ensam-rabat.png",
+      "current": "http://127.0.0.1:61218/assets/ensam-rabat.png",
+      "decoded": true
+    },
+    {
+      "source": "assets/brands/um5.png",
+      "current": "http://127.0.0.1:61218/assets/brands/um5.png",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/python-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/python-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/tensorflow-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/tensorflow-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/pandas-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/pandas-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/opencv-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/opencv-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/scikitlearn-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/scikitlearn-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/numpy-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/numpy-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/cassandra-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/cassandra-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/redis-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/redis-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/git-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/git-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/linux-plain.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/linux-plain.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/javascript-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/javascript-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/html5-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/html5-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/css3-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/css3-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/datacamp-course.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/datacamp-course.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/python-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/python-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/scikitlearn-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/scikitlearn-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/pandas-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/pandas-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/numpy-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/numpy-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/matplotlib-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/matplotlib-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "mockups/showcase-2026-12-08/datacamp-certificate.png",
+      "current": "http://127.0.0.1:61218/mockups/showcase-2026-12-08/datacamp-certificate-preview.webp",
+      "decoded": true
+    },
+    {
+      "source": "assets/ensam-rabat.png",
+      "current": "http://127.0.0.1:61218/assets/ensam-rabat.png",
+      "decoded": true
+    },
+    {
+      "source": "assets/brands/um5.png",
+      "current": "http://127.0.0.1:61218/assets/brands/um5.png",
+      "decoded": true
+    },
+    {
+      "source": "assets/brands/eurostyle.png",
+      "current": "http://127.0.0.1:61218/assets/brands/eurostyle.png",
+      "decoded": true
+    },
+    {
+      "source": "assets/gripper-blueprint.svg",
+      "current": "http://127.0.0.1:61218/assets/gripper-blueprint.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/python-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/python-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/opencv-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/opencv-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/scikitlearn-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/scikitlearn-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/tech/streamlit-original.svg",
+      "current": "http://127.0.0.1:61218/assets/tech/streamlit-original.svg",
+      "decoded": true
+    },
+    {
+      "source": "assets/saad-monogram-editorial.svg",
+      "current": "http://127.0.0.1:61218/assets/saad-monogram-editorial.svg",
+      "decoded": true
+    }
+  ],
+  "structure": {
+    "h1": 1,
+    "uniqueIds": true,
+    "badAnchors": [],
+    "cases": 6,
+    "projects": 9,
+    "unlabeledFields": []
+  },
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900,
+      "overflow": false,
+      "navOverflow": false,
+      "heroHeight": 914,
+      "totalIntroductionHeight": 986
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "overflow": false,
+      "navOverflow": false,
+      "heroHeight": 837,
+      "totalIntroductionHeight": 909
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "navOverflow": false,
+      "heroHeight": 992,
+      "totalIntroductionHeight": 1064
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "navOverflow": false,
+      "heroHeight": 952,
+      "totalIntroductionHeight": 1024
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "navOverflow": false,
+      "heroHeight": 1473,
+      "totalIntroductionHeight": 1545
+    },
+    {
+      "width": 320,
+      "height": 700,
+      "overflow": false,
+      "navOverflow": false,
+      "heroHeight": 1444,
+      "totalIntroductionHeight": 1516
+    }
+  ],
+  "filters": [
+    {
+      "category": "all",
+      "visible": [
+        "project-bi",
+        "project-sockethub",
+        "project-glcm",
+        "project-gripper",
+        "project-segmentation",
+        "project-fraud",
+        "project-machineguard",
+        "project-saadrent",
+        "project-portfolio"
+      ]
+    },
+    {
+      "category": "ai",
+      "visible": [
+        "project-glcm",
+        "project-gripper",
+        "project-segmentation",
+        "project-fraud",
+        "project-machineguard"
+      ]
+    },
+    {
+      "category": "data",
+      "visible": [
+        "project-bi"
+      ]
+    },
+    {
+      "category": "web",
+      "visible": [
+        "project-saadrent",
+        "project-portfolio"
+      ]
+    },
+    {
+      "category": "network",
+      "visible": [
+        "project-sockethub"
+      ]
+    }
+  ],
+  "dossiers": [
+    {
+      "title": "Gripper Vision AI",
+      "open": true
+    },
+    {
+      "title": "Smart Industrial Maintenance BI",
+      "open": true
+    },
+    {
+      "title": "SaadRent — API backend",
+      "open": true
+    },
+    {
+      "title": "Smart Fraud Detection",
+      "open": true
+    },
+    {
+      "title": "MachineGuard AI",
+      "open": true
+    },
+    {
+      "title": "GLCM Texture Classification",
+      "open": true
+    }
+  ],
+  "heroNavigation": {
+    "layouts": [
+      {
+        "width": 1920,
+        "overflow": false,
+        "below": false,
+        "right": true
+      },
+      {
+        "width": 1440,
+        "overflow": false,
+        "below": false,
+        "right": true
+      },
+      {
+        "width": 1280,
+        "overflow": false,
+        "below": false,
+        "right": true
+      },
+      {
+        "width": 1024,
+        "overflow": false,
+        "below": true,
+        "right": false
+      },
+      {
+        "width": 768,
+        "overflow": false,
+        "below": true,
+        "right": false
+      },
+      {
+        "width": 390,
+        "overflow": false,
+        "below": true,
+        "right": false
+      },
+      {
+        "width": 320,
+        "overflow": false,
+        "below": true,
+        "right": false
+      }
+    ],
+    "keyboardDestinations": 3,
+    "focusReturn": true,
+    "reducedAnimation": "none"
+  },
+  "legacyCvFailure": "1440: desktop and tablet hero fits the first screen",
+  "axe": {
+    "violations": [],
+    "passes": 28,
+    "incomplete": 2
+  },
+  "timings": {
+    "scope": "local unthrottled observation",
+    "domContentLoadedMs": 285,
+    "loadMs": 352
+  }
+}
