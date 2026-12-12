@@ -71,13 +71,20 @@ class PreservationTests(unittest.TestCase):
         actual = Counter(re.search(r'data-category="([^"]+)"', p).group(1) for p in self.projects)
         self.assertEqual(actual, {'ai': 5, 'data': 1, 'web': 2, 'network': 1})
 
-    def test_machineguard_replaces_retired_projects_with_only_its_real_resource(self):
+    def test_machineguard_replaces_retired_projects_with_published_resources(self):
         for retired_id in ['tree', 'eda', 'iot']:
             self.assertNotIn(f'id="project-{retired_id}"', self.html)
         project = next(project for project in self.projects if 'id="project-machineguard"' in project)
         self.assertIn('En cours', text(project))
         self.assertIn('AI4I 2020', text(project))
-        self.assertEqual(re.findall(r'href="([^"]+)"', project), ['https://github.com/saadshr/machineguard-ai'])
+        expected = [
+            'https://github.com/saadshr/machineguard-ai',
+            'https://github.com/saadshr/machineguard-ai/blob/main/reports/latex/output/MachineGuard_AI_Rapport_Final.pdf',
+            'https://github.com/saadshr/machineguard-ai/blob/main/presentation/MachineGuard_AI_Presentation_finale_Saad_Sahraoui_Hassan_Hamid.pdf',
+        ]
+        self.assertEqual(re.findall(r'href="([^"]+)"', project), expected)
+        dossier = re.search(r'<details class="case-dossier" id="case-machineguard">(.*?)</details>', self.html, re.S).group(1)
+        self.assertEqual(re.findall(r'href="([^"]+)"', dossier)[-3:], expected)
 
     def test_showcase_capture_provenance_and_certificate_resource(self):
         source_dir = ROOT / 'screenshots/showcase-2026-12-08'
