@@ -75,7 +75,7 @@ class PreservationTests(unittest.TestCase):
         for retired_id in ['tree', 'eda', 'iot']:
             self.assertNotIn(f'id="project-{retired_id}"', self.html)
         project = next(project for project in self.projects if 'id="project-machineguard"' in project)
-        self.assertIn('En cours', text(project))
+        self.assertNotIn('en cours', text(project).lower())
         self.assertIn('AI4I 2020', text(project))
         expected = [
             'https://github.com/saadshr/machineguard-ai',
@@ -84,6 +84,8 @@ class PreservationTests(unittest.TestCase):
         ]
         self.assertEqual(re.findall(r'href="([^"]+)"', project), expected)
         dossier = re.search(r'<details class="case-dossier" id="case-machineguard">(.*?)</details>', self.html, re.S).group(1)
+        self.assertIn('Projet académique terminé', text(dossier))
+        self.assertNotIn('en cours', text(dossier).lower())
         self.assertEqual(re.findall(r'href="([^"]+)"', dossier)[-3:], expected)
 
     def test_showcase_capture_provenance_and_certificate_resource(self):
