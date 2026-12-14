@@ -16,7 +16,7 @@
   <meta property="og:image:alt" content="Portrait de Saad Sahraoui">
   <link rel="icon" href="assets/saad-monogram.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/SpaceGrotesk-Variable.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="style.css?v=local-logos-20261211">
+  <link rel="stylesheet" href="style.css?v=bilingual-20261214">
   <link rel="stylesheet" href="parcours.css?v=local-logos-20261211">
 </head>
 <body>
@@ -52,9 +52,22 @@
 
 <main>
 <section id="hero" tabindex="-1">
-
+  <svg class="hero-signal" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+    <g class="signal-grid"><path d="M0 180h1200M0 450h1200M0 720h1200M240 0v900M600 0v900M960 0v900"/></g>
+    <g class="signal-routes"><path d="M80 720h190l150-270h245l170-270h285"/><path d="M160 180h230l170 270h160l200 270h200"/><path d="M70 450h170l180-180h310l210 180h200"/></g>
+    <g class="signal-flow"><path d="M80 720h190l150-270h245l170-270h285" pathLength="100"/><path d="M160 180h230l170 270h160l200 270h200" pathLength="100"/><path d="M70 450h170l180-180h310l210 180h200" pathLength="100"/></g>
+    <g class="signal-nodes"><circle cx="270" cy="720" r="5"/><circle cx="420" cy="450" r="5"/><circle cx="665" cy="450" r="5"/><circle cx="835" cy="180" r="5"/><circle cx="390" cy="180" r="5"/><circle cx="920" cy="720" r="5"/><circle cx="730" cy="270" r="5"/></g>
+  </svg>
   <div class="section-inner hero-inner">
     <div class="hero-content">
+      <div class="hero-tools" hidden>
+        <div class="language-switch" role="group" aria-label="Langue du site" hidden>
+          <button type="button" data-language="fr" lang="fr" aria-pressed="true" title="Afficher le site en français">FR</button>
+          <button type="button" data-language="en" lang="en" aria-pressed="false" title="Afficher le site en anglais">EN</button>
+        </div>
+        <button class="hero-motion-toggle" type="button" aria-pressed="false" aria-label="Mettre le fond animé en pause" title="Mettre le fond animé en pause" hidden><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path class="motion-pause" d="M5 3v10M11 3v10"/><path class="motion-play" d="m5 3 7 5-7 5Z"/></svg><span>Fond animé</span></button>
+      </div>
+      <p id="language-status" class="visually-hidden" role="status" aria-live="polite"></p>
       <p class="visually-hidden">AI &amp; Data Engineering Portfolio</p>
 
       <h1 class="hero-title"><span>Saad</span> <span>Sahraoui<span class="accent">.</span></span></h1>
@@ -658,7 +671,7 @@
 <div class="section-inner expertise-layout"><section id="skills">
   <div class="section-inner">
     <div class="section-label">Compétences &amp; parcours</div>
-    <div class="skills-heading"><h2 class="section-title">Compétences<br>techniques</h2><p>Outils et technologies que j’utilise dans mes projets en intelligence artificielle, data et développement.</p></div>
+    <div class="skills-heading"><h2 class="section-title"><span data-i18n-en="Technical">Compétences</span><br>techniques</h2><p>Outils et technologies que j’utilise dans mes projets en intelligence artificielle, data et développement.</p></div>
     <div class="skills-grid">
       <div class="skill-card skill-card--ai"><h3>IA &amp; Machine Learning</h3>
         <div class="skill-logos"><figure><img src="assets/tech/python-original.svg" alt="" width="96" height="96" loading="lazy"><figcaption>Python</figcaption></figure><figure><img src="assets/tech/tensorflow-original.svg" alt="" width="96" height="96" loading="lazy"><figcaption>TensorFlow</figcaption></figure><figure><img src="assets/tech/scikitlearn-original.svg" alt="" width="96" height="96" loading="lazy"><figcaption>scikit-learn</figcaption></figure></div>
@@ -937,6 +950,8 @@
   <div class="case-viewer-body"></div>
 </dialog>
 
-<script src="script.js?v=hero-domain-rail-20261210" defer></script>
+<script src="assets/i18n/en.js?v=20261214" defer></script>
+<script src="i18n.js?v=20261214" defer></script>
+<script src="script.js?v=bilingual-20261214" defer></script>
 </body>
 </html>

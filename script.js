@@ -1,4 +1,6 @@
 // The navigation stays fully visible when JavaScript is unavailable.
+const translate = value => window.PortfolioI18n?.text(value) ?? value;
+
 function setupMobileNavigation() {
   const toggle = document.querySelector('.nav-toggle');
   const links = document.querySelector('#nav-links');
@@ -8,7 +10,7 @@ function setupMobileNavigation() {
   function render() {
     toggle.hidden = !mobile.matches;
     toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+    toggle.setAttribute('aria-label', translate(open ? 'Fermer le menu' : 'Ouvrir le menu'));
     links.hidden = mobile.matches && !open;
   }
 
@@ -34,6 +36,7 @@ function setupMobileNavigation() {
     open = false;
     render();
   });
+  document.addEventListener('portfolio:languagechange', render);
   render();
 }
 
@@ -53,7 +56,8 @@ function showProjects(category) {
   for (const button of filters) {
     button.setAttribute('aria-pressed', String(button.dataset.filter === category));
   }
-  projectCount.textContent = `${count} projet${count === 1 ? '' : 's'}`;
+  projectCount.textContent = window.PortfolioI18n?.language === 'en' ?
+    `${count} project${count === 1 ? '' : 's'}` : `${count} projet${count === 1 ? '' : 's'}`;
 }
 
 for (const button of filters) {
@@ -131,7 +135,7 @@ function setupProjectMotion() {
     document.documentElement.dataset.projectMotion = state;
     toggle.hidden = reducedMotion.matches;
     toggle.setAttribute('aria-pressed', String(enabled));
-    toggle.textContent = enabled ? 'Animations : actives' : 'Animations : en pause';
+    toggle.textContent = translate(enabled ? 'Animations : actives' : 'Animations : en pause');
   }
 
   // Avoid animating illustrations outside the viewport or hidden by a filter.
@@ -152,6 +156,7 @@ function setupProjectMotion() {
   });
   reducedMotion.addEventListener('change', syncMotion);
   document.addEventListener('visibilitychange', syncMotion);
+  document.addEventListener('portfolio:languagechange', syncMotion);
   syncMotion();
 }
 
@@ -175,7 +180,7 @@ function setupCaseViewer() {
     dossier.before(marker);
     locations.set(dossier, {
       marker,
-      title: dossier.closest('.case-study, .proj-card').querySelector('h3').textContent
+      heading: dossier.closest('.case-study, .proj-card').querySelector('h3')
     });
   }
 
@@ -198,7 +203,7 @@ function setupCaseViewer() {
       document.querySelector(`.case-overview a[href="#${dossier.id}"]`);
     openerScroll = opener?.closest('.hero-domains') ? { left: window.scrollX, top: window.scrollY } : null;
     active = dossier;
-    title.textContent = locations.get(dossier).title;
+    title.textContent = locations.get(dossier).heading.textContent;
     body.append(dossier);
     dossier.open = true;
     document.querySelector('#projects').scrollIntoView({ block: 'start' });
@@ -217,6 +222,9 @@ function setupCaseViewer() {
 
   closeButton.addEventListener('click', () => dialog.close());
   dialog.addEventListener('close', restore);
+  document.addEventListener('portfolio:languagechange', () => {
+    if (active) title.textContent = locations.get(active).heading.textContent;
+  });
   const glcm = document.querySelector('#project-glcm > .archive-details');
   glcm?.querySelector('summary').addEventListener('click', event => {
     event.preventDefault();
@@ -300,3 +308,35 @@ function setupEditorialReveals() {
   });
 }
 setupEditorialReveals();
+
+document.addEventListener('portfolio:languagechange', () => {
+  showProjects(filters.find(button => button.getAttribute('aria-pressed') === 'true')?.dataset.filter ?? 'all');
+  scheduleReadingUpdate();
+});
+
+// Lightweight, decorative data paths; pause off-screen, in background tabs or on request.
+function setupHeroSignal() {
+  const hero = document.querySelector('#hero');
+  const toggle = hero.querySelector('.hero-motion-toggle');
+  hero.querySelector('.hero-tools').hidden = false;
+  const preference = matchMedia('(prefers-reduced-motion: reduce)');
+  let paused = false;
+  let visible = true;
+  function render() {
+    hero.dataset.signalMotion = paused || preference.matches || !visible || document.hidden ? 'paused' : 'running';
+    toggle.hidden = preference.matches;
+    toggle.setAttribute('aria-pressed', String(paused));
+    const label = translate(paused ? 'Reprendre le fond animé' : 'Mettre le fond animé en pause');
+    toggle.setAttribute('aria-label', label);
+    toggle.title = label;
+  }
+  toggle.addEventListener('click', () => { paused = !paused; render(); });
+  preference.addEventListener('change', render);
+  document.addEventListener('visibilitychange', render);
+  document.addEventListener('portfolio:languagechange', render);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; render(); }).observe(hero);
+  }
+  render();
+}
+setupHeroSignal();
