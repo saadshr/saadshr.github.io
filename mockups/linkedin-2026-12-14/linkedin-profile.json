@@ -1,0 +1,16 @@
+{
+  "source": "linkedin-profile-header.png",
+  "source_sha256": "36d8103505ca4cdc24d4226c8490661315128cfcbd672120efbf7fd9ec79847e",
+  "output": "linkedin-profile.png",
+  "output_size": [
+    960,
+    640
+  ],
+  "source_size": [
+    791,
+    487
+  ],
+  "scale": 1,
+  "style": "dark",
+  "interior_pixels_preserved": true
+}

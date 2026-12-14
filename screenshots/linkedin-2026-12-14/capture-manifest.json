@@ -1,0 +1,27 @@
+{
+  "url": "https://www.linkedin.com/in/saad-sahraoui/",
+  "capture_date": "2026-12-14",
+  "browser": "Connected Chrome session",
+  "viewport_css": [
+    3840,
+    2160
+  ],
+  "device_pixel_ratio": 1,
+  "capture_pixels": [
+    3840,
+    2160
+  ],
+  "capture_sha256": "3edbb0b57805e58ca4f58b9a17102692769d290229177c8ebffbdab55f4d6d94",
+  "crop_pixels": [
+    1349,
+    76,
+    2140,
+    563
+  ],
+  "source_pixels": [
+    791,
+    487
+  ],
+  "source_sha256": "36d8103505ca4cdc24d4226c8490661315128cfcbd672120efbf7fd9ec79847e",
+  "scope": "Public profile header only; full screenshot discarded to exclude private analytics. No content redrawn or upscaled."
+}

@@ -472,6 +472,19 @@ html[data-case-viewer="ready"] .case-list .case-dossier { display: none; }
 .contact-links { display: grid; gap: 1.25rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--sage); }
 .contact-links a { display: flex; align-items: center; gap: 1rem; min-height: 2.75rem; font-size: clamp(.9rem,1.6vw,1.6rem); color: #aebdff; overflow-wrap: anywhere; }
 .contact-links a:hover { color: var(--citron); }
+.contact-links .linkedin-preview { display: block; width: min(100%,24rem); min-height: 0; overflow: hidden; border: 1px solid #68867b; border-radius: .85rem; color: var(--ivory); background: #192b35; text-decoration: none; }
+.linkedin-preview figure { margin: 0; }
+.linkedin-preview picture,.linkedin-preview img { display: block; width: 100%; }
+.linkedin-preview figcaption { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .7rem .85rem; border-top: 1px solid #68867b; }
+.linkedin-preview figcaption > span:first-child { display: grid; gap: .3rem; min-width: 0; }
+.linkedin-preview strong { font-size: .875rem; font-weight: 600; }
+.linkedin-preview figcaption span span { font-size: .65rem; color: var(--sage); overflow-wrap: anywhere; }
+.contact-links .linkedin-preview-arrow { box-sizing: border-box; width: 1.2rem; height: 1.2rem; padding: 0; border: 0; color: var(--citron); fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.contact-links .linkedin-preview:hover { color: var(--citron); border-color: var(--citron); }
+@media (prefers-reduced-motion: no-preference) {
+  .linkedin-preview { transition: border-color .2s ease, box-shadow .2s ease; }
+  .linkedin-preview:hover { box-shadow: 0 8px 28px #0003; }
+}
 .contact-links svg { box-sizing: content-box; width: 1.5rem; height: 1.5rem; padding: .6rem; border: 1px solid var(--sage); border-radius: .5rem; color: var(--ivory); }
 .contact-direct > .button { color: var(--ivory); border: 1.5px solid var(--ivory); border-radius: .5rem; margin-top: 1.75rem; font-size: 1.4rem; }
 .contact-direct > .button:hover { background: var(--citron); color: var(--ink); }
