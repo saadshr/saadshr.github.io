@@ -43,6 +43,8 @@ Le test navigateur nécessite Chrome, Playwright et axe-core déjà disponibles 
 
 ## Bloc de disponibilité sous le formulaire
 
-Le bloc `.availability-note` présente la disponibilité pour un stage IA/Data Science, les domaines Machine Learning / Computer Vision / Data Science, et une petite signature SS. Il suit la fermeture du formulaire : les champs, l’action FormSubmit et la validation existante restent inchangés. Les accents sont verts dans la présentation originale, bleus dans le thème clair ; les libellés et le nom accessible du groupe de domaines sont traduits.
+Le bloc `.availability-note` présente la disponibilité pour un stage PFA de deux mois en IA/Data Science, les domaines Machine Learning / Computer Vision / Data Science, et une petite signature SS. Il suit la fermeture du formulaire : les champs, l’action FormSubmit et la validation existante restent inchangés. Les accents sont verts dans la présentation originale, bleus dans le thème clair ; les libellés et le nom accessible du groupe de domaines sont traduits.
 
-Validation ciblée : 31 contrôles navigateur réussis (FR/EN, sombre/clair, 1440/768/390/320 px), quatre scans axe-core de la section formulaire sans violation détectée, saisie conservée et aucun envoi. Les 24 tests Python de préservation et de traduction passent. Les captures desktop/mobile ont été inspectées puis supprimées.
+Validation ciblée : 35 contrôles navigateur réussis (FR/EN, sombre/clair, 1440/768/390/320 px), quatre scans axe-core de la section formulaire sans violation détectée, saisie conservée et aucun envoi. Les 24 tests Python de préservation et de traduction passent. Les captures desktop/mobile ont été inspectées puis supprimées.
+
+Les textes du bloc ont été agrandis : titre fluide de 16 à 18 px, description et nom de 16 px, rôle de 14 px et domaines de 12 px. Le monogramme mesure 44 px ; les espacements verticaux sont ajustés pour mieux utiliser le bas du panneau. La durée de deux mois et la mention PFA figurent dans les deux langues.

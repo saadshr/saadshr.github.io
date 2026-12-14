@@ -313,7 +313,7 @@ Le contrat de référence dans `tests/content-contract.json` provient du commit 
 
 L’[aperçu LinkedIn dans la section Contact](docs/LINKEDIN_SHOWCASE.md) utilise un recadrage public issu d’une capture 4K, sans agrandissement de l’interface, avec un cadre et un lien direct vers le profil.
 
-Un bloc de disponibilité avec les domaines IA et la signature Saad Sahraoui est placé après le formulaire, hors de celui-ci. Ses couleurs suivent le thème actif et ses textes sont disponibles en FR/EN. `tests/availability-checks.js` contrôle les quatre combinaisons, la disposition mobile et le maintien des saisies, sans soumettre le formulaire.
+Un bloc de disponibilité pour un stage PFA de deux mois, avec les domaines IA et la signature Saad Sahraoui est placé après le formulaire, hors de celui-ci. Ses couleurs suivent le thème actif et ses textes sont disponibles en FR/EN. `tests/availability-checks.js` contrôle les quatre combinaisons, la disposition mobile et le maintien des saisies, sans soumettre le formulaire.
 
 Le [thème clair bleu optionnel](docs/THEME_SWITCH.md) reprend la palette du profil GitHub. Le thème original reste affiché à chaque ouverture ; le clair s’active uniquement au clic.
 

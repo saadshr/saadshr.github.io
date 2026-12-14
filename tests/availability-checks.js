@@ -9,8 +9,9 @@ async (page) => {
     for (const language of ['fr', 'en']) {
       await page.locator(`[data-language="${language}"]`).click();
       const title = await note.locator('h3').innerText();
-      check(title === (language === 'fr' ? 'Disponible pour un stage en IA / Data Science' : 'Available for an AI / Data Science internship'), `${theme}/${language} translated availability`);
+      check(title === (language === 'fr' ? 'Disponible pour un stage PFA de 2 mois en IA / Data Science' : 'Available for a 2-month PFA internship in AI / Data Science'), `${theme}/${language} translated availability`);
       check((await note.locator('.availability-signature').innerText()).includes(language === 'fr' ? 'Étudiant ingénieur — ENSAM Rabat' : 'Engineering student — ENSAM Rabat'), 'Translated signature');
+      check(await note.evaluate(el => parseFloat(getComputedStyle(el.querySelector('h3')).fontSize) >= 16 && parseFloat(getComputedStyle(el.querySelector(':scope > p')).fontSize) >= 16 && parseFloat(getComputedStyle(el.querySelector('.availability-signature strong')).fontSize) >= 16 && parseFloat(getComputedStyle(el.querySelector('.availability-signature > span > span')).fontSize) >= 14), 'Readable availability and signature type sizes');
       for (const width of [1440, 768, 390, 320]) {
         await page.setViewportSize({width, height:900}); await note.scrollIntoViewIfNeeded();
         const box = await note.boundingBox();

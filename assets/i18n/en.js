@@ -3,7 +3,7 @@ window.PORTFOLIO_EN = Object.freeze({
   "Saad Sahraoui | Étudiant ingénieur en IA et Data Science": "Saad Sahraoui | AI & Data Science Engineering Student",
   "Aller au contenu": "Skip to content",
   "Mon CV": "My CV",
-  "Disponible pour un stage en IA / Data Science": "Available for an AI / Data Science internship",
+  "Disponible pour un stage PFA de 2 mois en IA / Data Science": "Available for a 2-month PFA internship in AI / Data Science",
   "Intéressé par la vision par ordinateur, l’IA industrielle et l’analyse de données.": "Interested in computer vision, industrial AI and data analytics.",
   "Domaines d’intérêt": "Areas of interest",
   "Étudiant ingénieur — ENSAM Rabat": "Engineering student — ENSAM Rabat",
