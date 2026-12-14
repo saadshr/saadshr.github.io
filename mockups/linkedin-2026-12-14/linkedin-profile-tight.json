@@ -1,0 +1,24 @@
+{
+  "source": "linkedin-profile-header.png",
+  "source_sha256": "36d8103505ca4cdc24d4226c8490661315128cfcbd672120efbf7fd9ec79847e",
+  "source_size": [
+    791,
+    487
+  ],
+  "frame_source": "linkedin-profile.png",
+  "frame_source_sha256": "2de3307a4eb49b82f216d00028c9a935f5a0bdc00a9eec9d2dad29df99d87390",
+  "crop_rect": [
+    60,
+    44,
+    900,
+    596
+  ],
+  "output": "linkedin-profile-tight.png",
+  "output_size": [
+    840,
+    552
+  ],
+  "scale": 1,
+  "style": "dark",
+  "interior_pixels_preserved": true
+}

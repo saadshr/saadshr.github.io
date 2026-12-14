@@ -38,3 +38,9 @@ Le helper refuse d’écraser une sortie existante : utiliser un nouveau dossier
 - Aucun formulaire envoyé. Captures de QA et aperçu de contrôle temporaires supprimés ; seules les ressources publiques nécessaires sont versionnées.
 
 Le formulaire, les images des projets, les CV et les autres destinations sont conservés. Les nouveaux fichiers sont servis localement, avec chargement différé et dimensions réservées pour éviter un saut de mise en page.
+
+## Cadre resserré
+
+La version active utilise désormais `linkedin-profile-tight.png` et sa variante WebP. Le cadre original 960 × 640 est recadré à **840 × 552**, sans rééchantillonnage. La capture native de 791 px occupe ainsi **94,2 %** de la largeur, contre 82,4 % auparavant : elle paraît environ 14 % plus grande à largeur de carte identique. La taille maximale de la carte reste 384 px.
+
+`linkedin-profile-tight.json` conserve le rectangle de recadrage, les empreintes et la vérification des pixels intérieurs. Le cadre original est conservé pour la traçabilité ; aucune partie du profil n’est retirée par ce resserrement.

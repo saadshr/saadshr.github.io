@@ -22,6 +22,13 @@ class LinkedInShowcaseTests(unittest.TestCase):
         self.assertEqual(frame['source_sha256'], capture['source_sha256'])
         self.assertEqual(frame['scale'], 1)
         self.assertTrue(frame['interior_pixels_preserved'])
+        tight = json.loads((ROOT / 'mockups/linkedin-2026-12-14/linkedin-profile-tight.json').read_text())
+        self.assertEqual(tight['source_sha256'], capture['source_sha256'])
+        self.assertEqual(tight['scale'], 1)
+        self.assertTrue(tight['interior_pixels_preserved'])
+        self.assertGreater(tight['source_size'][0] / tight['output_size'][0], .94)
+        with Image.open(ROOT / 'mockups/linkedin-2026-12-14/linkedin-profile-tight.png') as image:
+            self.assertEqual(list(image.size), tight['output_size'])
 
     def test_preview_is_a_direct_profile_link_in_contact(self):
         html = (ROOT / 'index.html').read_text(encoding='utf-8')
