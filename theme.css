@@ -1,0 +1,80 @@
+/* Optional light palette, derived from github_readme/scripts/profile_design.py.
+   No root theme attribute means the original portfolio appearance, unchanged. */
+.theme-toggle { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; padding: .55rem .75rem; border: 1px solid #78958a; border-radius: 2rem; color: var(--ivory); background: #14272b; font-size: .75rem; }
+.theme-toggle:hover { border-color: var(--citron); color: var(--citron); }
+.theme-toggle svg { width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.theme-moon,.theme-toggle[aria-pressed="true"] .theme-sun { display: none; }
+.theme-toggle[aria-pressed="true"] .theme-moon { display: block; }
+
+html[data-theme="light"] {
+  color-scheme: light;
+  --page: #fff; --surface: #f4f8ff; --raised: #eaf2ff; --ivory: #fff;
+  --ink: #172554; --midnight: #f4f8ff; --midnight-raised: #eaf2ff;
+  --muted: #475569; --accent: #2563eb; --accent-strong: #1d4ed8;
+  --citron: #2563eb; --sage: #475569; --accent-soft: #dbeafe;
+  --line: #c8d9f2; --control-border: #7994bb; --teal: #1c6f87;
+  --diagram-fill: #dfedff; --diagram-active: #bdd4f7;
+}
+html[data-theme="light"] :is(#nav,#hero,#contact,footer,.case-sidebar,#parcours.career-section) { color: var(--ink); background: var(--surface); }
+html[data-theme="light"] #nav { border-bottom: 1px solid var(--line); }
+html[data-theme="light"] :is(.nav-logo,.nav-cta,.hero-footer,.hero-footer-actions > span,.contact-layout,.contact-links,footer) { border-color: var(--line); }
+html[data-theme="light"] :is(.monogram,.footer-monogram) { filter: brightness(0); }
+html[data-theme="light"] :is(.nav-cta,.nav-toggle,footer a,#hero .secondary,.contact-direct > .button) { color: var(--ink); border-color: var(--control-border); }
+html[data-theme="light"] :is(.primary,.nav-cta:hover,.case-sidebar nav a[aria-current],.case-viewer-close:hover) { background: var(--accent); border-color: var(--accent); color: #fff; }
+html[data-theme="light"] .primary:hover { color: #fff; background: #1d4ed8; }
+html[data-theme="light"] #hero .secondary:hover { background: #dbeafe; }
+html[data-theme="light"] .hero-actions .primary::after { background-image: url("assets/arrow-right-light.svg"); }
+html[data-theme="light"] #hero .hero-actions .secondary::after { background-image: url("assets/arrow-right.svg"); }
+html[data-theme="light"] :is(#nav,#hero,.case-sidebar,.contact-direct) :focus-visible { outline-color: var(--accent); }
+html[data-theme="light"] :is(.language-switch,.theme-toggle) { color: var(--ink); background: #fff; border-color: #adc6eb; box-shadow: none; }
+html[data-theme="light"] .language-switch button { color: var(--muted); }
+html[data-theme="light"] .language-switch button[aria-pressed="true"] { color: #fff; background: var(--accent); }
+html[data-theme="light"] .language-switch button:hover:not([aria-pressed="true"]) { color: var(--ink); background: #eaf2ff; }
+html[data-theme="light"] .hero-motion-toggle { color: var(--muted); }
+html[data-theme="light"] .hero-motion-toggle:hover { color: var(--accent); border-color: #adc6eb; }
+html[data-theme="light"] .hero-photo-wrap { background: linear-gradient(145deg,#fff,#e6f0ff); border-color: #adc6eb; box-shadow: 0 16px 48px #2563eb14, inset 0 1px 0 #fff; }
+html[data-theme="light"] .portrait-guide { stroke: #9bb6e1; }
+html[data-theme="light"] :is(.portrait-trace,.portrait-corners) { stroke: var(--accent); }
+html[data-theme="light"] .portrait-ticks { stroke: #7894be; }
+html[data-theme="light"] .hero-domain-copy > span { color: var(--muted); }
+html[data-theme="light"] :is(.hero-intro,.hero-domain,.career-jump-nav a,.contact-cta,.contact-address,#contact .section-label) { color: var(--ink); }
+html[data-theme="light"] .hero-domains ol::before { background: #a6c1eb; }
+html[data-theme="light"] .hero-signal { opacity: .3; }
+html[data-theme="light"] .case-study { background: #f4f8ff; border-color: #c0d4f1; color: var(--ink); }
+html[data-theme="light"] .case-study:nth-child(even) { background: #eaf2ff; }
+html[data-theme="light"] .case-preview figcaption { color: var(--muted); }
+/* Technical drawings retain their dark canvas so their original white strokes stay visible. */
+html[data-theme="light"] :is(.case-study--gripper .preview-open,.career-gripper-figure,.case-evidence .experience-illustration) { background: #162a2f; color: #fff; --sage: #c2d4ff; }
+html[data-theme="light"] .case-evidence .experience-illustration figcaption { color: #c2d4ff; }
+html[data-theme="light"] .case-study--gripper .case-preview figcaption { color: var(--muted); }
+html[data-theme="light"] :is(.skill-card h3,.archive-domain) { background: #dbeafe; color: var(--ink); }
+html[data-theme="light"] .skill-logos img { background: #edf4ff; }
+html[data-theme="light"] :is(.experience-role,.academic-details > summary,.feedback-field label > span) { background: #dbeafe; color: var(--ink); }
+html[data-theme="light"] .timeline-year { color: #58719a; }
+html[data-theme="light"] .projects-grid > .proj-card:has(details[open]) { background: #eaf2ff; }
+html[data-theme="light"] .project-filters button[aria-pressed="true"] { color: #fff; }
+html[data-theme="light"] :is(.project-filters button:hover,.project-motion-toggle:hover) { background: #dbeafe; }
+html[data-theme="light"] .project-filters button[aria-pressed="true"]:hover { background: #1d4ed8; }
+html[data-theme="light"] :is(.career-intro-aside > p:last-child,.career-subject,.industrial-copy p,.process-step p) { color: var(--muted); }
+html[data-theme="light"] :is(.career-intro-aside,.career-jump-nav,.industrial-context,.career-process,.process-step,.gripper-types li,.career-deliverable) { border-color: #adc6eb; }
+html[data-theme="light"] .career-case { --muted: #475569; }
+html[data-theme="light"] .career-deliverable { background: #dbeafe; --muted: #475569; }
+html[data-theme="light"] .career-deliverable .proj-btn { background: var(--accent); color: #fff; border-color: var(--accent); }
+html[data-theme="light"] #contact { --muted: #475569; }
+html[data-theme="light"] :is(.contact-links a,.contact-links svg,.contact-links .profile-link .ui-icon,.contact-phone-actions .button,.contact-whatsapp) { color: var(--accent); }
+html[data-theme="light"] .contact-address::before,
+html[data-theme="light"] .contact-phone-number::before { filter: brightness(.25); }
+html[data-theme="light"] :is(.contact-phone-actions .button:hover,.contact-direct > .button:hover) { background: #dbeafe; color: var(--ink); }
+html[data-theme="light"] .contact-links .linkedin-preview { background: #fff; color: var(--ink); border-color: #adc6eb; }
+html[data-theme="light"] .linkedin-preview figcaption { border-color: #adc6eb; }
+html[data-theme="light"] #commentaires { background: #fff; border: 1px solid #c8d9f2; --muted: #475569; --accent: #2563eb; --line: #c8d9f2; }
+html[data-theme="light"] .feedback-field :is(input,textarea) { border-color: #7994bb; }
+html[data-theme="light"] .feedback-field :is(input,textarea)::placeholder { color: #52617b; }
+html[data-theme="light"] .feedback-form button::before { background: currentColor; mask: url("assets/send.svg") center / contain no-repeat; }
+html[data-theme="light"] .certificate-preview { background: #eaf2ff; }
+html[data-theme="light"] .case-viewer-header { background: #fff; }
+html[data-theme="light"] #case-viewer::backdrop { background: #17255499; }
+html[data-theme="light"] .skip-link { color: #fff; }
+@media (forced-colors: active) {
+  .theme-toggle { border-color: ButtonText; }
+}
