@@ -12,7 +12,7 @@ Les surfaces de navigation, l’accueil, les projets, les compétences, le parco
 
 - `theme.js` : état local de la page et synchronisation du bouton FR/EN et de la couleur de l’interface du navigateur.
 - `theme.css` : règles du bouton et palette claire strictement limitée à `html[data-theme="light"]`.
-- `assets/i18n/en.js` : quatre nouveaux libellés de thème, soit 321 traductions au total.
+- `assets/i18n/en.js` : quatre nouveaux libellés de thème, soit 325 traductions au total.
 - `tests/theme-checks.cjs` : vérifications de la combinaison des thèmes et langues.
 
 Chaque chargement commence en sombre, y compris si le système préfère un thème clair ou si le visiteur a utilisé le clair précédemment. Le clair exige donc un clic à chaque nouvelle ouverture. Aucune préférence de thème n’est stockée ; la mémorisation de la langue reste indépendante. Sans JavaScript, le bouton est masqué et le thème original reste utilisable.
@@ -40,3 +40,9 @@ node tests/theme-checks.cjs <module-playwright-existant> outputs/theme-qa
 ```
 
 Le test navigateur nécessite Chrome, Playwright et axe-core déjà disponibles ; il ne les installe pas et n’envoie aucun formulaire. Aucun réentraînement, backend, changement de thème du profil GitHub ou modification des projets liés n’est effectué. Safari/Firefox et lecteur d’écran ne sont pas revendiqués comme vérifiés.
+
+## Bloc de disponibilité sous le formulaire
+
+Le bloc `.availability-note` présente la disponibilité pour un stage IA/Data Science, les domaines Machine Learning / Computer Vision / Data Science, et une petite signature SS. Il suit la fermeture du formulaire : les champs, l’action FormSubmit et la validation existante restent inchangés. Les accents sont verts dans la présentation originale, bleus dans le thème clair ; les libellés et le nom accessible du groupe de domaines sont traduits.
+
+Validation ciblée : 31 contrôles navigateur réussis (FR/EN, sombre/clair, 1440/768/390/320 px), quatre scans axe-core de la section formulaire sans violation détectée, saisie conservée et aucun envoi. Les 24 tests Python de préservation et de traduction passent. Les captures desktop/mobile ont été inspectées puis supprimées.

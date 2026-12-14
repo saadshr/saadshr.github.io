@@ -12,7 +12,7 @@ Le changement ne remplace aucun conteneur HTML : liens, images, saisies et nœud
 
 ## Organisation
 
-- `assets/i18n/en.js` : 321 entrées anglaises relues, servies localement, sans service de traduction ni requête API.
+- `assets/i18n/en.js` : 325 entrées anglaises relues, servies localement, sans service de traduction ni requête API.
 - `i18n.js` : traduction des nœuds texte et attributs autorisés, conservation des sources françaises dans des `WeakMap`, sélection et mémorisation.
 - `script.js` : libellés dynamiques et événements `portfolio:languagechange`.
 - `tests/i18n-invariants.json` : noms, technologies et libellés communs aux deux langues, revus explicitement.

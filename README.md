@@ -313,9 +313,11 @@ Le contrat de référence dans `tests/content-contract.json` provient du commit 
 
 L’[aperçu LinkedIn dans la section Contact](docs/LINKEDIN_SHOWCASE.md) utilise un recadrage public issu d’une capture 4K, sans agrandissement de l’interface, avec un cadre et un lien direct vers le profil.
 
+Un bloc de disponibilité avec les domaines IA et la signature Saad Sahraoui est placé après le formulaire, hors de celui-ci. Ses couleurs suivent le thème actif et ses textes sont disponibles en FR/EN. `tests/availability-checks.js` contrôle les quatre combinaisons, la disposition mobile et le maintien des saisies, sans soumettre le formulaire.
+
 Le [thème clair bleu optionnel](docs/THEME_SWITCH.md) reprend la palette du profil GitHub. Le thème original reste affiché à chaque ouverture ; le clair s’active uniquement au clic.
 
-Le [portfolio bilingue et son fond animé](docs/BILINGUAL_PORTFOLIO.md) sont documentés avec les 321 traductions locales et les contrôles FR/EN. `tests/i18n-checks.cjs` vérifie la persistance, les formulaires, les dossiers, la réduction des mouvements et les deux langues à sept largeurs.
+Le [portfolio bilingue et son fond animé](docs/BILINGUAL_PORTFOLIO.md) sont documentés avec les 325 traductions locales et les contrôles FR/EN. `tests/i18n-checks.cjs` vérifie la persistance, les formulaires, les dossiers, la réduction des mouvements et les deux langues à sept largeurs.
 
 `tests/browser-checks.js` contient une fonction à exécuter avec un outil Playwright existant, après avoir ouvert le serveur local. Elle reçoit la page active, utilise son origine et ne soumet aucun formulaire. Elle couvre les six tailles 1440×900, 1280×800, 1024×768, 768×1024, 390×844 et 320×700. Son second argument optionnel accepte un tableau de dimensions pour répartir les contrôles en lots lorsque l’outil connecté impose un délai maximal. Aucune installation de Playwright n’est requise pour les tests Python ; les tests navigateur nécessitent un environnement Playwright déjà disponible.
 

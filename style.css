@@ -494,6 +494,17 @@ html[data-case-viewer="ready"] .case-list .case-dossier { display: none; }
 .feedback-intro h2 { font-size: clamp(1.5rem,2vw,2rem); margin-bottom: .65rem; }
 .feedback-intro > p { display: inline; font-size: .75rem; color: var(--muted); line-height: 1.35; }
 .feedback-form { display: flex; flex-direction: column; gap: .6rem; margin-top: .75rem; }
+.availability-note { margin-top: 1.25rem; padding-top: 1.1rem; border-top: 1px solid var(--line); }
+.availability-note h3 { display: flex; align-items: baseline; gap: .5rem; font: 600 .9375rem/1.4 var(--sans); letter-spacing: -.015em; }
+.availability-note-dot { width: .5rem; height: .5rem; flex: none; border-radius: 50%; background: #426b3f; }
+.availability-note > p { margin-top: .45rem; font-size: .8125rem; line-height: 1.5; color: var(--muted); max-width: 65ch; }
+.availability-note-domains { display: flex; flex-wrap: wrap; gap: .35rem .5rem; margin: .7rem 0 0; padding: 0; list-style: none; }
+.availability-note-domains li { padding: .2rem .55rem; border: 1px solid #c6cfb8; border-radius: 2rem; background: #e7ebdc; color: #354833; font-size: .65rem; line-height: 1.4; }
+.availability-signature { display: flex; align-items: center; gap: .65rem; margin-top: .95rem; }
+.signature-monogram { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; flex: none; border-radius: .5rem; background: var(--ink); color: var(--citron); font: 700 .85rem var(--sans); letter-spacing: -.08em; }
+.availability-signature > span:last-child { display: grid; gap: .2rem; }
+.availability-signature strong { font-size: .8125rem; font-weight: 600; }
+.availability-signature > span > span { font-size: .7rem; color: var(--muted); line-height: 1.4; }
 .feedback-fields { display: grid; gap: .65rem; }
 .feedback-field { display: grid; gap: .3rem; min-width: 0; }
 .feedback-field label { font-weight: 600; font-size: 1.1rem; line-height: 1.2; }
