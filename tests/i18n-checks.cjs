@@ -54,6 +54,8 @@ const server = http.createServer((req, res) => {
     check(await page.locator('.skills-heading h2').innerText() === 'Technical\nskills', 'Contextual heading');
     check(await page.locator('meta[property="og:locale"]').getAttribute('content') === 'en_GB', 'English locale metadata');
     check(await page.locator('#feedback-message').getAttribute('placeholder') === 'Share your feedback, an idea or a suggestion…', 'Form placeholder');
+    check(await page.locator('.linkedin-preview').getAttribute('href') === 'https://www.linkedin.com/in/saad-sahraoui/' && await page.locator('.linkedin-preview').getAttribute('target') === '_blank', 'LinkedIn preview opens the real profile in a new tab');
+    check(await page.locator('.linkedin-preview strong').textContent() === 'My LinkedIn profile', 'LinkedIn caption translated');
     const leftovers = await page.evaluate(() => {
       const result = [];
       const walker = document.createTreeWalker(document.documentElement, NodeFilter.SHOW_TEXT);
@@ -109,6 +111,14 @@ const server = http.createServer((req, res) => {
         if ([1440, 390].includes(width)) {
           await page.evaluate(() => scrollTo(0, 0));
           await page.screenshot({ path: path.join(output, `${language}-${width}.png`) });
+        }
+        const linkedIn = page.locator('.linkedin-preview');
+        await linkedIn.scrollIntoViewIfNeeded();
+        await linkedIn.locator('img').evaluate(image => image.decode());
+        const box = await linkedIn.boundingBox();
+        check(box.width <= 385 && box.x >= 0 && box.x + box.width <= width + 1, language + ' medium LinkedIn preview fits ' + width);
+        if ([1440, 390].includes(width)) {
+          await page.screenshot({ path: path.join(output, `contact-${language}-${width}.png`) });
         }
       }
     }

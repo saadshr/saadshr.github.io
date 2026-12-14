@@ -1,0 +1,40 @@
+# Aperçu LinkedIn — 14 décembre 2026
+
+## Intégration
+
+La ligne LinkedIn de la section Contact devient un aperçu cliquable de taille moyenne, près de l’e-mail, du téléphone, de GitHub et de Kaggle. Le lien conserve sa destination `https://www.linkedin.com/in/saad-sahraoui/` et ouvre un nouvel onglet avec `noopener noreferrer`.
+
+Le composant mesure au maximum 384 px de large et se réduit à l’espace disponible sur mobile. Un cadre de navigateur sombre, une bordure sauge et une flèche citron reprennent la palette du site. La légende et le nom accessible sont traduits en anglais ; les pixels de la capture restent identiques dans les deux langues.
+
+## Capture et dimensions réelles
+
+La page publique redirigeait le navigateur isolé vers la connexion. La capture a donc été réalisée dans la session Chrome connectée du propriétaire, sans modifier son profil ni exporter ses cookies.
+
+- Capture du viewport : **3840 × 2160 pixels**, viewport CSS identique et DPR mesuré à environ 1.
+- Recadrage public conservé : **791 × 487 pixels**, bannière, portrait, présentation et commandes du profil.
+- Mockup : **960 × 640 pixels**. Il ne constitue pas une image de profil détaillée en 4K : c’est une composition du recadrage natif issu du viewport 4K.
+- Aucun agrandissement, redessin génératif, changement de texte ou retouche des pixels de l’interface.
+- La capture complète contenant aussi des statistiques privées n’est ni publiée ni conservée. Elle a été supprimée après extraction du seul en-tête. Les réglages temporaires du viewport ont été réinitialisés et l’onglet temporaire fermé.
+
+Le manifeste `screenshots/linkedin-2026-12-14/capture-manifest.json` conserve les dimensions, le rectangle de recadrage et les empreintes SHA-256. Le PNG public reste dans le même dossier ; le PNG encadré, sa version WebP de 61 Ko environ et les paramètres de finition sont dans `mockups/linkedin-2026-12-14/`.
+
+## Finition reproductible
+
+Le helper local `scripts/showcase/frame.py` vérifie l’empreinte source et la conservation des pixels intérieurs. Le facteur d’échelle utilisé est exactement 1.
+
+```powershell
+python -B scripts/showcase/frame.py screenshots/linkedin-2026-12-14/linkedin-profile-header.png mockups/linkedin-2026-12-14/linkedin-profile.png --size 960 640 --style dark
+```
+
+Le helper refuse d’écraser une sortie existante : utiliser un nouveau dossier daté pour une future capture. Le profil affiché est une image statique datée ; le clic ouvre toujours le profil LinkedIn actuel. Il n’y a ni iframe LinkedIn, ni script de suivi tiers, ni chargement de la page LinkedIn avant le clic.
+
+## Validation
+
+- Source réelle et mockup inspectés, y compris un aperçu à 360 px de large.
+- Capture du composant dans le portfolio vérifiée sur ordinateur et mobile.
+- 24 tests Python réussis : contenu préservé, traductions, fichiers, provenance et lien réel.
+- 71 contrôles Chrome/Playwright réussis : FR/EN sur sept largeurs de 320 à 1920 px, aperçu décodé, largeur bornée, destination et traduction correctes, interactions existantes conservées.
+- Quatre scans axe-core FR/EN × desktop/mobile sans violation détectée ; ce n’est pas une certification d’accessibilité.
+- Aucun formulaire envoyé. Captures de QA et aperçu de contrôle temporaires supprimés ; seules les ressources publiques nécessaires sont versionnées.
+
+Le formulaire, les images des projets, les CV et les autres destinations sont conservés. Les nouveaux fichiers sont servis localement, avec chargement différé et dimensions réservées pour éviter un saut de mise en page.
