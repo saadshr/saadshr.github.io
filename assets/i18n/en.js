@@ -1,5 +1,16 @@
 // Reviewed English copy. French source text remains in index.html as the no-JS fallback.
 window.PORTFOLIO_EN = Object.freeze({
+  "Mon activité GitHub": "My GitHub activity",
+  "Trois derniers mois · contributions quotidiennes": "Last three months · daily contributions",
+  "Voir mon profil GitHub ↗": "View my GitHub profile ↗",
+  "Consultez mes contributions sur GitHub.": "See my contributions on GitHub.",
+  "Contributions quotidiennes": "Daily contributions",
+  "Lun": "Mon",
+  "Mer": "Wed",
+  "Ven": "Fri",
+  "Moins": "Less",
+  "Plus": "More",
+  "Choisissez un jour pour voir le détail · navigation avec les flèches du clavier.": "Select a day for details · use arrow keys to navigate.",
   "Saad Sahraoui | Étudiant ingénieur en IA et Data Science": "Saad Sahraoui | AI & Data Science Engineering Student",
   "Aller au contenu": "Skip to content",
   "Mon CV": "My CV",

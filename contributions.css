@@ -1,0 +1,45 @@
+/* Compact addition to the accepted palette; no external chart library. */
+#github-activity { background: var(--midnight); color: var(--ivory); padding-block: clamp(2rem,4vw,3.5rem); }
+.contribution-inner { max-width: 62rem; display: grid; grid-template-columns: minmax(12rem,.75fr) minmax(0,1.6fr); gap: 2rem; }
+.contribution-heading { display: flex; flex-direction: column; align-items: start; gap: 1rem; }
+.contribution-heading h2 { font-size: clamp(1.5rem,3vw,2.25rem); letter-spacing: -.04em; }
+.contribution-heading p { color: var(--sage); margin-top: .5rem; }
+.contribution-profile { color: var(--citron); white-space: nowrap; font-size: .875rem; }
+.contribution-summary { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; margin-bottom: 1rem; }
+.contribution-total { font-weight: 600; font-variant-numeric: tabular-nums; }
+.contribution-range,.contribution-updated { color: var(--sage); font-size: .875rem; }
+.contribution-calendar { --contribution-gap: clamp(4px,.7vw,8px); display: grid; grid-template-columns: 2rem minmax(0,1fr); gap: .5rem; }
+.contribution-weekdays { display: grid; grid-template-rows: repeat(7,1fr); font-size: .7rem; color: var(--sage); padding-top: 1.75rem; }
+.contribution-weekdays span:nth-child(1) { grid-row: 2; }
+.contribution-weekdays span:nth-child(2) { grid-row: 4; }
+.contribution-weekdays span:nth-child(3) { grid-row: 6; }
+.contribution-chart { min-width: 0; }
+.contribution-months,.contribution-days { display: grid; grid-template-columns: repeat(var(--contribution-weeks),minmax(0,1fr)); gap: var(--contribution-gap); }
+.contribution-months { min-height: 1.75rem; font-size: .75rem; color: var(--sage); }
+.contribution-days { grid-template-rows: repeat(7,1fr); }
+.contribution-day { width: 100%; aspect-ratio: 1.7; min-width: 0; padding: 0; border: 1px solid #78958a; border-radius: 3px; background: #182b30; }
+.contribution-day[data-level="1"],.contribution-key i:nth-of-type(2) { background: #365e50; }
+.contribution-day[data-level="2"],.contribution-key i:nth-of-type(3) { background: #5e9172; }
+.contribution-day[data-level="3"],.contribution-key i:nth-of-type(4) { background: #a9c881; }
+.contribution-day[data-level="4"],.contribution-key i:nth-of-type(5) { background: #d9fa69; }
+.contribution-day:hover,.contribution-day:focus-visible { outline: 2px solid var(--citron); outline-offset: 2px; }
+.contribution-detail { min-height: 1.55em; margin-top: 1rem; font-size: .875rem; }
+.contribution-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; margin-top: .75rem; }
+.contribution-key { display: flex; align-items: center; gap: 4px; color: var(--sage); font-size: .75rem; }
+.contribution-key i { display: block; width: 12px; height: 12px; border: 1px solid #78958a; border-radius: 2px; background: #182b30; }
+.contribution-help { font-size: .75rem; color: var(--sage); margin-top: .75rem; }
+html[data-theme="light"] #github-activity { color: var(--ink); background: var(--surface); }
+html[data-theme="light"] .contribution-day,html[data-theme="light"] .contribution-key i { background: #fff; border-color: #7994bb; }
+html[data-theme="light"] .contribution-day[data-level="1"],html[data-theme="light"] .contribution-key i:nth-of-type(2) { background: #dbeafe; }
+html[data-theme="light"] .contribution-day[data-level="2"],html[data-theme="light"] .contribution-key i:nth-of-type(3) { background: #93c5fd; }
+html[data-theme="light"] .contribution-day[data-level="3"],html[data-theme="light"] .contribution-key i:nth-of-type(4) { background: #3b82f6; }
+html[data-theme="light"] .contribution-day[data-level="4"],html[data-theme="light"] .contribution-key i:nth-of-type(5) { background: #1d4ed8; }
+@media (max-width: 800px) {
+  .contribution-inner { grid-template-columns: minmax(0,1fr); gap: 1.5rem; }
+}
+@media (max-width: 600px) {
+  .contribution-heading { align-items: start; flex-direction: column; }
+  .contribution-day { aspect-ratio: 1; }
+  .contribution-calendar { grid-template-columns: 1.75rem minmax(0,1fr); gap: .25rem; }
+  .contribution-detail { min-height: 3.1em; }
+}

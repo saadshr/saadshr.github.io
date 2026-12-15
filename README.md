@@ -370,3 +370,5 @@ Les logos SVG du dossier [`assets/tech/`](assets/tech/) proviennent de [Devicon]
 [rental-frontend]: https://github.com/saadshr/carrental-frontend
 
 Les [visuels haute résolution](docs/SHOWCASE_2026_12_08.md) documentent la capture native 4K de MachineGuard AI, les cadres sans agrandissement artificiel, le certificat DataCamp avec son PDF et les ajustements de densité du parcours.
+
+Le [calendrier GitHub sur trois mois glissants](docs/GITHUB_ACTIVITY.md), placé avant le pied de page, est synchronisé quotidiennement par GitHub Actions. Il conserve les thèmes sombre/clair, les versions FR/EN et une copie locale en cas de problème réseau.
