@@ -1,5 +1,6 @@
 // Reviewed English copy. French source text remains in index.html as the no-JS fallback.
 window.PORTFOLIO_EN = Object.freeze({
+  "Passer en anglais": "Switch to French",
   "Mon activité GitHub": "My GitHub activity",
   "Trois derniers mois · contributions quotidiennes": "Last three months · daily contributions",
   "Voir mon profil GitHub ↗": "View my GitHub profile ↗",

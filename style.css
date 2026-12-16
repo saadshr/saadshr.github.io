@@ -523,6 +523,9 @@ html[data-case-viewer="ready"] .case-list .case-dossier { display: none; }
 .feedback-trap { display: none; }
 footer { width: 100%; display: flex; align-items: center; gap: 1.5rem; padding: 1.25rem var(--gutter); color: var(--ivory); background: var(--midnight); border-top: 1px solid var(--sage); font-size: .95rem; }
 .footer-monogram { width: 3rem; height: 3rem; }
+.footer-language-toggle { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 2.75rem; padding: .55rem .9rem; border: 1px solid var(--sage); border-radius: 2rem; background: transparent; color: inherit; font-size: .8rem; font-weight: 600; }
+.footer-language-toggle svg { fill: none; stroke: currentColor; stroke-width: 1.5; }
+.footer-language-toggle:hover { color: var(--citron); border-color: currentColor; }
 footer a { margin-left: auto; min-height: 2.75rem; display: flex; align-items: center; color: var(--ivory); }
 
 /* Responsive composition, with the same hierarchy rather than scaled screenshots. */

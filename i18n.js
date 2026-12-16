@@ -65,6 +65,10 @@
     button.addEventListener('click', () => setLanguage(button.dataset.language));
   }
   document.querySelector('.language-switch').hidden = false;
+  for (const button of document.querySelectorAll('[data-language-toggle]')) {
+    button.hidden = false;
+    button.addEventListener('click', () => setLanguage(language === 'fr' ? 'en' : 'fr'));
+  }
   document.querySelector('.hero-tools').hidden = false;
   let saved;
   try { saved = localStorage.getItem('portfolio-language'); } catch { /* Default to French. */ }
