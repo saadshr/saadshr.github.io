@@ -1,5 +1,19 @@
 // Reviewed English copy. French source text remains in index.html as the no-JS fallback.
 window.PORTFOLIO_EN = Object.freeze({
+  "De la donnée industrielle au prototype": "From industrial data to a prototype",
+  "Mettre le schéma en pause": "Pause workflow animation",
+  "Reprendre le schéma animé": "Resume workflow animation",
+  "Animation": "Animation",
+  "Capteurs et images": "Sensors and images",
+  "Préparation": "Preparation",
+  "Nettoyer et structurer": "Clean and structure",
+  "Modèle": "Model",
+  "Machine learning": "Machine learning",
+  "Évaluation": "Evaluation",
+  "Métriques et limites": "Metrics and limitations",
+  "Interface": "Interface",
+  "Prototype Streamlit": "Streamlit prototype",
+
   "Saad Sahraoui | IA industrielle · Étudiant ingénieur en IA et Data Science": "Saad Sahraoui | Industrial AI · AI & Data Science Engineering Student",
   "Saad Sahraoui, étudiant ingénieur à l’ENSAM Rabat, orienté IA industrielle. Machine learning, vision industrielle et analyse de données de maintenance.": "Saad Sahraoui, engineering student at ENSAM Rabat, focused on Industrial AI. Machine learning, industrial computer vision and maintenance analytics.",
   "Saad Sahraoui · IA industrielle et Data Science": "Saad Sahraoui · Industrial AI & Data Science",

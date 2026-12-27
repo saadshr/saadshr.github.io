@@ -25,6 +25,6 @@ async (page) => {
   }
   check(await page.locator('#feedback-name').inputValue() === 'Availability QA', 'Form value survives theme and language switches');
   await page.locator('form').evaluate(form => form.reset());
-  check(await note.locator('li').count() === 3, 'Three areas of interest');
+  check(await note.locator('.availability-note-domains li').count() === 3, 'Three areas of interest');
   return {checks, passed:true, formSubmitted:false};
 }

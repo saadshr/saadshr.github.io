@@ -48,3 +48,12 @@ Le bloc `.availability-note` présente la disponibilité pour un stage PFA de de
 Validation ciblée : 35 contrôles navigateur réussis (FR/EN, sombre/clair, 1440/768/390/320 px), quatre scans axe-core de la section formulaire sans violation détectée, saisie conservée et aucun envoi. Les 24 tests Python de préservation et de traduction passent. Les captures desktop/mobile ont été inspectées puis supprimées.
 
 Les textes du bloc ont été agrandis : titre fluide de 16 à 18 px, description et nom de 16 px, rôle de 14 px et domaines de 12 px. Le monogramme mesure 44 px ; les espacements verticaux sont ajustés pour mieux utiliser le bas du panneau. La durée de deux mois et la mention PFA figurent dans les deux langues.
+
+
+## Schéma de la démarche industrielle
+
+Sous la signature, une liste ordonnée présente cinq étapes, des données de capteurs et images au prototype Streamlit. Le tracé utilise les couleurs sauge du thème original et les bleus du thème clair. Les titres, descriptions et actions de pause sont traduits par le dictionnaire FR/EN existant.
+
+Le schéma suit la largeur du panneau avec une container query. Il est horizontal à partir de 512 px disponibles et vertical sur les panneaux étroits. Le signal lumineux avance sur les connexions en huit secondes, avec un bouton de pause accessible au clavier. La préférence de réduction des mouvements désactive le signal et masque ce bouton. Le signal est également mis en pause hors écran et dans un onglet en arrière-plan. Le schéma reste lisible en français lorsque JavaScript est désactivé.
+
+Le contrôle navigateur réutilisable `tests/workflow-checks.js` couvre ces comportements, les deux thèmes, FR/EN et les largeurs 1440, 1024, 768, 390 et 320 px. Il se charge comme les autres contrôles fonctionnels du dépôt, dans une page Playwright déjà ouverte sur le portfolio. Le formulaire reste extérieur au schéma.

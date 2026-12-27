@@ -340,3 +340,30 @@ function setupHeroSignal() {
   render();
 }
 setupHeroSignal();
+
+// Pause the decorative workflow when it is off-screen, in a background tab or on request.
+function setupIndustrialWorkflow() {
+  const workflow = document.querySelector('.industrial-workflow');
+  if (!workflow) return;
+  const toggle = workflow.querySelector('.workflow-motion-toggle');
+  const preference = matchMedia('(prefers-reduced-motion: reduce)');
+  let paused = false;
+  let visible = false;
+  function render() {
+    workflow.dataset.motion = paused || preference.matches || !visible || document.hidden ? 'paused' : 'running';
+    toggle.hidden = preference.matches;
+    toggle.setAttribute('aria-pressed', String(paused));
+    toggle.setAttribute('aria-label', translate(paused ? 'Reprendre le schéma animé' : 'Mettre le schéma en pause'));
+  }
+  toggle.addEventListener('click', () => { paused = !paused; render(); });
+  preference.addEventListener('change', render);
+  document.addEventListener('visibilitychange', render);
+  document.addEventListener('portfolio:languagechange', render);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; render(); }).observe(workflow);
+  } else {
+    visible = true;
+  }
+  render();
+}
+setupIndustrialWorkflow();
