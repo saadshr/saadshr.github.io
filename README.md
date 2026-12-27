@@ -311,7 +311,7 @@ git diff --check
 
 Le contrat de référence dans `tests/content-contract.json` provient du commit `70342c304a340dd640807cdd749b583dcea06a5a`. Les tests préservent les contenus d’origine, sauf les trois projets retirés à la demande du propriétaire, et vérifient les neuf projets actuels, les ressources, les SVG, les catégories, les destinations et l’intégrité des fichiers d’origine, ainsi que le formulaire complet.
 
-L’[aperçu LinkedIn dans la section Contact](docs/LINKEDIN_SHOWCASE.md) utilise un recadrage public issu d’une capture 4K, sans agrandissement de l’interface, avec un cadre et un lien direct vers le profil.
+Les [aperçus GitHub et LinkedIn dans la section Contact](docs/LINKEDIN_SHOWCASE.md) utilisent des captures réelles encadrées. Le profil GitHub est placé au-dessus de LinkedIn, avec le même format, des légendes FR/EN et un lien direct vers chaque profil. La capture GitHub native 3840 × 2160, son recadrage et le mockup sont reproductibles avec les scripts locaux.
 
 Un bloc de disponibilité pour un stage PFA de deux mois, avec les domaines IA et la signature Saad Sahraoui est placé après le formulaire, hors de celui-ci. Ses couleurs suivent le thème actif et ses textes sont disponibles en FR/EN. `tests/availability-checks.js` contrôle les quatre combinaisons, la disposition mobile et le maintien des saisies, sans soumettre le formulaire.
 

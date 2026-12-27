@@ -1,5 +1,8 @@
 // Reviewed English copy. French source text remains in index.html as the no-JS fallback.
 window.PORTFOLIO_EN = Object.freeze({
+  "Ouvrir mon profil GitHub (nouvel onglet)": "Open my GitHub profile (new tab)",
+  "Aperçu de mon profil GitHub : portrait, bannière et présentation du README": "Preview of my GitHub profile: portrait, banner and README introduction",
+  "Mon profil GitHub": "My GitHub profile",
   "Passer en anglais": "Switch to French",
   "Mon activité GitHub": "My GitHub activity",
   "Trois derniers mois · contributions quotidiennes": "Last three months · daily contributions",

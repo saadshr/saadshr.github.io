@@ -44,3 +44,19 @@ Le formulaire, les images des projets, les CV et les autres destinations sont co
 La version active utilise désormais `linkedin-profile-tight.png` et sa variante WebP. Le cadre original 960 × 640 est recadré à **840 × 552**, sans rééchantillonnage. La capture native de 791 px occupe ainsi **94,2 %** de la largeur, contre 82,4 % auparavant : elle paraît environ 14 % plus grande à largeur de carte identique. La taille maximale de la carte reste 384 px.
 
 `linkedin-profile-tight.json` conserve le rectangle de recadrage, les empreintes et la vérification des pixels intérieurs. Le cadre original est conservé pour la traçabilité ; aucune partie du profil n’est retirée par ce resserrement.
+
+
+## Aperçu GitHub assorti — 27 décembre 2026
+
+La section Contact affiche désormais le profil GitHub au-dessus du profil LinkedIn. Les deux liens utilisent les styles partagés `.profile-preview`, la même largeur maximale de 384 px, le rapport 840 × 552 et une légende de même hauteur. Le lien GitHub ouvre `https://github.com/saadshr` dans un nouvel onglet. Les légendes, noms accessibles et textes alternatifs suivent FR/EN et les deux thèmes.
+
+La capture GitHub provient du profil public, dans un contexte Chrome isolé. Le viewport CSS de 1920 × 1080 avec DPR 2 produit un PNG natif de 3840 × 2160. La source complète et son recadrage géométrique sont conservés dans `screenshots/github-2026-12-27/`, avec leur manifeste et les empreintes SHA-256. Le mockup sombre mesure 1680 × 1104, soit deux fois les dimensions du cadre LinkedIn actif. Le helper existant réduit le recadrage avec un facteur de 0,642 environ et vérifie les pixels intérieurs. La variante WebP servie en priorité pèse environ 128 Kio. Le clic conduit toujours au profil actuel, tandis que l’aperçu est une capture datée.
+
+Pour une nouvelle capture, choisir de nouveaux dossiers et fournir le chemin du module Playwright déjà installé.
+
+```powershell
+node scripts/capture_github_profile.cjs <chemin-du-module-playwright> screenshots/<nouvelle-capture>
+python -B scripts/build_github_preview.py screenshots/<nouvelle-capture> mockups/<nouvelle-capture>
+```
+
+Validation de cet ajout effectuée avec 29 tests Python et 49 contrôles Chrome/Playwright. Le navigateur vérifie les deux thèmes × FR/EN aux largeurs 1440, 768, 390 et 320 px, l’égalité des dimensions des cartes, les traductions, le focus au clavier, quatre scans axe ciblés et l’ouverture réelle de GitHub. Les saisies du formulaire sont conservées lors des changements de langue et de thème. Les captures temporaires de contrôle sont supprimées après inspection.
