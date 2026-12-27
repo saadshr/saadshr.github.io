@@ -1,0 +1,29 @@
+{
+  "source": "github-profile-header.png",
+  "source_sha256": "26c4f021064569e712e1ff5242186b71d56f5a1053daad9dc728b14c96bee1ea",
+  "output": "github-profile.png",
+  "output_size": [
+    1680,
+    1104
+  ],
+  "source_size": [
+    2462,
+    1516
+  ],
+  "scale": 0.6417546709991877,
+  "style": "dark",
+  "interior_pixels_preserved": true,
+  "capture_source": "github-profile-4k.png",
+  "capture_sha256": "faca275bac454385a919cbf942dca6224643c69ede589479875ac3190e12268a",
+  "crop_pixels": [
+    672,
+    194,
+    3134,
+    1710
+  ],
+  "preview": "github-profile-preview.webp",
+  "preview_size": [
+    1680,
+    1104
+  ]
+}

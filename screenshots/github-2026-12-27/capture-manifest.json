@@ -1,0 +1,22 @@
+{
+  "url": "https://github.com/saadshr",
+  "captured": "2026-12-27T12:43:25.174Z",
+  "browser": "159.0.8154.110",
+  "viewport_css": [
+    1920,
+    1080
+  ],
+  "device_pixel_ratio": 2,
+  "capture_pixels": [
+    3840,
+    2160
+  ],
+  "capture_sha256": "faca275bac454385a919cbf942dca6224643c69ede589479875ac3190e12268a",
+  "crop_pixels": [
+    672,
+    194,
+    3134,
+    1710
+  ],
+  "scope": "Public, signed-out profile. Native viewport capture and a geometric crop only."
+}
