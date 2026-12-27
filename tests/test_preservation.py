@@ -13,6 +13,14 @@ CONTRACT = json.loads((Path(__file__).parent / 'content-contract.json').read_tex
 # The owner retired these three archive entries in favor of MachineGuard AI.
 RETIRED = CONTRACT['projects'][6:9]
 RETIRED_COPY = {fragment for project in RETIRED for fragment in [project['title'], *project['copy']]}
+# The owner explicitly repositioned the hero toward Industrial AI.
+HERO_COPY_UPDATES = {
+    'Étudiant ingénieur en IA et data science': 'Étudiant ingénieur en IA & Data Science',
+    ('De la donnée à l’application. Je développe des modèles de machine learning et des systèmes concrets, '
+     'avec un intérêt particulier pour la vision par ordinateur.'):
+    ('Je développe des modèles de machine learning et des applications de vision par ordinateur pour explorer '
+     'des problématiques industrielles, de la détection de défaillances à l’analyse de données de maintenance.'),
+}
 
 
 class TextParser(HTMLParser):
@@ -42,7 +50,7 @@ class PreservationTests(unittest.TestCase):
             if fragment in RETIRED_COPY:
                 continue
             with self.subTest(fragment=fragment[:80]):
-                self.assertIn(fragment, self.copy)
+                self.assertIn(HERO_COPY_UPDATES.get(fragment, fragment), self.copy)
 
     def test_retained_projects_keep_their_content_and_resources(self):
         self.assertEqual(len(self.projects), 9)

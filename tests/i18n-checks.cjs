@@ -151,7 +151,7 @@ const server = http.createServer((req, res) => {
     await noStorage.close();
     const noJS = await browser.newContext({ javaScriptEnabled: false });
     const plain = await noJS.newPage(); await plain.goto(origin);
-    check(await plain.locator('.language-switch').isHidden() && (await plain.locator('.hero-intro').innerText()).startsWith('De la donnée'), 'Usable French fallback without JavaScript');
+    check(await plain.locator('.language-switch').isHidden() && (await plain.locator('.hero-intro').innerText()).startsWith('Je développe des modèles'), 'Usable French fallback without JavaScript');
     check(await plain.locator('.signal-flow path').first().evaluate(e => getComputedStyle(e).animationName) === 'none', 'Decorative background is static without JavaScript');
     await noJS.close();
     const axe = require.resolve('axe-core/axe.min.js', { paths: [path.dirname(process.argv[2])] });

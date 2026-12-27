@@ -1,5 +1,18 @@
 // Reviewed English copy. French source text remains in index.html as the no-JS fallback.
 window.PORTFOLIO_EN = Object.freeze({
+  "Saad Sahraoui | IA industrielle · Étudiant ingénieur en IA et Data Science": "Saad Sahraoui | Industrial AI · AI & Data Science Engineering Student",
+  "Saad Sahraoui, étudiant ingénieur à l’ENSAM Rabat, orienté IA industrielle. Machine learning, vision industrielle et analyse de données de maintenance.": "Saad Sahraoui, engineering student at ENSAM Rabat, focused on Industrial AI. Machine learning, industrial computer vision and maintenance analytics.",
+  "Saad Sahraoui · IA industrielle et Data Science": "Saad Sahraoui · Industrial AI & Data Science",
+  "Des projets en détection de défaillances machines, vision industrielle et analyse de données de maintenance. Étudiant ingénieur à l’ENSAM Rabat.": "Projects in machine-failure detection, industrial computer vision and maintenance analytics. Engineering student at ENSAM Rabat.",
+  "Étudiant ingénieur en IA & Data Science": "AI & Data Science Engineering Student",
+  "Orienté intelligence artificielle industrielle": "Focused on Industrial AI",
+  "Je développe des modèles de machine learning et des applications de vision par ordinateur pour explorer des problématiques industrielles, de la détection de défaillances à l’analyse de données de maintenance.": "I build machine learning models and computer vision applications to explore industrial problems, from machine-failure detection to maintenance data analysis.",
+  "Explorer mes projets industriels": "Explore my industrial projects",
+  "Détection de défaillances": "Machine-failure detection",
+  "Vision industrielle": "Industrial computer vision",
+  "Données de maintenance": "Maintenance analytics",
+  "À la recherche d’un stage PFA de 2 mois en IA industrielle.": "Seeking a 2-month PFA internship in Industrial AI.",
+
   "Ouvrir mon profil GitHub (nouvel onglet)": "Open my GitHub profile (new tab)",
   "Aperçu de mon profil GitHub : portrait, bannière et présentation du README": "Preview of my GitHub profile: portrait, banner and README introduction",
   "Mon profil GitHub": "My GitHub profile",

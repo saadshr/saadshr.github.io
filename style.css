@@ -106,8 +106,10 @@ main > section { padding-block: 3rem; }
 .hero-title > span:last-child { font-size: .875em; }
 .hero-title .accent { color: var(--sage); }
 .hero-sub { margin-top: 1.7rem; padding-left: 1rem; border-left: 5px solid var(--citron); font-size: clamp(1.1rem,1.7vw,1.5rem); line-height: 1.25; font-weight: 600; letter-spacing: -.035em; }
+.hero-sub > span { display: block; font-size: clamp(.95rem,1.3vw,1.1rem); font-weight: 500; line-height: 1.4; letter-spacing: -.015em; }
+.hero-sub > strong { display: block; margin-top: .35rem; color: var(--citron); font-size: clamp(1.2rem,1.8vw,1.65rem); font-weight: 700; line-height: 1.2; }
 .hero-intro { max-width: 56ch; color: var(--ivory); margin-top: 1.4rem; font-size: clamp(1rem,1.15vw,1.125rem); line-height: 1.35; }
-.hero-actions { display: flex; gap: 1.2rem; margin-top: 1.8rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 1.2rem; margin-top: 1.8rem; }
 .hero-cv-actions { display: flex; gap: .625rem; margin-top: .8rem; }
 .hero-cv-actions .button { min-height: 2.75rem; gap: .5rem; padding: .6rem .75rem; font-size: .875rem; white-space: nowrap; }
 .hero-cv-actions .button::after { display: none; }
