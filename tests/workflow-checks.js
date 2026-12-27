@@ -18,6 +18,13 @@ async (page) => {
       const labels = await workflow.locator('li strong').allTextContents();
       check(labels.join('|') === (language === 'fr' ? 'Données|Préparation|Modèle|Évaluation|Interface' :
         'Data|Preparation|Model|Evaluation|Interface'), 'Five translated steps in order');
+      check(await workflow.evaluate(element => {
+        const icon = element.querySelector('.workflow-icon');
+        return icon.getBoundingClientRect().width >= 52 &&
+          parseFloat(getComputedStyle(icon.querySelector('svg')).width) >= 28 &&
+          parseFloat(getComputedStyle(element.querySelector('.workflow-copy strong')).fontSize) >= 16 &&
+          parseFloat(getComputedStyle(element.querySelector('.workflow-copy > span')).fontSize) >= 14;
+      }), 'Enlarged icons and readable text');
       for (const width of [1440, 1024, 768, 390, 320]) {
         await page.setViewportSize({ width, height: 900 });
         await workflow.scrollIntoViewIfNeeded();
@@ -32,6 +39,13 @@ async (page) => {
             }) };
         });
         check(layout.fits && (layout.wide ? layout.horizontal : layout.vertical), `${theme}/${language}/${width} layout fits`);
+        if (width === 1440) {
+          check(await workflow.evaluate(element => {
+            const panel = document.querySelector('#commentaires');
+            const padding = parseFloat(getComputedStyle(panel).paddingBottom);
+            return Math.abs(panel.getBoundingClientRect().bottom - element.querySelector('ol').getBoundingClientRect().bottom - padding) < 2;
+          }), 'Desktop workflow fills the panel down to its bottom padding');
+        }
       }
       if (await page.evaluate(() => Boolean(window.axe))) {
         const violations = await page.evaluate(async () => (await axe.run(document.querySelector('.industrial-workflow'), {
